@@ -28,13 +28,13 @@ Introduccion. ¿Por qué hacer otra Guadalinex?
  <tr><td>10:00 - 11:00</td><td><a href="https://github.com/junta-de-andalucia/guadalinex-V7/wiki/seleccion_de_aplicaciones_ecg_\|_Selección_de_Aplicaciones_1-%5BGuadalinex-V7%5D">Selección de Aplicaciones 1</a></td></tr>
  <tr><td>11:00 - 11:30</td><td>Descanso Café</td></tr>
  <tr><td>11:30 - 12:30</td><td>Selección de Aplicaciones 2</td></tr>
- <tr><td>12:30 - 13.30</td><td>Hardware, nuevos dispositivos y asistentes (netbooks, hermes, 3g...)</td></tr>
- <tr><td>13:30 - 14.30</td><td><a href="https://github.com/junta-de-andalucia/guadalinex-V7/wiki/aplicaciones_propias_|_Aplicaciones_propias-%5BGuadalinex-V7%5D">Aplicaciones propias, lo que no está en Ubuntu</a></td></tr>
+ <tr><td>12:30 - 13.30</td><td><a href="https://github.com/junta-de-andalucia/guadalinex-V7/wiki/Hardware_nuevos_dispositivos_y_asistentes-%5BGuadalinex-V7%5D">Hardware, nuevos dispositivos y asistentes (netbooks, hermes, 3g...)</a></td></tr>
+ <tr><td>13:30 - 14.30</td><td><a href="https://github.com/junta-de-andalucia/guadalinex-V7/wiki/Aplicaciones_propias-%5BGuadalinex-V7%5D">Aplicaciones propias, lo que no está en Ubuntu</a></td></tr>
  <tr><td>14:30 - 15:30</td><td>Pausa Almuerzo</td></tr>
- <tr><td>15:30 - 16:30</td><td><a href="https://github.com/junta-de-andalucia/guadalinex-V7/wiki/aspecto_graficos_|Aspecto,_Gráficos_y_Documentación-%5BGuadalinex-V7%5D">Aspecto, Gráficos y Documentación</a></td></tr>
+ <tr><td>15:30 - 16:30</td><td><a href="https://github.com/junta-de-andalucia/guadalinex-V7/wiki/Aspecto,_Gráficos_y_Documentación-%5BGuadalinex-V7%5D">Aspecto, Gráficos y Documentación</a></td></tr>
  <tr><td>16:30 - 17:30</td><td><a href="">Control de Calidad y Pruebas</a></td></tr>
  <tr><td>17:30 - 18:30</td><td><a href="https://github.com/junta-de-andalucia/guadalinex-V7/wiki/control_calidad_pruebas_|Control_de_Calidad_y_Pruebas-%5BGuadalinex-V7%5D">Usabilidad y Accesibilidad</a></td></tr>
- <tr><td>18:30 - 19:30</td><td><a href="https://github.com/junta-de-andalucia/guadalinex-V7/wiki/usabilidad_accesibilidad_|_Usabilidad_y_Accesibilidad-%5BGuadalinex-V7%5D" > Promoción y difusión</a></td></tr>
+ <tr><td>18:30 - 19:30</td><td><a href="https://github.com/junta-de-andalucia/guadalinex-V7/wiki/Usabilidad_y_Accesibilidad-%5BGuadalinex-V7%5D" > Promoción y difusión</a></td></tr>
 </table>
 
 
