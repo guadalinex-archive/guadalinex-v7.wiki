@@ -1,7 +1,7 @@
  Manual 
 ==
 
-Redacción del [manual de Guadalinex V7](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/manual_de_Guadalinex_V7-%5BGuadalinex-V7%5D) 
+Redacción del [manual de Guadalinex V7](https://github.com/junta-de-andalucia/guadalinex-v7/wiki/manual:indice%7CManual-%5BGuadalinex-V7%5D) 
 
 
  Presentación durante la Instalación 
@@ -9,7 +9,7 @@ Redacción del [manual de Guadalinex V7](https://github.com/junta-de-andalucia/g
 
 Ubuntu incluye una nueva presentación (slideshow) durante la instalación (como tenía nuestra antigua Guadalinex V3). Posiblemente tengamos que adaptarlo. 
 
-Definición del [SlideShow](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/SlideShow-%5BGuadalinex-V7%5D)
+Definición del [SlideShow](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/Slideshow_del_Instalador-%5BGuadalinex-V7%5D)
 
 
  Favoritos del Navegador 
