@@ -27,6 +27,6 @@ Firefox incluye una serie de páginas favoritas predeterminadas:
 Páginas web 
 ===
 
-   * [Primer Inicio](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/Primer_Inicio-%5BGuadalinex-V7%5D) del Sistema
-   * [Página por Defecto](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/Página_por_Defecto-%5BGuadalinex-V7%5D) de Firefox
+   * [Primer Inicio](https://github.com/junta-de-andalucia/guadalinex-v7/wiki/primer-inicio-%5BGuadalinex-V7%5D) del Sistema
+   * [Página por Defecto](https://github.com/junta-de-andalucia/guadalinex-v7/wiki/pagina_por_defecto-%5BGuadalinex-V7%5D) de Firefox
    * Páginas no locales 
