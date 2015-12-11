@@ -24,8 +24,8 @@ Roadmap
  Calidad 
 ==
 
- * Definición del [test de calidad] (test de calidad)
- * Definición del [test de calidad para la actualizacion de V6 a V7](test_de_calidad_para_la_actualizacion)
+ * Definición del [test de calidad] (https://github.com/junta-de-andalucia/guadalinex-v7/wiki/test_de_calidad-%5BGuadalinex-V7%5D)
+ * Definición del [test de calidad para la actualizacion de V6 a V7](https://github.com/junta-de-andalucia/guadalinex-v7/wiki/test_de_calidad_para_la_actualizacion-%5BGuadalinex-V7%5D)
 
 
 
