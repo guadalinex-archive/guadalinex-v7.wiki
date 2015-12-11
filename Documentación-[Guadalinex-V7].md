@@ -1,7 +1,7 @@
  Manual 
 ==
 
-Redacción del [ Manual:Indice|manual de Guadalinex V7](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/_Manual:Indice|manual_de_Guadalinex_V7-%5BGuadalinex-V7%5D) 
+Redacción del [manual de Guadalinex V7](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/_Manual:Indice|manual_de_Guadalinex_V7-%5BGuadalinex-V7%5D) 
 
 
  Presentación durante la Instalación 
