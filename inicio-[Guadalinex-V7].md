@@ -7,7 +7,7 @@ Roadmap
 ==
 
  * Publicación de Guadalinex V7: **U + 30**  (*U* = la fecha en que se libere Ubuntu 10.4 *Lucid Lynx*)
- * [Encuesta para Mascota de esta versión](http:*www.guadalinex.org/participa/encuestas   /plonepopoll.2010-01-12.1063466425/plonepopoll_view)
+ * [Encuesta para Mascota de esta versión](http://www.guadalinex.org/participa/encuestas/plonepopoll.2010-01-12.1063466425/plonepopoll_view)
  * [ideas y sugerencias](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/ideas_y_sugerencias-%5BGuadalinex-V7%5D)
  * [Encuentro de Colaboradores de Guadalinex](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/Encuentro_de_Colaboradores_de_Guadalinex-%5BGuadalinex-V7%5D)
  * [Encuentro de Desarrolladores de Guadalinex](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/Encuentro_de_Desarrolladores_de_Guadalinex-%5BGuadalinex-V7%5D)
