@@ -3,7 +3,7 @@
 
 En este apartado incluimos a modo de resumen las mejoras y novedades de la versión 7 respecto a ediciones anteriores de Guadalinex.
 
-* Nuevo aspecto **
+* Nuevo aspecto 
    * Durante la instalación te mostramos una presentación con las posibilidades del sistema.
    * El escritorio es completamente nuevo, sin iconos en el fondo.
    * Las ventanas tienen bordes redondos con el título sobre un fondo azul en lugar de negro.
