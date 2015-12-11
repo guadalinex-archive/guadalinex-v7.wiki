@@ -32,9 +32,9 @@ Introduccion. ¿Por qué hacer otra Guadalinex?
  <tr><td>13:30 - 14.30</td><td><a href="https://github.com/junta-de-andalucia/guadalinex-V7/wiki/Aplicaciones_propias-%5BGuadalinex-V7%5D">Aplicaciones propias, lo que no está en Ubuntu</a></td></tr>
  <tr><td>14:30 - 15:30</td><td>Pausa Almuerzo</td></tr>
  <tr><td>15:30 - 16:30</td><td><a href="https://github.com/junta-de-andalucia/guadalinex-V7/wiki/Aspecto,_Gráficos_y_Documentación-%5BGuadalinex-V7%5D">Aspecto, Gráficos y Documentación</a></td></tr>
- <tr><td>16:30 - 17:30</td><td><a href="">Control de Calidad y Pruebas</a></td></tr>
- <tr><td>17:30 - 18:30</td><td><a href="https://github.com/junta-de-andalucia/guadalinex-V7/wiki/control_calidad_pruebas_|Control_de_Calidad_y_Pruebas-%5BGuadalinex-V7%5D">Usabilidad y Accesibilidad</a></td></tr>
- <tr><td>18:30 - 19:30</td><td><a href="https://github.com/junta-de-andalucia/guadalinex-V7/wiki/Usabilidad_y_Accesibilidad-%5BGuadalinex-V7%5D" > Promoción y difusión</a></td></tr>
+ <tr><td>16:30 - 17:30</td><td><a href="https://github.com/junta-de-andalucia/guadalinex-V7/wiki/Control_de_Calidad_y_Pruebas-%5BGuadalinex-V7%5D">Control de Calidad y Pruebas</a></td></tr>
+ <tr><td>17:30 - 18:30</td><td><a href="https://github.com/junta-de-andalucia/guadalinex-V7/wiki/Usabilidad_y_Accesibilidad-%5BGuadalinex-V7%5D">Usabilidad y Accesibilidad</a></td></tr>
+ <tr><td>18:30 - 19:30</td><td><a href="https://github.com/junta-de-andalucia/guadalinex-V7/wiki/Promocion_y_difusion-%5BGuadalinex-V7%5D" > Promoción y difusión</a></td></tr>
 </table>
 
 
