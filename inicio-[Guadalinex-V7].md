@@ -24,8 +24,8 @@ Roadmap
  Calidad 
 ==
 
- * Definición del [[test de calidad]]
- * Definición del [[test de calidad para la actualizacion]] de V6 a V7
+ * Definición del [test de calidad] (test de calidad)
+ * Definición del [test de calidad para la actualizacion de V6 a V7](test_de_calidad_para_la_actualizacion)
 
 
 
