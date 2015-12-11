@@ -21,7 +21,7 @@ A tratar:
    * Escritorio
    * Navegador [primer inicio] (https://github.com/junta-de-andalucia/guadalinex-v7/wiki/primer-inicio-%5BGuadalinex-V7%5D), [página por defecto] (https://github.com/junta-de-andalucia/guadalinex-v7/wiki/pagina_por_defecto-%5BGuadalinex-V7%5D) y derivadas)
    * [Manual](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/manual:indice|Manual-%5BGuadalinex-V7%5D)
-   * [Slideshow del Instalador](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/slideshow|Slideshow_del_Instalador-%5BGuadalinex-V7%5D)
+   * [Slideshow del Instalador](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/Slideshow_del_Instalador-%5BGuadalinex-V7%5D)
    * Página de prueba de impresión
    * Cartel de ejemplo para eventos
  
