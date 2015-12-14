@@ -35,7 +35,7 @@ Al igual que el software libre presenta 4 libertades que debe recoger un softwar
    * ***Shareware***:  software que permite redistribuir copias, pero que por cada copia utilizada el usuario debe pagar un cargo por licencia. No es software libre.
 
 
-*---------------------------------------------------------------------**
+---------------------------------------------------------------------
 <WRAP round info>Para más información sobre el Software Libre y Software de Código Abierto:
 
 http:www.gnu.org/philosophy/free-sw.es.html
