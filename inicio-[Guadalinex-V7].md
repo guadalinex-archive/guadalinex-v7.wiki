@@ -17,7 +17,7 @@ Roadmap
  * [Liberación de la rc2](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/Liberación_de_la_rc2-%5BGuadalinex-V7%5D)  
  * [Liberación de la rc3](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/Liberación_de_la_rc3-%5BGuadalinex-V7%5D)
  * [Versión final](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/Versión_final-%5BGuadalinex-V7%5D)
- * [manual:14-_novedades_de_la_v7:nuestras_mejoras_y_novedades|Novedades y cambios](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/manual:14-_novedades_de_la_v7:nuestras_mejoras_y_novedades|Novedades_y_cambios-%5BGuadalinex-V7%5D) 
+ * [Novedades y cambios](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/manual:14-_novedades_de_la_v7:nuestras_mejoras_y_novedades|Novedades_y_cambios-%5BGuadalinex-V7%5D) 
  * [Versión CD](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/Versión_CD-%5BGuadalinex-V7%5D)
 
 
