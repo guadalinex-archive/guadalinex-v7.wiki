@@ -220,13 +220,13 @@ Este manual se publica bajo las condiciones especificadas en la licencia **Creat
 
  6- Añado,quito y actualizo programas a medida 
 ==
-   * [:Introducción.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/Introducción.-%5BGuadalinex-V7%5D) 
-   * [:Tengo actualizaciones del sistema pendientes.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/Tengo_actualizaciones_del_sistema_pendientes.-%5BGuadalinex-V7%5D) 
-   * [:"Añadir y quitar..." programas.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/"Añadir_y_quitar..."_programas.-%5BGuadalinex-V7%5D)
-   * [:Busco programas, instalo y actualizo con Synaptic.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/Busco_programas,_instalo_y_actualizo_con_Synaptic.-%5BGuadalinex-V7%5D)
-   * [:Extras no incluidos.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/Extras_no_incluidos.-%5BGuadalinex-V7%5D)
-   * [:Instalo software desde mi navegador Firefox.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/Instalo_software_desde_mi_navegador_Firefox.-%5BGuadalinex-V7%5D) 
-   * [:¿Desde dónde descargo y actualizo Guadalinex?.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/¿Desde_dónde_descargo_y_actualizo_Guadalinex?.-%5BGuadalinex-V7%5D) 
+   * [Introducción.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/Introducción.-%5BGuadalinex-V7%5D) 
+   * [Tengo actualizaciones del sistema pendientes.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/Tengo_actualizaciones_del_sistema_pendientes.-%5BGuadalinex-V7%5D) 
+   * ["Añadir y quitar..." programas.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/"Añadir_y_quitar..."_programas.-%5BGuadalinex-V7%5D)
+   * [Busco programas, instalo y actualizo con Synaptic.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/Busco_programas,_instalo_y_actualizo_con_Synaptic.-%5BGuadalinex-V7%5D)
+   * [Extras no incluidos.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/Extras_no_incluidos.-%5BGuadalinex-V7%5D)
+   * [Instalo software desde mi navegador Firefox.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/Instalo_software_desde_mi_navegador_Firefox.-%5BGuadalinex-V7%5D) 
+   * [¿Desde dónde descargo y actualizo Guadalinex?.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/¿Desde_dónde_descargo_y_actualizo_Guadalinex?.-%5BGuadalinex-V7%5D) 
  
 
 
