@@ -276,8 +276,8 @@ Este manual se publica bajo las condiciones especificadas en la licencia **Creat
  8- ¿Quienes son los usuarios de mi sistema? 
 ==
    * [Usuarios.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/8-_¿Quienes_son_los_usuarios_de_mi_sistema?:Usuarios.-%5BGuadalinex-V7%5D) 
-   * [Grupos de Usuarios.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/8-_¿Quienes_son_los_usuarios_de_mi_sistema?:Grupos_de_Usuarios.-%5BGuadalinex-V7%5D) 
-   * [Permisos y privilegios.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/8-_¿Quienes_son_los_usuarios_de_mi_sistema?:Permisos_y_privilegios.-%5BGuadalinex-V7%5D)
+   * [Grupos de Usuarios.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/Grupos_de_Usuarios.-%5BGuadalinex-V7%5D) 
+   * [Permisos y privilegios.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/Permisos_y_privilegios.-%5BGuadalinex-V7%5D)
 
 
 
