@@ -1,0 +1,81 @@
+ Grabo mi música 
+=
+
+Se utiliza para grabar un CD normal de música o de audio, para que puedas escucharlo en tu ordenador o en una cadena de música.
+
+Tienes que hacer clic en el recuadro ***Proyecto de sonido*** de la primera ventana que te abre Brasero, pero si ya tienes el programa abierto tienes que hacer clic en la barra de menús en el menú **Proyecto→Proyecto Nuevo→Proyecto de sonido nuevo.**
+
+
+ Entorno de trabajo del proyecto de sonido 
+==
+
+Dentro del entorno de trabajo del proyecto de sonido vamos a centrarnos en la barra de herramientas que tiene diferentes iconos según sea el tipo de proyecto. Los botones de esta barra corresponden a las tareas contenidas en el menú ***Editar*** de la barra de menús. 
+
+En el proyecto de sonido nos encontramos con los siguientes botones en la barra de herramientas:
+
+  *  Botón de ***Añadir*** (icono con forma del símbolo de la suma): para añadir canciones o archivos de audio desde el administrador de archivos Nautilus.
+
+  *  Botón  de ***Quitar*** (icono con forma de símbolo de la resta): en el caso de que al final decidas que no quieres incluir alguna canción puedes quitarla del proyecto, sólo tienes que seleccionar las canciones que quieres eliminar de la lista y hacer clic en el botón ***Quitar***. Se utiliza para quitar del proyecto algunos archivos.
+
+  *  Botón de ***Borrar*** (icono con forma de escoba): se usa para quitar del proyecto todos los archivos o canciones que habías añadido en el mismo. 
+
+  *  Botón ***Pausa***: te permite añadir una pausa de dos segundos después de la canción que tengas seleccionada, por si prefieres que los silencios entre canción y canción sean más largos.
+
+  *  Botón ***Partir***: se utiliza cuando queremos fragmentar un archivo de música o de audio en varios trozos o fragmentos.
+
+{manual:13-y_mas_cosas_que_necesito_hacer:entorno_trabajo_brasero.gif?90|Entorno de trabajo}}
+
+
+ Añadir y grabar canciones o archivos 
+==
+
+*1- Añadir canciones o archivos.**
+Al entrar en el programa te aparecerá una ventana con instrucciones sobre como añadir archivos al proyecto de grabación y como poder quitar esos archivos si nos hemos equivocado o hemos cambiado de opinión. Son varias las opciones para añadir archivos, pero nosotros vamos a utilizar la opción de arrastre porque consideramos que es de las más sencillas de realizar.
+
+Vamos a comenzar a añadir los archivos de música que queremos grabar en el CD virgen. Para ello, haces clic en la barra de herramientas en el botón ***Añadir***, que es el icono con forma del símbolo de la suma (+).
+
+Se te abre la ventana de ***Seleccionar archivos*** que te ofrece todos los sitios del disco duro donde tienes guardados tus archivos, para que selecciones los quieres grabar. Una vez que los tengas seleccionados haces clic encima de ellos y sin soltar el ratón los arrastras a la ventana que hay debajo que es la del grabador y cuando los tengas colocados en esa ventana sueltas el ratón.
+
+Si quieres ir añadiendo a tu proyecto las canciones de una en una la forma más sencilla y rápida de hacerlo es haciendo un solo clic encima de la canción escogida una vez que estás dentro de la ventana ***Seleccionar archivos***.
+
+{manual:13-y_mas_cosas_que_necesito_hacer:anadir_canciones_brasero.gif?90|Añadir canciones}}
+
+
+*2- Grabar canciones o archivos.**
+Si has terminado de añadir archivos de sonido puedes cerrar la ventana de ***Seleccionar archivos*** y podrás observar como se han añadido a modo de lista el número de pista, los títulos de las canciones seleccionadas, el nombre del artista y la duración en minutos. También aparece en la parte inferior de la ventana una indicación sobre la duración total de los archivos de música que has incluido.
+
+En esa misma ventana, más abajo, debes seleccionar el tipo de disco que vas a utilizar para la grabación.
+
+Ahora ya estás listo para hacer clic en el botón ***Grabar***, situado en la parte inferior derecha de la ventana.
+
+A continuación se abre una ventana donde debes especificar la velocidad de grabación y un apartado de ***opciones*** donde te aconsejamos que marques la casilla de verificación ***Dejar el disco abierto para añadir otros archivos después***, que te permite, si el CD no está lleno del todo, volver a añadirle más canciones en una próxima sesión de grabación. También deberías marcar la casilla para reducir el riesgo de fallos y aumentar la seguridad y fiabilidad de la grabación resultante.
+
+{manual:13-y_mas_cosas_que_necesito_hacer:grabar_canciones_brasero.gif?90|Grabar canciones}}
+
+
+ Dividir una canción o un archivo en partes más pequeñas 
+==
+
+Quizá te hayas encontrado alguna vez con un CD de música que cuando lo introduces en tu ordenador o en tu equipo de música solo aparece una canción, es decir, el CD entero está grabado como una sola canción, lo cual no te permite poder seleccionar las canciones que quieres escuchar. Nuestro grabador Brasero incluye opciones para solucionar este tipo de inconvenientes entre otros, para ello, tienes que hacer clic en el botón ***Partir*** de la barra de herramientas donde podrás fragmentar o dividir tus archivos en partes más pequeñas. En la ventana que se te abre hay varias opciones que te explicamos a continuación:
+
+1- **Método de troceo**:
+
+ * Partir la pista manualmente: esta opción te permite dividir el archivo o canción en dos trozos o partes que tu mismo puedes definir manualmente. Puedes reproducir la canción haciendo clic en el botón con forma de triángulo que tienes justo debajo y a la altura de reproducción que desees hacer clic en el botón ***Partir***, de esta manera, divide la canción en dos trozos a partir del momento de reproducción que tu elijas.
+
+{manual:13-y_mas_cosas_que_necesito_hacer:partir_cancion_manualmente.gif?90|Partir pista manualmente}}
+
+ * Partir la pista en partes con una longitud fija: tienes que especificar en el apartado ***Partir esta pista cada...segundos*** cada cuantos segundos quieres que el programa te haga un corte en el archivo o la canción.
+
+{manual:13-y_mas_cosas_que_necesito_hacer:partir_cancion_longitud_fija_brasero.gif?90|Partir pista con longitud fija}}
+
+ * Partir la pista en un número fijo de partes: tienes que señalar en el apartado ***Partir esta pista en...partes*** el número de trozos en los que quieres dividir el archivo o la canción, de esta manera, quedará dividida en tantos trozos como indiques y del mismo tamaño.
+
+{manual:13-y_mas_cosas_que_necesito_hacer:partir_cancion_num_fijo_partes_brasero.gif?90|Partir pista en partes fijas}}
+
+ * Partir la pista para cada silencio: esta opción sería la idónea para solucionar los inconvenientes que te comentábamos en el ejemplo que te poníamos al comienzo de este apartado. Con esta opción el sistema busca los espacios en blanco o en silencio entre una canción y la siguiente y crea los cortes.
+
+{manual:13-y_mas_cosas_que_necesito_hacer:partir_cancion_para_silencio_brasero.gif?90|Partir pista para cada silencio}}
+
+
+<WRAP round info>En el lenguaje informático a los archivos de sonido referidos a canciones de música se les suele llamar ***Pistas***.</WRAP>
+
