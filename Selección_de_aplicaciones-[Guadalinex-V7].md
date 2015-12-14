@@ -32,8 +32,8 @@ Aplicaciones en V6 http:forja.guadalinex.org/webs/guadalinexv6/doku.php?id=lista
    * dasher OK
    * orca OK
    * onboard OK 
-   * eviacam o [[http:live.gnome.org/MouseTrap|MouseTrap]]  (control del cursor mediante la cabeza) -> SUPLEMENTO
-   * Lupa (xzoom o [[http:rephorm.com/code/elicit/|elicit]])  INCLUIR DE SERIE. USAR ORCA 
+   * eviacam o [MouseTrap] (http:live.gnome.org/MouseTrap)  (control del cursor mediante la cabeza) -> SUPLEMENTO
+   * Lupa (xzoom o [elicit](http:rephorm.com/code/elicit/))  INCLUIR DE SERIE. USAR ORCA 
    
 
 
