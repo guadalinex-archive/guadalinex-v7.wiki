@@ -50,12 +50,12 @@ Este manual se publica bajo las condiciones especificadas en la licencia **Creat
 
  1- Lo que necesito saber sobre Software Libre 
 ==
-   * [1- Lo que necesito saber sobre Software Libre:Lo que es SL.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/1-_Lo_que_necesito_saber_sobre_Software_Libre:Lo_que_es_SL.-%5BGuadalinex-V7%5D) 
-   * [1- Lo que necesito saber sobre Software Libre:Lo que no es SL.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/1-_Lo_que_necesito_saber_sobre_Software_Libre:Lo_que_no_es_SL.-%5BGuadalinex-V7%5D) 
-   * [1- Lo que necesito saber sobre Software Libre:Las ventajas de usar SL.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/1-_Lo_que_necesito_saber_sobre_Software_Libre:Las_ventajas_de_usar_SL.-%5BGuadalinex-V7%5D) 
-   * [1- Lo que necesito saber sobre Software Libre:¿ Los inconvenientes?.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/1-_Lo_que_necesito_saber_sobre_Software_Libre:¿_Los_inconvenientes?.-%5BGuadalinex-V7%5D) 
-   * [1- Lo que necesito saber sobre Software Libre:Principales distribuciones.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/1-_Lo_que_necesito_saber_sobre_Software_Libre:Principales_distribuciones.-%5BGuadalinex-V7%5D) 
-   * [1- Lo que necesito saber sobre Software Libre:Aproximación a las licencias de uso.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/1-_Lo_que_necesito_saber_sobre_Software_Libre:Aproximación_a_las_licencias_de_uso.-%5BGuadalinex-V7%5D) 
+   * [Lo que es SL.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/1-_Lo_que_necesito_saber_sobre_Software_Libre:Lo_que_es_SL.-%5BGuadalinex-V7%5D) 
+   * [Lo que no es SL.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/1-_Lo_que_necesito_saber_sobre_Software_Libre:Lo_que_no_es_SL.-%5BGuadalinex-V7%5D) 
+   * [Las ventajas de usar SL.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/1-_Lo_que_necesito_saber_sobre_Software_Libre:Las_ventajas_de_usar_SL.-%5BGuadalinex-V7%5D) 
+   * [¿ Los inconvenientes?.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/1-_Lo_que_necesito_saber_sobre_Software_Libre:¿_Los_inconvenientes?.-%5BGuadalinex-V7%5D) 
+   * [Principales distribuciones.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/1-_Lo_que_necesito_saber_sobre_Software_Libre:Principales_distribuciones.-%5BGuadalinex-V7%5D) 
+   * [Aproximación a las licencias de uso.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/1-_Lo_que_necesito_saber_sobre_Software_Libre:Aproximación_a_las_licencias_de_uso.-%5BGuadalinex-V7%5D) 
 
 
 
@@ -65,8 +65,8 @@ Este manual se publica bajo las condiciones especificadas en la licencia **Creat
 
  2- Un poco de historia sobre Guadalinex 
 ==
-   * [2- Un poco de historia sobre Guadalinex:¿Cómo y dónde surgió Guadalinex?.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/2-_Un_poco_de_historia_sobre_Guadalinex:¿Cómo_y_dónde_surgió_Guadalinex?.-%5BGuadalinex-V7%5D) 
-   * [2- Un poco de historia sobre Guadalinex:Conoce a nuestros usuarios.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/2-_Un_poco_de_historia_sobre_Guadalinex:Conoce_a_nuestros_usuarios.-%5BGuadalinex-V7%5D) 
+   * [¿Cómo y dónde surgió Guadalinex?.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/2-_Un_poco_de_historia_sobre_Guadalinex:¿Cómo_y_dónde_surgió_Guadalinex?.-%5BGuadalinex-V7%5D) 
+   * [Conoce a nuestros usuarios.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/2-_Un_poco_de_historia_sobre_Guadalinex:Conoce_a_nuestros_usuarios.-%5BGuadalinex-V7%5D) 
 
 
 
@@ -113,8 +113,8 @@ Este manual se publica bajo las condiciones especificadas en la licencia **Creat
 
  3- ¿Por dónde empiezo? 
 ==
-   * [3- ¿Por dónde empiezo?:¿Cómo consigo Guadalinex V7?.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/3-_¿Por_dónde_empiezo?:¿Cómo_consigo_Guadalinex_V7?.-%5BGuadalinex-V7%5D) 
-   * [3- ¿Por dónde empiezo?:¿Para qué sirve un disco live?.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/3-_¿Por_dónde_empiezo?:¿Para_qué_sirve_un_disco_live?.-%5BGuadalinex-V7%5D) 
+   * [¿Cómo consigo Guadalinex V7?.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/3-_¿Por_dónde_empiezo?:¿Cómo_consigo_Guadalinex_V7?.-%5BGuadalinex-V7%5D) 
+   * [¿Para qué sirve un disco live?.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/3-_¿Por_dónde_empiezo?:¿Para_qué_sirve_un_disco_live?.-%5BGuadalinex-V7%5D) 
    * [3- ¿Por dónde empiezo?:¿Problemas para arrancar el disco Live desde el lector de CD?.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/3-_¿Por_dónde_empiezo?:¿Problemas_para_arrancar_el_disco_Live_desde_el_lector_de_CD?.-%5BGuadalinex-V7%5D) 
    * [3- ¿Por dónde empiezo?:Prefiero probar antes de instalar.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/3-_¿Por_dónde_empiezo?:Prefiero_probar_antes_de_instalar.-%5BGuadalinex-V7%5D) 
    * [3- ¿Por dónde empiezo?:Menú inicial del disco live.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/3-_¿Por_dónde_empiezo?:Menú_inicial_del_disco_live.-%5BGuadalinex-V7%5D) 
