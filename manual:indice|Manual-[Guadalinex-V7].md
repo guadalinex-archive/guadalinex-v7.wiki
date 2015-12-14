@@ -10,7 +10,7 @@ Este manual se publica bajo las condiciones especificadas en la licencia **Creat
 
  0- PRESENTACIÓN. 
 ==
-   * [0 - Bienvenidos a Guadalinex V7.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/manual:0_-_presentacion:Bienvenidos_a_Guadalinex_V7.-%5BGuadalinex-V7%5D)
+   * [Bienvenidos a Guadalinex V7.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/manual:0_-_presentacion:Bienvenidos_a_Guadalinex_V7.-%5BGuadalinex-V7%5D)
 
 
 
