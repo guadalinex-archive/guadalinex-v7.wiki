@@ -1,24 +1,11 @@
- ¿Para qué sirve un disco live? 
+ ¿Cómo consigo Guadalinex V7? 
 =
 
-Guadalinex V.7 ya está en tus manos, pero te gustaría poder probarla antes de decidir si vas a instalarla. En eso consiste un ***disco live***, es un CD o DVD que contiene un sistema operativo con sus programas y que puedes probar desde el lector de CD sin tener que instalarlo ni modificar nada del disco duro de tu ordenador, es una manera de probar todas las funcionalidades que te ofrece antes de decidir. Una vez que lo has probado y te ha convencido en el escritorio encontrarás un icono que permite su instalación desde el disco live.
+Puedes conseguir tu Guadalinex V.7 de varias formas:
 
-Para probar Guadalinex V.7 tienes que hacerte con un disco live, pero si no tienes posibilidad de hacerte con uno y estás impaciente por probarla, no te preocupes, puedes obtenerla a través de la web de Guadalinex descargándote la imagen ISO de la distribución y luego grabándola en un CD virgen.
+   * Hazte con un CD o DVD de instalación. Pídelo en tu Centro Guadalinfo, Centro TIC o en nuestra web y si no están agotadas las existencias te lo mandamos.
 
-La ***imagen ISO*** es una copia exacta del contenido del CD o DVD de instalación, que además impide la pérdida de información o la modificación de la estructura original durante la descarga.
+   * Descárgate la [imagen ISO](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/manual:14-_glosario_de_terminos:de_la_a_a_la_z#I|imagen_ISO-%5BGuadalinex-V7%5D), grábala después en un CD virgen y ya tienes una copia exacta de tu Guadalinex V.7.
 
-Asociada a la imagen ISO encontramos la ***suma MD5***, que es un código que se genera cuando descargas la imagen ISO y que sirve para verificar que todo el proceso ha sido correcto. Guadalinex incorpora la posibilidad de comprobar la suma MD5.
+Te aconsejamos que visites [nuestra web] (http:www.guadalinex.org/) y te informes, de manera actualizada, cómo puedes conseguir Guadalinex. 
 
-Cuando hayas descargado la imagen ISO  y la tengas guardada en tu ordenador, colócate con el ratón encima del archivo y haces clic con el botón derecho, luego escoges la opción ***Calcular suma MD5*** del menú desplegable.
-
-{manual:3-_por_donde_empiezo:md5sum_1.jpg|Calcular suma MD5}}
-
-Te aparecerá una ventana de aviso informándote que el proceso puede tardar varios minutos, y a continuación ya te dará el resultado del código de la suma.
-
-{manual:3-_por_donde_empiezo:md5sum_3.jpg|Resultado}}
-
-Para saber si todo el proceso se ha realizado correctamente y verificar ese código tienes que acceder a nuestra web de Guadalinex y comparar el código que te damos con el que a ti te ha resultado de la descarga para ver si son iguales, si no es así es que algo ha fallado en la descarga. Vuelve a intentarlo.
-
-Una vez que dispones de Guadalinex V.7, ya sea porque tienes el CD live de instalación o porque te has descargado la imagen ISO de nuestra web, estás listo para probarla.
-
-Debes insertar el CD en el lector y apagar tu ordenador. Luego vuelve a encenderlo y tu equipo arrancará con el contenido del CD live en lugar del disco duro de tu ordenador. En el caso de que no ocurra esto y tu ordenador arranque de forma normal sin cargar Guadalinex V.7, quiere decir que tendrás que entrar a las opciones de la [BIOS](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/manual:14-_glosario_de_terminos:de_la_a_a_la_z#B|BIOS-%5BGuadalinex-V7%5D) y configurar el arranque desde la unidad de CD. Todo este proceso te lo explicamos con detalle en la sección [¿Problemas para arrancar el disco live desde el lector de CD?.](http:forja.guadalinex.org/webs/guadalinexv7/doku.php?id=manual:3-_por_donde_empiezo_:problemas_para_arrancar_el_disco_live_desde_el_lector_de_cd)
