@@ -113,14 +113,14 @@ Este manual se publica bajo las condiciones especificadas en la licencia **Creat
 
  3- ¿Por dónde empiezo? 
 ==
-   * [¿Cómo consigo Guadalinex V7?.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/3-_¿Por_dónde_empiezo?:¿Cómo_consigo_Guadalinex_V7?.-%5BGuadalinex-V7%5D) 
-   * [¿Para qué sirve un disco live?.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/3-_¿Por_dónde_empiezo?:¿Para_qué_sirve_un_disco_live?.-%5BGuadalinex-V7%5D) 
-   * [3- ¿Por dónde empiezo?:¿Problemas para arrancar el disco Live desde el lector de CD?.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/3-_¿Por_dónde_empiezo?:¿Problemas_para_arrancar_el_disco_Live_desde_el_lector_de_CD?.-%5BGuadalinex-V7%5D) 
-   * [3- ¿Por dónde empiezo?:Prefiero probar antes de instalar.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/3-_¿Por_dónde_empiezo?:Prefiero_probar_antes_de_instalar.-%5BGuadalinex-V7%5D) 
-   * [3- ¿Por dónde empiezo?:Menú inicial del disco live.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/3-_¿Por_dónde_empiezo?:Menú_inicial_del_disco_live.-%5BGuadalinex-V7%5D) 
-   * [3- ¿Por dónde empiezo?:Instalando en un equipo que no tiene ningún sistema operativo.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/3-_¿Por_dónde_empiezo?:Instalando_en_un_equipo_que_no_tiene_ningún_sistema_operativo.-%5BGuadalinex-V7%5D)
-   * [3- ¿Por dónde empiezo?:Instalando en un equipo con más de un sistema operativo.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/3-_¿Por_dónde_empiezo?:Instalando_en_un_equipo_con_más_de_un_sistema_operativo.-%5BGuadalinex-V7%5D)
-   * [3- ¿Por dónde empiezo?:Asistente de migración (AMIGU).](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/3-_¿Por_dónde_empiezo?:Asistente_de_migración_(AMIGU).-%5BGuadalinex-V7%5D) 
+   * [¿Cómo consigo Guadalinex V7?.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/¿Cómo_consigo_Guadalinex_V7?.-%5BGuadalinex-V7%5D) 
+   * [¿Para qué sirve un disco live?.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/¿Para_qué_sirve_un_disco_live?.-%5BGuadalinex-V7%5D) 
+   * [¿Problemas para arrancar el disco Live desde el lector de CD?.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/¿Problemas_para_arrancar_el_disco_Live_desde_el_lector_de_CD?.-%5BGuadalinex-V7%5D) 
+   * [Prefiero probar antes de instalar.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/Prefiero_probar_antes_de_instalar.-%5BGuadalinex-V7%5D) 
+   * [Menú inicial del disco live.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/Menú_inicial_del_disco_live.-%5BGuadalinex-V7%5D) 
+   * [Instalando en un equipo que no tiene ningún sistema operativo.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/Instalando_en_un_equipo_que_no_tiene_ningún_sistema_operativo.-%5BGuadalinex-V7%5D)
+   * [Instalando en un equipo con más de un sistema operativo.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/Instalando_en_un_equipo_con_más_de_un_sistema_operativo.-%5BGuadalinex-V7%5D)
+   * [Asistente de migración (AMIGU).](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/3-_¿Por_dónde_empiezo?:Asistente_de_migración_(AMIGU).-%5BGuadalinex-V7%5D) 
 
 
 
