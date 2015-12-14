@@ -17,7 +17,7 @@ Debes especificar tres campos:
 
 <WRAP round important>OJO!!!!!!! Mistelix sólo incluye carpetas de fotos, no intentes agregar fotos una a una porque no incorpora archivos sueltos de imágenes.</WRAP>
 
- * **Tipo de proyecto**: aquí debes marcar la [manual:14-_glosario_de_terminos:de_la_a_a_la_z#C|casilla de verificación](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/manual:14-_glosario_de_terminos:de_la_a_a_la_z#C|casilla_de_verificación-%5BGuadalinex-V7%5D) de la opción ***Proyecto de diapositivas*** y escoger la resolución de las fotografías que mejor te convenga.
+ * **Tipo de proyecto**: aquí debes marcar la [casilla de verificación](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/manual:14-_glosario_de_terminos:de_la_a_a_la_z#C|casilla_de_verificación-%5BGuadalinex-V7%5D) de la opción ***Proyecto de diapositivas*** y escoger la resolución de las fotografías que mejor te convenga.
 
 Una vez que has especificado todos estos datos haz clic en el botón ***Aceptar***.
 
