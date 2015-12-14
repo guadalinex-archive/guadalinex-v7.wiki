@@ -1,0 +1,14 @@
+ Añado fotos al Gimp 
+=
+
+
+Lo primero que necesitas para empezar a manejar Gimp es añadir fotos que te permitan aprender a manipularlas, rectificarlas y retocarlas.
+
+Para añadir una foto o imagen, colócate con el ratón en la ventana que contiene la barra de menús y haces clic en el menú **Archivo→Abrir.** 
+
+Te aparecerá la ventana del administrador de archivos Nautilus donde debes rescatar tu foto de aquella parte del disco duro donde la tengas guardada.
+
+Una vez que la hayas añadido, ya la verás colocada en la parte central de la ventana que tiene la barra de menús.
+
+{manual:12-_sacando_el_maximo_partido_a_mi_tiempo_libre:anadir_foto_gimp.gif?90|Añadir foto}}
+
