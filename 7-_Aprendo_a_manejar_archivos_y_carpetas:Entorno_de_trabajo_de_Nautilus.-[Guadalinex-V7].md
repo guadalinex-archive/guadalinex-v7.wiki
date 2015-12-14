@@ -1,13 +1,13 @@
  Entorno de trabajo de Nautilus 
 =
 
-*-Barra de título:** espacio destinado a mostrar el título de la ventana, que engloba el nombre de la carpeta que has abierto, y el nombre del programa que estás utilizando, en este caso, nuestro navegador de archivos Nautilus. En la barra de título se encuentran los botones para [minimizar](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/manual:14-_glosario_de_terminos:de_la_a_a_la_z#M|minimizar-%5BGuadalinex-V7%5D), [maximizar, o cerrar la ventana.]
+* **-Barra de título:** espacio destinado a mostrar el título de la ventana, que engloba el nombre de la carpeta que has abierto, y el nombre del programa que estás utilizando, en este caso, nuestro navegador de archivos Nautilus. En la barra de título se encuentran los botones para [minimizar](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/manual:14-_glosario_de_terminos:de_la_a_a_la_z#M|minimizar-%5BGuadalinex-V7%5D), [maximizar, o cerrar la ventana.]
 {manual:7-_aprendo_a_manejar_archivos_y_carpetas:barra_tritulo_nautilus.png|Barra de título}}
 
-*-Barra de menús:** espacio situado debajo de la barra de título. Contiene una serie de opciones a elegir por el usuario para realizar determinadas tareas en el administrador de archivos. Estas opciones se recogen a modo de 6 menús desplegables: Archivo, Editar, Ver, Ir, Marcadores, y Ayuda.
+* **-Barra de menús:** espacio situado debajo de la barra de título. Contiene una serie de opciones a elegir por el usuario para realizar determinadas tareas en el administrador de archivos. Estas opciones se recogen a modo de 6 menús desplegables: Archivo, Editar, Ver, Ir, Marcadores, y Ayuda.
 {manual:7-_aprendo_a_manejar_archivos_y_carpetas:barra_menus_nautilus.png|Barra de menús}}
 
-*-Barra de herramientas:** espacio ubicado debajo de la barra de menús. Contiene botones que representan aquellas tareas que más utilizas para moverte por el entorno del administrador de archivos. Estos botones se resumen en:
+* **-Barra de herramientas:** espacio ubicado debajo de la barra de menús. Contiene botones que representan aquellas tareas que más utilizas para moverte por el entorno del administrador de archivos. Estos botones se resumen en:
 {manual:7-_aprendo_a_manejar_archivos_y_carpetas:barra_herramientas_nautilus.png|Barra de herramientas}}
 
   *  Botón con flecha a la izquierda ***Atrás***: para acceder a la carpeta anterior utilizada.
