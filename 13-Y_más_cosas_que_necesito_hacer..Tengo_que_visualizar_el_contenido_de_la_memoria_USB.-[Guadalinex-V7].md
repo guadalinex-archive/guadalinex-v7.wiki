@@ -12,7 +12,7 @@ En el entorno de Guadalinex y de Linux, estas memorias tienen que ser conectadas
 Y ahora vamos a explicarte las partes de ese proceso de montaje y desmontaje de este dispositivo de almacenamiento.
 
 
-   * [Conecto/monto la memoria USB.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/Conecto/monto_la_memoria_USB.-%5BGuadalinex-V7%5D)
+   * [Conecto/monto la memoria USB.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/monto_la_memoria_USB.-%5BGuadalinex-V7%5D)
 
-   * [Desconecto/desmonto la memoria USB.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/Desconecto/desmonto_la_memoria_USB.-%5BGuadalinex-V7%5D)
+   * [Desconecto/desmonto la memoria USB.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/desmonto_la_memoria_USB.-%5BGuadalinex-V7%5D)
 
