@@ -50,6 +50,3 @@ http:www.gnu.org/philosophy/categories.es.html#OpenSource
 
 http:es.wikipedia.org/wiki/Software_propietario</WRAP>
 
-------------------------------------
-*Anterior**: [.:lo_que_es_sl|Lo que es SL](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/.:lo_que_es_sl|Lo_que_es_SL-%5BGuadalinex-V7%5D)
-*Siguiente**: [.:las_ventajas_de_usar_sl|Las ventajas de usar SL](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/.:las_ventajas_de_usar_sl|Las_ventajas_de_usar_SL-%5BGuadalinex-V7%5D)
