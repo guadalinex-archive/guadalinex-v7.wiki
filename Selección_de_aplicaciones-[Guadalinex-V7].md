@@ -219,7 +219,7 @@ Usa esta [plantilla] (https://github.com/junta-de-andalucia/guadalinex-V7/wiki/p
 
 [gbrainy ](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/ev_gbrainy_v7_|_gbrainy_-%5BGuadalinex-V7%5D)
 
-[estor de colecciones (gcstar) ](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/ev_gcstar_v7|_Gestor_de_colecciones_(gcstar)_-%5BGuadalinex-V7%5D)
+[Gestor de colecciones (gcstar) ](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/ev_gcstar_v7|_Gestor_de_colecciones_(gcstar)_-%5BGuadalinex-V7%5D)
 
 [Gestores de Bluetooth](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/ev_bluetooth_v7_|_Gestores_de_Bluetooth-%5BGuadalinex-V7%5D)
 
