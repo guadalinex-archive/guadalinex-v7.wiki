@@ -299,12 +299,12 @@ Este manual se publica bajo las condiciones especificadas en la licencia **Creat
 
  9- Todos los usuarios cuentan.Accesibilidad 
 ==
-   * [ ¿Qué significa la accesibilidad en un sistema operativo?.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/9-_Todos_los_usuarios_cuentan.Accesibilidad:_¿Qué_significa_la_accesibilidad_en_un_sistema_operativo?.-%5BGuadalinex-V7%5D)
-   * [Accesibilidad en el ratón.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/9-_Todos_los_usuarios_cuentan.Accesibilidad:Accesibilidad_en_el_ratón.-%5BGuadalinex-V7%5D) 
-   * [Accesibilidad en el teclado.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/9-_Todos_los_usuarios_cuentan.Accesibilidad:Accesibilidad_en_el_teclado.-%5BGuadalinex-V7%5D) 
-   * [Programa de texto predictivo.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/9-_Todos_los_usuarios_cuentan.Accesibilidad:Programa_de_texto_predictivo.-%5BGuadalinex-V7%5D) 
-   * [Lector de pantalla y magnificador del tamaño.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/9-_Todos_los_usuarios_cuentan.Accesibilidad:Lector_de_pantalla_y_magnificador_del_tamaño.-%5BGuadalinex-V7%5D)
-   * [Teclado en la pantalla.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/9-_Todos_los_usuarios_cuentan.Accesibilidad:Teclado_en_la_pantalla.-%5BGuadalinex-V7%5D) 
+   * [ ¿Qué significa la accesibilidad en un sistema operativo?.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/¿Qué_significa_la_accesibilidad_en_un_sistema_operativo?.-%5BGuadalinex-V7%5D)
+   * [Accesibilidad en el ratón.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/Accesibilidad_en_el_ratón.-%5BGuadalinex-V7%5D) 
+   * [Accesibilidad en el teclado.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/Accesibilidad_en_el_teclado.-%5BGuadalinex-V7%5D) 
+   * [Programa de texto predictivo.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/Programa_de_texto_predictivo.-%5BGuadalinex-V7%5D) 
+   * [Lector de pantalla y magnificador del tamaño.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/Lector_de_pantalla_y_magnificador_del_tamaño.-%5BGuadalinex-V7%5D)
+   * [Teclado en la pantalla.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/Teclado_en_la_pantalla.-%5BGuadalinex-V7%5D) 
 
 
 
@@ -330,12 +330,12 @@ Este manual se publica bajo las condiciones especificadas en la licencia **Creat
 
 = 10- En la oficina con Guadalinex 
 ===
-   * [Creo documentos de texto, cartas, informes, invitaciones...](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/10-_En_la_oficina_con_Guadalinex:Creo_documentos_de_texto,_cartas,_informes,_invitaciones...-%5BGuadalinex-V7%5D) 
-   * [Elaboro hojas de cálculo y estadísticas.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/10-_En_la_oficina_con_Guadalinex:Elaboro_hojas_de_cálculo_y_estadísticas.-%5BGuadalinex-V7%5D) 
-   * [Hago presentaciones en diapositivas.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/10-_En_la_oficina_con_Guadalinex:Hago_presentaciones_en_diapositivas.-%5BGuadalinex-V7%5D) 
-   * [Diseño mi propia base de datos.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/10-_En_la_oficina_con_Guadalinex:Diseño_mi_propia_base_de_datos.-%5BGuadalinex-V7%5D) 
-   * [Modifico un archivo en formato PDF.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/10-_En_la_oficina_con_Guadalinex:Modifico_un_archivo_en_formato_PDF.-%5BGuadalinex-V7%5D) 
-   * [Añado nuevos tipos de letra al procesador de textos.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/10-_En_la_oficina_con_Guadalinex:Añado_nuevos_tipos_de_letra_al_procesador_de_textos.-%5BGuadalinex-V7%5D) 
+   * [Creo documentos de texto, cartas, informes, invitaciones...](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/Creo_documentos_de_texto,_cartas,_informes,_invitaciones...-%5BGuadalinex-V7%5D) 
+   * [Elaboro hojas de cálculo y estadísticas.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/Elaboro_hojas_de_cálculo_y_estadísticas.-%5BGuadalinex-V7%5D) 
+   * [Hago presentaciones en diapositivas.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/Hago_presentaciones_en_diapositivas.-%5BGuadalinex-V7%5D) 
+   * [Diseño mi propia base de datos.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/Diseño_mi_propia_base_de_datos.-%5BGuadalinex-V7%5D) 
+   * [Modifico un archivo en formato PDF.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/Modifico_un_archivo_en_formato_PDF.-%5BGuadalinex-V7%5D) 
+   * [Añado nuevos tipos de letra al procesador de textos.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/Añado_nuevos_tipos_de_letra_al_procesador_de_textos.-%5BGuadalinex-V7%5D) 
 
 
 
