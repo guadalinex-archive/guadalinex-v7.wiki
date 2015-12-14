@@ -248,12 +248,12 @@ Este manual se publica bajo las condiciones especificadas en la licencia **Creat
  7- Aprendo a manejar archivos y carpetas 
 ==
 
-   * [7- Aprendo a manejar archivos y carpetas:Personalizo el administrador de archivos Nautilus.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/7-_Aprendo_a_manejar_archivos_y_carpetas:Personalizo_el_administrador_de_archivos_Nautilus.-%5BGuadalinex-V7%5D) 
-   * [7- Aprendo a manejar archivos y carpetas:Entorno de trabajo de Nautilus.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/7-_Aprendo_a_manejar_archivos_y_carpetas:Entorno_de_trabajo_de_Nautilus.-%5BGuadalinex-V7%5D)
-   * [7- Aprendo a manejar archivos y carpetas:Muchos archivos o ficheros.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/7-_Aprendo_a_manejar_archivos_y_carpetas:Muchos_archivos_o_ficheros.-%5BGuadalinex-V7%5D) 
-   * [7- Aprendo a manejar archivos y carpetas:Muchas carpetas y directorios.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/7-_Aprendo_a_manejar_archivos_y_carpetas:Muchas_carpetas_y_directorios.-%5BGuadalinex-V7%5D)
-   * [7- Aprendo a manejar archivos y carpetas:¿Cómo gestiono mis archivos y carpetas?.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/7-_Aprendo_a_manejar_archivos_y_carpetas:¿Cómo_gestiono_mis_archivos_y_carpetas?.-%5BGuadalinex-V7%5D)
-   * [7- Aprendo a manejar archivos y carpetas:Comprimo y descomprimo archivos.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/7-_Aprendo_a_manejar_archivos_y_carpetas:Comprimo_y_descomprimo_archivos.-%5BGuadalinex-V7%5D) 
+   * [Personalizo el administrador de archivos Nautilus.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/7-_Aprendo_a_manejar_archivos_y_carpetas:Personalizo_el_administrador_de_archivos_Nautilus.-%5BGuadalinex-V7%5D) 
+   * [Entorno de trabajo de Nautilus.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/7-_Aprendo_a_manejar_archivos_y_carpetas:Entorno_de_trabajo_de_Nautilus.-%5BGuadalinex-V7%5D)
+   * [Muchos archivos o ficheros.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/7-_Aprendo_a_manejar_archivos_y_carpetas:Muchos_archivos_o_ficheros.-%5BGuadalinex-V7%5D) 
+   * [Muchas carpetas y directorios.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/7-_Aprendo_a_manejar_archivos_y_carpetas:Muchas_carpetas_y_directorios.-%5BGuadalinex-V7%5D)
+   * [¿Cómo gestiono mis archivos y carpetas?.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/7-_Aprendo_a_manejar_archivos_y_carpetas:¿Cómo_gestiono_mis_archivos_y_carpetas?.-%5BGuadalinex-V7%5D)
+   * [Comprimo y descomprimo archivos.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/7-_Aprendo_a_manejar_archivos_y_carpetas:Comprimo_y_descomprimo_archivos.-%5BGuadalinex-V7%5D) 
 
 
 
@@ -275,9 +275,9 @@ Este manual se publica bajo las condiciones especificadas en la licencia **Creat
 
  8- ¿Quienes son los usuarios de mi sistema? 
 ==
-   * [8- ¿Quienes son los usuarios de mi sistema?:Usuarios.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/8-_¿Quienes_son_los_usuarios_de_mi_sistema?:Usuarios.-%5BGuadalinex-V7%5D) 
-   * [8- ¿Quienes son los usuarios de mi sistema?:Grupos de Usuarios.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/8-_¿Quienes_son_los_usuarios_de_mi_sistema?:Grupos_de_Usuarios.-%5BGuadalinex-V7%5D) 
-   * [8- ¿Quienes son los usuarios de mi sistema?:Permisos y privilegios.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/8-_¿Quienes_son_los_usuarios_de_mi_sistema?:Permisos_y_privilegios.-%5BGuadalinex-V7%5D)
+   * [Usuarios.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/8-_¿Quienes_son_los_usuarios_de_mi_sistema?:Usuarios.-%5BGuadalinex-V7%5D) 
+   * [Grupos de Usuarios.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/8-_¿Quienes_son_los_usuarios_de_mi_sistema?:Grupos_de_Usuarios.-%5BGuadalinex-V7%5D) 
+   * [Permisos y privilegios.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/8-_¿Quienes_son_los_usuarios_de_mi_sistema?:Permisos_y_privilegios.-%5BGuadalinex-V7%5D)
 
 
 
@@ -299,12 +299,12 @@ Este manual se publica bajo las condiciones especificadas en la licencia **Creat
 
  9- Todos los usuarios cuentan.Accesibilidad 
 ==
-   * [9- Todos los usuarios cuentan.Accesibilidad: ¿Qué significa la accesibilidad en un sistema operativo?.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/9-_Todos_los_usuarios_cuentan.Accesibilidad:_¿Qué_significa_la_accesibilidad_en_un_sistema_operativo?.-%5BGuadalinex-V7%5D)
-   * [9- Todos los usuarios cuentan.Accesibilidad:Accesibilidad en el ratón.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/9-_Todos_los_usuarios_cuentan.Accesibilidad:Accesibilidad_en_el_ratón.-%5BGuadalinex-V7%5D) 
-   * [9- Todos los usuarios cuentan.Accesibilidad:Accesibilidad en el teclado.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/9-_Todos_los_usuarios_cuentan.Accesibilidad:Accesibilidad_en_el_teclado.-%5BGuadalinex-V7%5D) 
-   * [9- Todos los usuarios cuentan.Accesibilidad:Programa de texto predictivo.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/9-_Todos_los_usuarios_cuentan.Accesibilidad:Programa_de_texto_predictivo.-%5BGuadalinex-V7%5D) 
-   * [9- Todos los usuarios cuentan.Accesibilidad:Lector de pantalla y magnificador del tamaño.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/9-_Todos_los_usuarios_cuentan.Accesibilidad:Lector_de_pantalla_y_magnificador_del_tamaño.-%5BGuadalinex-V7%5D)
-   * [9- Todos los usuarios cuentan.Accesibilidad:Teclado en la pantalla.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/9-_Todos_los_usuarios_cuentan.Accesibilidad:Teclado_en_la_pantalla.-%5BGuadalinex-V7%5D) 
+   * [ ¿Qué significa la accesibilidad en un sistema operativo?.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/9-_Todos_los_usuarios_cuentan.Accesibilidad:_¿Qué_significa_la_accesibilidad_en_un_sistema_operativo?.-%5BGuadalinex-V7%5D)
+   * [Accesibilidad en el ratón.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/9-_Todos_los_usuarios_cuentan.Accesibilidad:Accesibilidad_en_el_ratón.-%5BGuadalinex-V7%5D) 
+   * [Accesibilidad en el teclado.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/9-_Todos_los_usuarios_cuentan.Accesibilidad:Accesibilidad_en_el_teclado.-%5BGuadalinex-V7%5D) 
+   * [Programa de texto predictivo.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/9-_Todos_los_usuarios_cuentan.Accesibilidad:Programa_de_texto_predictivo.-%5BGuadalinex-V7%5D) 
+   * [Lector de pantalla y magnificador del tamaño.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/9-_Todos_los_usuarios_cuentan.Accesibilidad:Lector_de_pantalla_y_magnificador_del_tamaño.-%5BGuadalinex-V7%5D)
+   * [Teclado en la pantalla.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/9-_Todos_los_usuarios_cuentan.Accesibilidad:Teclado_en_la_pantalla.-%5BGuadalinex-V7%5D) 
 
 
 
@@ -330,12 +330,12 @@ Este manual se publica bajo las condiciones especificadas en la licencia **Creat
 
 = 10- En la oficina con Guadalinex 
 ===
-   * [10- En la oficina con Guadalinex:Creo documentos de texto, cartas, informes, invitaciones...](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/10-_En_la_oficina_con_Guadalinex:Creo_documentos_de_texto,_cartas,_informes,_invitaciones...-%5BGuadalinex-V7%5D) 
-   * [10- En la oficina con Guadalinex:Elaboro hojas de cálculo y estadísticas.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/10-_En_la_oficina_con_Guadalinex:Elaboro_hojas_de_cálculo_y_estadísticas.-%5BGuadalinex-V7%5D) 
-   * [10- En la oficina con Guadalinex:Hago presentaciones en diapositivas.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/10-_En_la_oficina_con_Guadalinex:Hago_presentaciones_en_diapositivas.-%5BGuadalinex-V7%5D) 
-   * [10- En la oficina con Guadalinex:Diseño mi propia base de datos.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/10-_En_la_oficina_con_Guadalinex:Diseño_mi_propia_base_de_datos.-%5BGuadalinex-V7%5D) 
-   * [10- En la oficina con Guadalinex:Modifico un archivo en formato PDF.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/10-_En_la_oficina_con_Guadalinex:Modifico_un_archivo_en_formato_PDF.-%5BGuadalinex-V7%5D) 
-   * [10- En la oficina con Guadalinex:Añado nuevos tipos de letra al procesador de textos.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/10-_En_la_oficina_con_Guadalinex:Añado_nuevos_tipos_de_letra_al_procesador_de_textos.-%5BGuadalinex-V7%5D) 
+   * [Creo documentos de texto, cartas, informes, invitaciones...](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/10-_En_la_oficina_con_Guadalinex:Creo_documentos_de_texto,_cartas,_informes,_invitaciones...-%5BGuadalinex-V7%5D) 
+   * [Elaboro hojas de cálculo y estadísticas.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/10-_En_la_oficina_con_Guadalinex:Elaboro_hojas_de_cálculo_y_estadísticas.-%5BGuadalinex-V7%5D) 
+   * [Hago presentaciones en diapositivas.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/10-_En_la_oficina_con_Guadalinex:Hago_presentaciones_en_diapositivas.-%5BGuadalinex-V7%5D) 
+   * [Diseño mi propia base de datos.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/10-_En_la_oficina_con_Guadalinex:Diseño_mi_propia_base_de_datos.-%5BGuadalinex-V7%5D) 
+   * [Modifico un archivo en formato PDF.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/10-_En_la_oficina_con_Guadalinex:Modifico_un_archivo_en_formato_PDF.-%5BGuadalinex-V7%5D) 
+   * [Añado nuevos tipos de letra al procesador de textos.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/10-_En_la_oficina_con_Guadalinex:Añado_nuevos_tipos_de_letra_al_procesador_de_textos.-%5BGuadalinex-V7%5D) 
 
 
 
@@ -358,12 +358,12 @@ Este manual se publica bajo las condiciones especificadas en la licencia **Creat
 
  11- Navego por la red de forma rápida y segura 
 ==
-   * [11- Navego por la red de forma rápida y segura:¿Cómo me conecto a Internet?.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/11-_Navego_por_la_red_de_forma_rápida_y_segura:¿Cómo_me_conecto_a_Internet?.-%5BGuadalinex-V7%5D) 
-   * [11- Navego por la red de forma rápida y segura:Aprendo a utilizar el navegador Firefox.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/11-_Navego_por_la_red_de_forma_rápida_y_segura:Aprendo_a_utilizar_el_navegador_Firefox.-%5BGuadalinex-V7%5D) 
-   * [11- Navego por la red de forma rápida y segura:Correo electrónico y agenda.2x1 con Evolution.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/11-_Navego_por_la_red_de_forma_rápida_y_segura:Correo_electrónico_y_agenda.2x1_con_Evolution.-%5BGuadalinex-V7%5D)
-   * [11- Navego por la red de forma rápida y segura:Hablo con los míos por mensajería instantánea.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/11-_Navego_por_la_red_de_forma_rápida_y_segura:Hablo_con_los_míos_por_mensajería_instantánea.-%5BGuadalinex-V7%5D) 
-   * [11- Navego por la red de forma rápida y segura:Todas mis redes sociales desde un único programa.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/11-_Navego_por_la_red_de_forma_rápida_y_segura:Todas_mis_redes_sociales_desde_un_único_programa.-%5BGuadalinex-V7%5D) 
-   * [11- Navego por la red de forma rápida y segura:¿En que consiste el control parental?.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/11-_Navego_por_la_red_de_forma_rápida_y_segura:¿En_que_consiste_el_control_parental?.-%5BGuadalinex-V7%5D) 
+   * [¿Cómo me conecto a Internet?.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/11-_Navego_por_la_red_de_forma_rápida_y_segura:¿Cómo_me_conecto_a_Internet?.-%5BGuadalinex-V7%5D) 
+   * [Aprendo a utilizar el navegador Firefox.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/11-_Navego_por_la_red_de_forma_rápida_y_segura:Aprendo_a_utilizar_el_navegador_Firefox.-%5BGuadalinex-V7%5D) 
+   * [Correo electrónico y agenda.2x1 con Evolution.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/11-_Navego_por_la_red_de_forma_rápida_y_segura:Correo_electrónico_y_agenda.2x1_con_Evolution.-%5BGuadalinex-V7%5D)
+   * [Hablo con los míos por mensajería instantánea.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/11-_Navego_por_la_red_de_forma_rápida_y_segura:Hablo_con_los_míos_por_mensajería_instantánea.-%5BGuadalinex-V7%5D) 
+   * [Todas mis redes sociales desde un único programa.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/11-_Navego_por_la_red_de_forma_rápida_y_segura:Todas_mis_redes_sociales_desde_un_único_programa.-%5BGuadalinex-V7%5D) 
+   * [¿En que consiste el control parental?.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/11-_Navego_por_la_red_de_forma_rápida_y_segura:¿En_que_consiste_el_control_parental?.-%5BGuadalinex-V7%5D) 
 
 
 
@@ -389,12 +389,12 @@ Este manual se publica bajo las condiciones especificadas en la licencia **Creat
 
  12- Sacando el máximo partido a mi tiempo libre 
 ==
-   * [12- Sacando el máximo partido a mi tiempo libre:Quiero pasar mis fotos de la cámara al ordenador.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/12-_Sacando_el_máximo_partido_a_mi_tiempo_libre:Quiero_pasar_mis_fotos_de_la_cámara_al_ordenador.-%5BGuadalinex-V7%5D) 
-   * [12- Sacando el máximo partido a mi tiempo libre:Montajes y retoques fotográficos profesionales.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/12-_Sacando_el_máximo_partido_a_mi_tiempo_libre:Montajes_y_retoques_fotográficos_profesionales.-%5BGuadalinex-V7%5D) 
-   * [12- Sacando el máximo partido a mi tiempo libre:Escucho música en mi ordenador.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/12-_Sacando_el_máximo_partido_a_mi_tiempo_libre:Escucho_música_en_mi_ordenador.-%5BGuadalinex-V7%5D)
-   * [12- Sacando el máximo partido a mi tiempo libre:El cine en casa.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/12-_Sacando_el_máximo_partido_a_mi_tiempo_libre:El_cine_en_casa.-%5BGuadalinex-V7%5D) 
-   * [12- Sacando el máximo partido a mi tiempo libre:Creo DVDs con presentaciones de fotos o vídeos.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/12-_Sacando_el_máximo_partido_a_mi_tiempo_libre:Creo_DVDs_con_presentaciones_de_fotos_o_vídeos.-%5BGuadalinex-V7%5D)
-   * [12- Sacando el máximo partido a mi tiempo libre:Por fin puedo organizar mis colecciones de películas, música, libros, etc...](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/12-_Sacando_el_máximo_partido_a_mi_tiempo_libre:Por_fin_puedo_organizar_mis_colecciones_de_películas,_música,_libros,_etc...-%5BGuadalinex-V7%5D) 
+   * [Quiero pasar mis fotos de la cámara al ordenador.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/12-_Sacando_el_máximo_partido_a_mi_tiempo_libre:Quiero_pasar_mis_fotos_de_la_cámara_al_ordenador.-%5BGuadalinex-V7%5D) 
+   * [Montajes y retoques fotográficos profesionales.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/12-_Sacando_el_máximo_partido_a_mi_tiempo_libre:Montajes_y_retoques_fotográficos_profesionales.-%5BGuadalinex-V7%5D) 
+   * [Escucho música en mi ordenador.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/12-_Sacando_el_máximo_partido_a_mi_tiempo_libre:Escucho_música_en_mi_ordenador.-%5BGuadalinex-V7%5D)
+   * [El cine en casa.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/12-_Sacando_el_máximo_partido_a_mi_tiempo_libre:El_cine_en_casa.-%5BGuadalinex-V7%5D) 
+   * [Creo DVDs con presentaciones de fotos o vídeos.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/12-_Sacando_el_máximo_partido_a_mi_tiempo_libre:Creo_DVDs_con_presentaciones_de_fotos_o_vídeos.-%5BGuadalinex-V7%5D)
+   * [Por fin puedo organizar mis colecciones de películas, música, libros, etc...](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/12-_Sacando_el_máximo_partido_a_mi_tiempo_libre:Por_fin_puedo_organizar_mis_colecciones_de_películas,_música,_libros,_etc...-%5BGuadalinex-V7%5D) 
 
 
 
@@ -413,12 +413,12 @@ Este manual se publica bajo las condiciones especificadas en la licencia **Creat
 
  13- Y más cosas que necesito hacer... 
 ==
-   * [13-Y más cosas que necesito hacer..Quiero grabar mis archivos en un CD.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/13-Y_más_cosas_que_necesito_hacer..Quiero_grabar_mis_archivos_en_un_CD.-%5BGuadalinex-V7%5D) 
-   * [13-Y más cosas que necesito hacer..Tengo que visualizar el contenido de la memoria USB.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/13-Y_más_cosas_que_necesito_hacer..Tengo_que_visualizar_el_contenido_de_la_memoria_USB.-%5BGuadalinex-V7%5D) 
-   * [13-Y más cosas que necesito hacer..La importancia de hacer copias de seguridad.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/13-Y_más_cosas_que_necesito_hacer..La_importancia_de_hacer_copias_de_seguridad.-%5BGuadalinex-V7%5D)
-   * [13-Y más cosas que necesito hacer..Necesito hacer una captura.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/13-Y_más_cosas_que_necesito_hacer..Necesito_hacer_una_captura.-%5BGuadalinex-V7%5D) 
-   * [13-Y más cosas que necesito hacer..Instalando una impresora.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/13-Y_más_cosas_que_necesito_hacer..Instalando_una_impresora.-%5BGuadalinex-V7%5D) 
-   * [13-Y más cosas que necesito hacer..¿Cómo funcionan las tecnologías basadas en Bluetooth?.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/13-Y_más_cosas_que_necesito_hacer..¿Cómo_funcionan_las_tecnologías_basadas_en_Bluetooth?.-%5BGuadalinex-V7%5D) 
+   * [Quiero grabar mis archivos en un CD.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/13-Y_más_cosas_que_necesito_hacer..Quiero_grabar_mis_archivos_en_un_CD.-%5BGuadalinex-V7%5D) 
+   * [Tengo que visualizar el contenido de la memoria USB.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/13-Y_más_cosas_que_necesito_hacer..Tengo_que_visualizar_el_contenido_de_la_memoria_USB.-%5BGuadalinex-V7%5D) 
+   * [La importancia de hacer copias de seguridad.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/13-Y_más_cosas_que_necesito_hacer..La_importancia_de_hacer_copias_de_seguridad.-%5BGuadalinex-V7%5D)
+   * [Necesito hacer una captura.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/13-Y_más_cosas_que_necesito_hacer..Necesito_hacer_una_captura.-%5BGuadalinex-V7%5D) 
+   * [Instalando una impresora.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/13-Y_más_cosas_que_necesito_hacer..Instalando_una_impresora.-%5BGuadalinex-V7%5D) 
+   * [¿Cómo funcionan las tecnologías basadas en Bluetooth?.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/13-Y_más_cosas_que_necesito_hacer..¿Cómo_funcionan_las_tecnologías_basadas_en_Bluetooth?.-%5BGuadalinex-V7%5D) 
 
 
 
@@ -429,7 +429,7 @@ Este manual se publica bajo las condiciones especificadas en la licencia **Creat
 
  14- Novedades de la V7 
 ==
-   * [14- Novedades de la V7:Nuestras mejoras y novedades.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/14-_Novedades_de_la_V7:Nuestras_mejoras_y_novedades.-%5BGuadalinex-V7%5D) 
+   * [Nuestras mejoras y novedades.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/14-_Novedades_de_la_V7:Nuestras_mejoras_y_novedades.-%5BGuadalinex-V7%5D) 
 
 
 
@@ -442,7 +442,7 @@ Este manual se publica bajo las condiciones especificadas en la licencia **Creat
 
  15- Para los que quieran más. 
 ==
- * [15- Para los que quieran más:Colaboro con Guadalinex.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/15-_Para_los_que_quieran_más:Colaboro_con_Guadalinex.-%5BGuadalinex-V7%5D) 
+ * [Colaboro con Guadalinex.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/15-_Para_los_que_quieran_más:Colaboro_con_Guadalinex.-%5BGuadalinex-V7%5D) 
 
 
 
@@ -471,17 +471,3 @@ Este manual se publica bajo las condiciones especificadas en la licencia **Creat
 
 
 
-
-
- 
-
-
-
-
-
-
-
-
- 
- 
- 
