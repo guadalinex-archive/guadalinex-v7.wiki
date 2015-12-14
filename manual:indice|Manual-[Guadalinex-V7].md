@@ -137,11 +137,11 @@ Este manual se publica bajo las condiciones especificadas en la licencia **Creat
 
  4- Conociendo el escritorio,¿clásico o moderno? 
 ==
-   * [4- Conociendo el escritorio,¿clásico o moderno?:Echo un vistazo general.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/4-_Conociendo_el_escritorio,¿clásico_o_moderno?:Echo_un_vistazo_general.-%5BGuadalinex-V7%5D) 
-   * [4- Conociendo el escritorio,¿clásico o moderno?:Miro lo que hay en el panel superior.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/4-_Conociendo_el_escritorio,¿clásico_o_moderno?:Miro_lo_que_hay_en_el_panel_superior.-%5BGuadalinex-V7%5D) 
-   * [4- Conociendo el escritorio,¿clásico o moderno?:Panel inferior con diseño clásico.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/4-_Conociendo_el_escritorio,¿clásico_o_moderno?:Panel_inferior_con_diseño_clásico.-%5BGuadalinex-V7%5D) 
-   * [4- Conociendo el escritorio,¿clásico o moderno?:Panel inferior con diseño moderno.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/4-_Conociendo_el_escritorio,¿clásico_o_moderno?:Panel_inferior_con_diseño_moderno.-%5BGuadalinex-V7%5D) 
-   * [4- Conociendo el escritorio,¿clásico o moderno?:Parte central del escritorio.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/4-_Conociendo_el_escritorio,¿clásico_o_moderno?:Parte_central_del_escritorio.-%5BGuadalinex-V7%5D) 
+   * [Echo un vistazo general.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/4-_Conociendo_el_escritorio,¿clásico_o_moderno?:Echo_un_vistazo_general.-%5BGuadalinex-V7%5D) 
+   * [Miro lo que hay en el panel superior.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/4-_Conociendo_el_escritorio,¿clásico_o_moderno?:Miro_lo_que_hay_en_el_panel_superior.-%5BGuadalinex-V7%5D) 
+   * [Panel inferior con diseño clásico.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/4-_Conociendo_el_escritorio,¿clásico_o_moderno?:Panel_inferior_con_diseño_clásico.-%5BGuadalinex-V7%5D) 
+   * [Panel inferior con diseño moderno.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/4-_Conociendo_el_escritorio,¿clásico_o_moderno?:Panel_inferior_con_diseño_moderno.-%5BGuadalinex-V7%5D) 
+   * [Parte central del escritorio.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/4-_Conociendo_el_escritorio,¿clásico_o_moderno?:Parte_central_del_escritorio.-%5BGuadalinex-V7%5D) 
   
 
 
@@ -180,21 +180,21 @@ Este manual se publica bajo las condiciones especificadas en la licencia **Creat
 
  5- Personalizo el sistema a mi gusto 
 ==
-   * [5- Personalizo el sistema a mi gusto:Ratón.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/5-_Personalizo_el_sistema_a_mi_gusto:Ratón.-%5BGuadalinex-V7%5D) 
-   * [5- Personalizo el sistema a mi gusto:Teclado.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/5-_Personalizo_el_sistema_a_mi_gusto:Teclado.-%5BGuadalinex-V7%5D) 
-   * [5- Personalizo el sistema a mi gusto:Apariencia de las ventanas.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/5-_Personalizo_el_sistema_a_mi_gusto:Apariencia_de_las_ventanas.-%5BGuadalinex-V7%5D) 
-   * [5- Personalizo el sistema a mi gusto:Salvapantallas.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/5-_Personalizo_el_sistema_a_mi_gusto:Salvapantallas.-%5BGuadalinex-V7%5D) 
-   * [5- Personalizo el sistema a mi gusto:Fondo de escritorio.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/5-_Personalizo_el_sistema_a_mi_gusto:Fondo_de_escritorio.-%5BGuadalinex-V7%5D) 
-   * [5- Personalizo el sistema a mi gusto:Lanzadores.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/5-_Personalizo_el_sistema_a_mi_gusto:Lanzadores.-%5BGuadalinex-V7%5D) 
-   * [5- Personalizo el sistema a mi gusto:Paneles y applets.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/5-_Personalizo_el_sistema_a_mi_gusto:Paneles_y_applets.-%5BGuadalinex-V7%5D) 
-   * [5- Personalizo el sistema a mi gusto:Sonido.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/5-_Personalizo_el_sistema_a_mi_gusto:Sonido.-%5BGuadalinex-V7%5D) 
-   * [5- Personalizo el sistema a mi gusto:Atajos de teclado.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/5-_Personalizo_el_sistema_a_mi_gusto:Atajos_de_teclado.-%5BGuadalinex-V7%5D) 
-   * [5- Personalizo el sistema a mi gusto:Tipos de letra.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/5-_Personalizo_el_sistema_a_mi_gusto:Tipos_de_letra.-%5BGuadalinex-V7%5D) 
-   * [5- Personalizo el sistema a mi gusto:Cambio mi contraseña personal.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/5-_Personalizo_el_sistema_a_mi_gusto:Cambio_mi_contraseña_personal.-%5BGuadalinex-V7%5D) 
-   * [5- Personalizo el sistema a mi gusto:Consulto información técnica sobre el sistema.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/5-_Personalizo_el_sistema_a_mi_gusto:Consulto_información_técnica_sobre_el_sistema.-%5BGuadalinex-V7%5D) 
-   * [5- Personalizo el sistema a mi gusto:Edito el menú de arranque.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/5-_Personalizo_el_sistema_a_mi_gusto:Edito_el_menú_de_arranque.-%5BGuadalinex-V7%5D) 
-   * [5- Personalizo el sistema a mi gusto:Abro un programa automáticamente con el inicio de sesión.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/5-_Personalizo_el_sistema_a_mi_gusto:Abro_un_programa_automáticamente_con_el_inicio_de_sesión.-%5BGuadalinex-V7%5D)
-   * [5- Personalizo el sistema a mi gusto:Añado usuarios a la pantalla de acceso al sistema.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/5-_Personalizo_el_sistema_a_mi_gusto:Añado_usuarios_a_la_pantalla_de_acceso_al_sistema.-%5BGuadalinex-V7%5D)
+   * [Ratón.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/5-_Personalizo_el_sistema_a_mi_gusto:Ratón.-%5BGuadalinex-V7%5D) 
+   * [Teclado.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/5-_Personalizo_el_sistema_a_mi_gusto:Teclado.-%5BGuadalinex-V7%5D) 
+   * [Apariencia de las ventanas.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/5-_Personalizo_el_sistema_a_mi_gusto:Apariencia_de_las_ventanas.-%5BGuadalinex-V7%5D) 
+   * [Salvapantallas.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/5-_Personalizo_el_sistema_a_mi_gusto:Salvapantallas.-%5BGuadalinex-V7%5D) 
+   * [Fondo de escritorio.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/5-_Personalizo_el_sistema_a_mi_gusto:Fondo_de_escritorio.-%5BGuadalinex-V7%5D) 
+   * [Lanzadores.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/5-_Personalizo_el_sistema_a_mi_gusto:Lanzadores.-%5BGuadalinex-V7%5D) 
+   * [Paneles y applets.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/5-_Personalizo_el_sistema_a_mi_gusto:Paneles_y_applets.-%5BGuadalinex-V7%5D) 
+   * [Sonido.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/5-_Personalizo_el_sistema_a_mi_gusto:Sonido.-%5BGuadalinex-V7%5D) 
+   * [Atajos de teclado.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/5-_Personalizo_el_sistema_a_mi_gusto:Atajos_de_teclado.-%5BGuadalinex-V7%5D) 
+   * [Tipos de letra.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/5-_Personalizo_el_sistema_a_mi_gusto:Tipos_de_letra.-%5BGuadalinex-V7%5D) 
+   * [Cambio mi contraseña personal.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/5-_Personalizo_el_sistema_a_mi_gusto:Cambio_mi_contraseña_personal.-%5BGuadalinex-V7%5D) 
+   * [Consulto información técnica sobre el sistema.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/5-_Personalizo_el_sistema_a_mi_gusto:Consulto_información_técnica_sobre_el_sistema.-%5BGuadalinex-V7%5D) 
+   * [Edito el menú de arranque.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/5-_Personalizo_el_sistema_a_mi_gusto:Edito_el_menú_de_arranque.-%5BGuadalinex-V7%5D) 
+   * [Abro un programa automáticamente con el inicio de sesión.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/5-_Personalizo_el_sistema_a_mi_gusto:Abro_un_programa_automáticamente_con_el_inicio_de_sesión.-%5BGuadalinex-V7%5D)
+   * [Añado usuarios a la pantalla de acceso al sistema.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/5-_Personalizo_el_sistema_a_mi_gusto:Añado_usuarios_a_la_pantalla_de_acceso_al_sistema.-%5BGuadalinex-V7%5D)
 
 
 
@@ -220,13 +220,13 @@ Este manual se publica bajo las condiciones especificadas en la licencia **Creat
 
  6- Añado,quito y actualizo programas a medida 
 ==
-   * [6- Añado,quito y actualizo programas a medida:Introducción.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/6-_Añado,quito_y_actualizo_programas_a_medida:Introducción.-%5BGuadalinex-V7%5D) 
-   * [6- Añado,quito y actualizo programas a medida:Tengo actualizaciones del sistema pendientes.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/6-_Añado,quito_y_actualizo_programas_a_medida:Tengo_actualizaciones_del_sistema_pendientes.-%5BGuadalinex-V7%5D) 
-   * [6- Añado,quito y actualizo programas a medida:"Añadir y quitar..." programas.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/6-_Añado,quito_y_actualizo_programas_a_medida:"Añadir_y_quitar..."_programas.-%5BGuadalinex-V7%5D)
-   * [6- Añado,quito y actualizo programas a medida:Busco programas, instalo y actualizo con Synaptic.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/6-_Añado,quito_y_actualizo_programas_a_medida:Busco_programas,_instalo_y_actualizo_con_Synaptic.-%5BGuadalinex-V7%5D)
-   * [6- Añado,quito y actualizo programas a medida:Extras no incluidos.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/6-_Añado,quito_y_actualizo_programas_a_medida:Extras_no_incluidos.-%5BGuadalinex-V7%5D)
-   * [6- Añado,quito y actualizo programas a medida:Instalo software desde mi navegador Firefox.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/6-_Añado,quito_y_actualizo_programas_a_medida:Instalo_software_desde_mi_navegador_Firefox.-%5BGuadalinex-V7%5D) 
-   * [6- Añado,quito y actualizo programas a medida:¿Desde dónde descargo y actualizo Guadalinex?.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/6-_Añado,quito_y_actualizo_programas_a_medida:¿Desde_dónde_descargo_y_actualizo_Guadalinex?.-%5BGuadalinex-V7%5D) 
+   * [Introducción.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/6-_Añado,quito_y_actualizo_programas_a_medida:Introducción.-%5BGuadalinex-V7%5D) 
+   * [Tengo actualizaciones del sistema pendientes.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/6-_Añado,quito_y_actualizo_programas_a_medida:Tengo_actualizaciones_del_sistema_pendientes.-%5BGuadalinex-V7%5D) 
+   * ["Añadir y quitar..." programas.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/6-_Añado,quito_y_actualizo_programas_a_medida:"Añadir_y_quitar..."_programas.-%5BGuadalinex-V7%5D)
+   * [Busco programas, instalo y actualizo con Synaptic.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/6-_Añado,quito_y_actualizo_programas_a_medida:Busco_programas,_instalo_y_actualizo_con_Synaptic.-%5BGuadalinex-V7%5D)
+   * [Extras no incluidos.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/6-_Añado,quito_y_actualizo_programas_a_medida:Extras_no_incluidos.-%5BGuadalinex-V7%5D)
+   * [Instalo software desde mi navegador Firefox.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/6-_Añado,quito_y_actualizo_programas_a_medida:Instalo_software_desde_mi_navegador_Firefox.-%5BGuadalinex-V7%5D) 
+   * [¿Desde dónde descargo y actualizo Guadalinex?.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/6-_Añado,quito_y_actualizo_programas_a_medida:¿Desde_dónde_descargo_y_actualizo_Guadalinex?.-%5BGuadalinex-V7%5D) 
 
 
 
