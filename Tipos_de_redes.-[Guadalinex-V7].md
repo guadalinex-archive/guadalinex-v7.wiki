@@ -1,7 +1,7 @@
  Tipos de redes 
 =
 
-Partiendo de la base de que ya tenemos nuestra [tarjeta de red](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/manual:14-_glosario_de_terminos:de_la_a_a_la_z#T|tarjeta_de_red-%5BGuadalinex-V7%5D), los [drivers instalados para hacerla funcionar correctamente y nuestro contrato de [manual:14-_glosario_de_terminos:de_la_a_a_la_z#A|ADSL](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/manual:14-_glosario_de_terminos:de_la_a_a_la_z#T|tarjeta_de_red-%5BGuadalinex-V7%5D) con la compañía telefónica o con otro proveedor diferente, vamos a pasar a explicarte los diferentes tipos de conexiones que puedes tener.
+Partiendo de la base de que ya tenemos nuestra [tarjeta de red](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/manual:14-_glosario_de_terminos:de_la_a_a_la_z#T|tarjeta_de_red-%5BGuadalinex-V7%5D), los [drivers instalados para hacerla funcionar correctamente y nuestro contrato de [ADSL](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/manual:14-_glosario_de_terminos:de_la_a_a_la_z#T|tarjeta_de_red-%5BGuadalinex-V7%5D) con la compañía telefónica o con otro proveedor diferente, vamos a pasar a explicarte los diferentes tipos de conexiones que puedes tener.
 
 Normalmente, cuando contratas tu servicio de conexión debes esperar una media de 15 días para que te activen ese servicio y además recibas en casa un paquete con todos los elementos necesarios para tu conexión.
 
