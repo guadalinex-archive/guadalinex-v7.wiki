@@ -328,7 +328,7 @@ Este manual se publica bajo las condiciones especificadas en la licencia **Creat
 
 
 
-= 10- En la oficina con Guadalinex 
+10- En la oficina con Guadalinex 
 ===
    * [Creo documentos de texto, cartas, informes, invitaciones...](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/Creo_documentos_de_texto,_cartas,_informes,_invitaciones...-%5BGuadalinex-V7%5D) 
    * [Elaboro hojas de cálculo y estadísticas.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/Elaboro_hojas_de_cálculo_y_estadísticas.-%5BGuadalinex-V7%5D) 
