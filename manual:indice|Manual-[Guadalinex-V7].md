@@ -457,7 +457,7 @@ Este manual se publica bajo las condiciones especificadas en la licencia **Creat
  16- Glosario de términos. 
 ==
 
- * [manual:14-_glosario_de_terminos:De la A a la Z.](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/manual:14-_glosario_de_terminos:De_la_A_a_la_Z.-%5BGuadalinex-V7%5D) 
+ * [manual:14-_glosario_de_terminos:De la A a la Z.](https://github.com/junta-de-andalucia/guadalinex-v7/wiki/manual:14-_glosario_de_terminos:de_la_a_a_la_z) 
 
 
 
