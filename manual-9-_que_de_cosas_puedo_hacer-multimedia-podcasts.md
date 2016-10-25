@@ -18,7 +18,7 @@ A partir de este momento Rhythmbox buscará la lista de los episodios de ese pro
 
 **Explicación animada**
 
-&lt;WRAP round info&gt;En el entorno de los podcasts se les llama ***Episodios*** a todos los archivos de sonido disponibles para descargar, que normalmente se presentan en formato mp3.&lt;/WRAP&gt;
+En el entorno de los podcasts se les llama ***Episodios*** a todos los archivos de sonido disponibles para descargar, que normalmente se presentan en formato mp3.
 
 Cuando estás en la sección ***Podcasts*** te aparecen botones nuevos propios de esa sección, como los botones de ***Proveedores*** y ***Episodios*** colocados en la barra de búsqueda y a través de los cuales puedes ir localizando los episodios que quieras escuchar o los proveedores que quieras modificar.
 

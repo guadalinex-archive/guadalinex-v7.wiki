@@ -5,7 +5,7 @@ Aquí podrás especificar, en secciones de media hora y por días de la semana, 
 
 El proceso para configurar las dos opciones anteriores es exactamente igual a como te lo hemos explicado en la sección anterior <a href="http://forja.guadalinex.org/webs/guadalinexv7/doku.php?id=manual:11-_navego_por_la_red_de_forma_rapida_y_segura:uso_del_pc" class="urlextern" title="http://forja.guadalinex.org/webs/guadalinexv7/doku.php?id=manual:11-_navego_por_la_red_de_forma_rapida_y_segura:uso_del_pc">Uso del PC</a>. Incluimos una explicación animada a modo de ejemplo.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/cliente_correo_nanny.gif" class="media" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:cliente_correo_nanny.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/cliente_correo_nanny.gif" title="Cliente de correo" alt="Cliente de correo" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/cliente_correo_nanny.gif" class="media wikilink2" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:cliente_correo_nanny.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/cliente_correo_nanny.gif" title="Cliente de correo" alt="Cliente de correo" class="media" width="90" /></a>
 
 ------------------------------------------------------------------------
 

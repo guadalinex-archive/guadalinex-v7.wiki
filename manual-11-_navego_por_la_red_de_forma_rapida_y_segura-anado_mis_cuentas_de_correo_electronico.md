@@ -31,7 +31,7 @@ Ya sólo te queda hacer clic en el botón de ***Añadir***.
 
 A continuación, observarás que se te han abierto dos ventanas, una en la que aparece la cuenta ya añadida, y otra que representa la lista de tus amigos. Ahora mismo aparece vacía porque todavía no has añadido a ninguno.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/crear_cuenta_nueva_pidgin.gif" class="media" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:crear_cuenta_nueva_pidgin.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/crear_cuenta_nueva_pidgin.gif" title="Crear cuenta nueva" alt="Crear cuenta nueva" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/crear_cuenta_nueva_pidgin.gif" class="media wikilink2" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:crear_cuenta_nueva_pidgin.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/crear_cuenta_nueva_pidgin.gif" title="Crear cuenta nueva" alt="Crear cuenta nueva" class="media" width="90" /></a>
 
 Si quieres añadir más cuentas, haces clic en el botón ***Añadir*** de la ventana de ***cuentas***, tantas veces como cuentas de correo quieras añadir. Si no vas a agregar más cuentas, puedes cerrar esa ventana.
 

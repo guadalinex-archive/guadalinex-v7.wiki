@@ -7,11 +7,11 @@ Hemos querido situarte aquí para explicarte que los paneles son espacios, a mod
 
 Por defecto, tu escritorio incluye dos paneles, el panel superior, que está situado en la parte de arriba de tu escritorio, y el panel inferior, colocado en la parte de abajo.
 
-&lt;WRAP round info&gt;El panel superior suele incluir el menú principal, lanzadores y miniaplicaciones a modo de pequeños iconos, ayudándote a hacer un montón de cosas, y que te explicamos con más detalle en el apartado en el que nos damos <a href="http://forja.guadalinex.org/webs/guadalinexv7/doku.php?id=manual:4-_como_doy_un_paseo_por_el_escritorio_:panel_superior" class="urlextern" title="http://forja.guadalinex.org/webs/guadalinexv7/doku.php?id=manual:4-_como_doy_un_paseo_por_el_escritorio_:panel_superior">un paseo por el escritorio</a>.&lt;/WRAP&gt;
+El panel superior suele incluir el menú principal, lanzadores y miniaplicaciones a modo de pequeños iconos, ayudándote a hacer un montón de cosas, y que te explicamos con más detalle en el apartado en el que nos damos <a href="http://forja.guadalinex.org/webs/guadalinexv7/doku.php?id=manual:4-_como_doy_un_paseo_por_el_escritorio_:panel_superior" class="urlextern" title="http://forja.guadalinex.org/webs/guadalinexv7/doku.php?id=manual:4-_como_doy_un_paseo_por_el_escritorio_:panel_superior">un paseo por el escritorio</a>.
 
 Y el panel inferior, además de contener también otros iconos, se utiliza para albergar las ventanas minimizadas de los programas que tienes abiertos en ese momento.
 
-&lt;WRAP round info&gt;Puedes encontrarte también el término ***Applets*** en el contexto del escritorio y se refiere a las miniaplicaciones, como pequeños programas que cuando haces clic sobre su icono del escritorio se ejecutan automáticamente.&lt;/WRAP&gt;
+Puedes encontrarte también el término ***Applets*** en el contexto del escritorio y se refiere a las miniaplicaciones, como pequeños programas que cuando haces clic sobre su icono del escritorio se ejecutan automáticamente.
 
 Pero si crees que tus paneles podrían contener más funciones y que necesitas modificarlos y prepararlos según tus necesidades, puedes hacerlo sin problemas y te vamos a enseñar cómo.
 
@@ -19,7 +19,7 @@ Puedes añadir a los paneles iconos nuevos que recojan otro tipo de tareas que y
 
 Como puedes comprobar en la ventana que se abre aparece una lista de las tareas o miniaplicaciones que puedes añadir, debes seleccionar una y luego haces clic en el botón ***Añadir***. Mira en tu panel y verás como se ha añadido el icono automáticamente, y ya puedes ejecutar esa función directamente desde el panel sin tener que buscarla en ningún menú.
 
-&lt;WRAP round info&gt;Te recomendamos visitar la sección de <a href="http://forja.guadalinex.org/webs/guadalinexv7/doku.php?id=manual:5-_como_pongo_el_sistema_a_mi_gusto_:lanzadores" class="urlextern" title="http://forja.guadalinex.org/webs/guadalinexv7/doku.php?id=manual:5-_como_pongo_el_sistema_a_mi_gusto_:lanzadores">lanzadores</a> para tener más información sobre cómo añadir elementos a los paneles.&lt;/WRAP&gt;
+Te recomendamos visitar la sección de <a href="http://forja.guadalinex.org/webs/guadalinexv7/doku.php?id=manual:5-_como_pongo_el_sistema_a_mi_gusto_:lanzadores" class="urlextern" title="http://forja.guadalinex.org/webs/guadalinexv7/doku.php?id=manual:5-_como_pongo_el_sistema_a_mi_gusto_:lanzadores">lanzadores</a> para tener más información sobre cómo añadir elementos a los paneles.
 
 También puedes cambiar el aspecto visual o la apariencia del panel, si haces clic con el botón derecho del ratón en el panel y eliges la opción ***Propiedades*** verás que la ventana que se despliega cuenta con dos pestañas:
 
@@ -37,15 +37,15 @@ También puedes cambiar el aspecto visual o la apariencia del panel, si haces cl
 
 -   Imagen de fondo: prefieres poner una imagen en el panel en vez de un color determinado, para ello te saldrá la ventana del administrador de archivos Nautilus donde sueles guardar tus archivos y carpetas, sólo tienes que buscar la imagen y cargarla.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/propiedades_panel.gif" class="media" title="manual:5-_personalizo_el_sistema_a_mi_gusto:propiedades_panel.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/propiedades_panel.gif" title="Propiedades del panel" alt="Propiedades del panel" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/propiedades_panel.gif" class="media wikilink2" title="manual:5-_personalizo_el_sistema_a_mi_gusto:propiedades_panel.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/propiedades_panel.gif" title="Propiedades del panel" alt="Propiedades del panel" class="media" width="90" /></a>
 
 Si decides borrar un panel entero no olvides que cuando lo borres desaparecerá el panel y todos los elementos y tareas que contiene, para ello haces clic con el botón derecho del ratón encima del panel que quieres eliminar y escoges la opción ***Borrar este panel***.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/borrar_panel.gif" class="media" title="manual:5-_personalizo_el_sistema_a_mi_gusto:borrar_panel.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/borrar_panel.gif" title="Borrar panel" alt="Borrar panel" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/borrar_panel.gif" class="media wikilink2" title="manual:5-_personalizo_el_sistema_a_mi_gusto:borrar_panel.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/borrar_panel.gif" title="Borrar panel" alt="Borrar panel" class="media" width="90" /></a>
 
 Si por el contrario lo que quieres es crear un panel nuevo en tu escritorio vuelves a hacer clic con el botón derecho de tu ratón encima de cualquiera de los paneles y seleccionas la opción ***Panel nuevo***.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/panel_nuevo.gif" class="media" title="manual:5-_personalizo_el_sistema_a_mi_gusto:panel_nuevo.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/panel_nuevo.gif" title="Panel nuevo" alt="Panel nuevo" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/panel_nuevo.gif" class="media wikilink2" title="manual:5-_personalizo_el_sistema_a_mi_gusto:panel_nuevo.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/panel_nuevo.gif" title="Panel nuevo" alt="Panel nuevo" class="media" width="90" /></a>
 
 Puede que el nuevo panel te aparezca en un lateral del escritorio, para cambiarlo de sitio, ya sabes, haz clic con el botón derecho del ratón, escoge la opción ***Propiedades***, y en la pestaña ***General*** cambia la ***Orientación*** del nuevo panel.
 

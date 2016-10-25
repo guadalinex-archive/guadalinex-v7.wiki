@@ -7,7 +7,7 @@ Puedes acceder al administrador de archivos Nautilus de varias formas: abriendo 
 
 Para conocer más de cerca nuestro administrador de archivos Nautilus abre por ejemplo la ***Carpeta personal*** en la barra animada y haz clic en la barra de menús en el menú **Editar→Preferencias**.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/7-_aprendo_a_manejar_archivos_y_carpetas/abrir_preferencias_nautilus.gif" class="media" title="manual:7-_aprendo_a_manejar_archivos_y_carpetas:abrir_preferencias_nautilus.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/7-_aprendo_a_manejar_archivos_y_carpetas/abrir_preferencias_nautilus.gif" title="Abrir preferencias" alt="Abrir preferencias" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/7-_aprendo_a_manejar_archivos_y_carpetas/abrir_preferencias_nautilus.gif" class="media wikilink2" title="manual:7-_aprendo_a_manejar_archivos_y_carpetas:abrir_preferencias_nautilus.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/7-_aprendo_a_manejar_archivos_y_carpetas/abrir_preferencias_nautilus.gif" title="Abrir preferencias" alt="Abrir preferencias" class="media" width="90" /></a>
 
 Se abrirá una ventana con una serie de pestañas que te permiten cambiar el aspecto de la ventana de Nautilus y modificarlo a tu gusto.
 
@@ -33,7 +33,7 @@ También se pueden ordenar las carpetas por las diferentes categorías a las que
 
 -   Valores predeterminados para la vista de árbol: la vista de árbol es ese panel lateral, colocado en la parte izquierda de la ventana, que te ofrece información sobre todos los elementos que se pueden manejar con Nautilus. Puedes marcar o desmarcar la casilla de verificación para que te muestre sólo las carpetas o todos los elementos en general.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/7-_aprendo_a_manejar_archivos_y_carpetas/vista_lista_nautilus.gif" class="media" title="manual:7-_aprendo_a_manejar_archivos_y_carpetas:vista_lista_nautilus.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/7-_aprendo_a_manejar_archivos_y_carpetas/vista_lista_nautilus.gif" title="Vistas" alt="Vistas" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/7-_aprendo_a_manejar_archivos_y_carpetas/vista_lista_nautilus.gif" class="media wikilink2" title="manual:7-_aprendo_a_manejar_archivos_y_carpetas:vista_lista_nautilus.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/7-_aprendo_a_manejar_archivos_y_carpetas/vista_lista_nautilus.gif" title="Vistas" alt="Vistas" class="media" width="90" /></a>
 
 **-Comportamiento**: esta pestaña engloba las formas de comportarse nuestro administrador de archivos a la hora de realizar una acción.
 
@@ -47,7 +47,7 @@ También se pueden ordenar las carpetas por las diferentes categorías a las que
 
 -   Papelera: permite dos opciones con respecto al modo de proceder en la ventana de la papelera, y te recomendamos que marques la casilla de verificación de la opción ***Preguntar antes de vaciar la papelera o borrar archivos***, pues de esta manera siempre puedes asegurarte de que en la papelera ya no queda nada que te interese antes de vaciarla, o cerciorarte de que realmente quieres borrar una serie de archivos. Pero si marcas la segunda opción ***Incluir una orden borrar que no utilice la papelera***, el sistema procederá a eliminar de forma permanente sin mandar los elementos a la papelera, sin que haya posibilidad de rescatarlos más tarde si te has equivocado.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/7-_aprendo_a_manejar_archivos_y_carpetas/comportamiento.gif" class="media" title="manual:7-_aprendo_a_manejar_archivos_y_carpetas:comportamiento.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/7-_aprendo_a_manejar_archivos_y_carpetas/comportamiento.gif" title="Comportamiento" alt="Comportamiento" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/7-_aprendo_a_manejar_archivos_y_carpetas/comportamiento.gif" class="media wikilink2" title="manual:7-_aprendo_a_manejar_archivos_y_carpetas:comportamiento.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/7-_aprendo_a_manejar_archivos_y_carpetas/comportamiento.gif" title="Comportamiento" alt="Comportamiento" class="media" width="90" /></a>
 
 **-Visualización:** para modificar el aspecto del modo ***Iconos***.
 
@@ -57,19 +57,19 @@ Puedes seleccionar el orden en el que quieres que te aparezca esa información, 
 
 En esta misma pestaña además puedes variar el formato de la fecha.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/7-_aprendo_a_manejar_archivos_y_carpetas/visualizacion.gif" class="media" title="manual:7-_aprendo_a_manejar_archivos_y_carpetas:visualizacion.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/7-_aprendo_a_manejar_archivos_y_carpetas/visualizacion.gif" title="Visualización" alt="Visualización" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/7-_aprendo_a_manejar_archivos_y_carpetas/visualizacion.gif" class="media wikilink2" title="manual:7-_aprendo_a_manejar_archivos_y_carpetas:visualizacion.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/7-_aprendo_a_manejar_archivos_y_carpetas/visualizacion.gif" title="Visualización" alt="Visualización" class="media" width="90" /></a>
 
 **-Columnas de la lista:** para modificar el aspecto del modo ***Lista***. Se utiliza para añadir informaciones (nombre, tamaño, tipo, fecha de modificación, etc…) a la lista de tus carpetas y archivos, y establecer el orden en el que quieres que se presente esa información. Para ello, sólo tienes que marcar los campos que te interesan y hacer clic en las flechas de ***Subir*** y ***Bajar***, situadas en la parte derecha de la ventana, para modificar el orden como tú prefieras.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/7-_aprendo_a_manejar_archivos_y_carpetas/columnas_de_lista.gif" class="media" title="manual:7-_aprendo_a_manejar_archivos_y_carpetas:columnas_de_lista.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/7-_aprendo_a_manejar_archivos_y_carpetas/columnas_de_lista.gif" title="Columnas de la lista" alt="Columnas de la lista" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/7-_aprendo_a_manejar_archivos_y_carpetas/columnas_de_lista.gif" class="media wikilink2" title="manual:7-_aprendo_a_manejar_archivos_y_carpetas:columnas_de_lista.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/7-_aprendo_a_manejar_archivos_y_carpetas/columnas_de_lista.gif" title="Columnas de la lista" alt="Columnas de la lista" class="media" width="90" /></a>
 
 **-Vista previa:** podrás ver que se refiere a opciones de visualización concretas como mostrar texto en los iconos, mostrar miniaturas, escuchar previamente los archivos de sonido, contar el número de elementos que tienen en su interior las carpetas. Para gestionar todas estas cuestiones puedes elegir entre tres opciones: que el sistema lo haga siempre, nunca, o solo en los archivos locales.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/7-_aprendo_a_manejar_archivos_y_carpetas/vista_previa.gif" class="media" title="manual:7-_aprendo_a_manejar_archivos_y_carpetas:vista_previa.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/7-_aprendo_a_manejar_archivos_y_carpetas/vista_previa.gif" title="Vista previa" alt="Vista previa" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/7-_aprendo_a_manejar_archivos_y_carpetas/vista_previa.gif" class="media wikilink2" title="manual:7-_aprendo_a_manejar_archivos_y_carpetas:vista_previa.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/7-_aprendo_a_manejar_archivos_y_carpetas/vista_previa.gif" title="Vista previa" alt="Vista previa" class="media" width="90" /></a>
 
 **-Soporte:** en esta ventana vas a elegir lo que quieres que haga el sistema cuando conectamos algún dispositivo del tipo, reproductor de música, CD de sonido, cámara de fotos, DVD, etc…
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/7-_aprendo_a_manejar_archivos_y_carpetas/soportes.gif" class="media" title="manual:7-_aprendo_a_manejar_archivos_y_carpetas:soportes.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/7-_aprendo_a_manejar_archivos_y_carpetas/soportes.gif" title="Soporte" alt="Soporte" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/7-_aprendo_a_manejar_archivos_y_carpetas/soportes.gif" class="media wikilink2" title="manual:7-_aprendo_a_manejar_archivos_y_carpetas:soportes.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/7-_aprendo_a_manejar_archivos_y_carpetas/soportes.gif" title="Soporte" alt="Soporte" class="media" width="90" /></a>
 
 -   CD de sonido, DVD de vídeo, reproductor de música, fotos, software: cuando conectes o instales alguno de estos dispositivos a tu ordenador, desde aquí puedes seleccionar si quieres que el ordenador abra directamente el programa que los gestiona, (por ejemplo en el caso de un CD de sonido el reproductor de música Rhythmbox), si abre una carpeta, si no hace nada, o si te pregunta qué quieres hacer. En el caso del software, a estas opciones se añade la posibilidad de ***Abrir pregunta de autoejecución*** para que ejecute ese software directamente.
 

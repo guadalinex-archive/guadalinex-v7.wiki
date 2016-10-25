@@ -11,13 +11,13 @@ Entre ellas debería de estar la tuya, que normalmente si no le has cambiado el 
 
 Marca la casilla de verificación que le corresponde y se te abrirá una ventana donde la mayoría de los datos están completados de forma predeterminada, sólo debes rellenar el recuadro que corresponde a la clave que hace referencia a la clave web que se establece para que nadie que esté dentro de tu cobertura pueda utilizar tu conexión sin permiso y así evitar intrusiones de todo tipo. Esta clave de red debe proporcionártela tu proveedor de conexión, aunque en muchas ocasiones es un número de 30 dígitos que puedes encontrar en la parte de abajo de tu router bajo el término ***Default Key***.
 
-&lt;WRAP round important&gt;Te aconsejamos que te armes de paciencia porque los números son muy pequeños, y que copies esos números en un papel despacio y prestando mucha atención, ya que un solo error al introducirlos y no funcionará tu conexión wifi.&lt;/WRAP&gt;
+Te aconsejamos que te armes de paciencia porque los números son muy pequeños, y que copies esos números en un papel despacio y prestando mucha atención, ya que un solo error al introducirlos y no funcionará tu conexión wifi.
 
 Asegúrate que en el apartado de ***Seguridad inalámbrica*** esté seleccionada la opción ***web40/128-bit key***, que corresponde al tipo de clave hexadecimal que normalmente se utiliza.
 
 Tu conexión inalámbrica ya debería estar activada y lista para que puedas navegar, pero si observas problemas a la hora de conectarse, puedes comprobar si está activado el modo de conexión automática. Para ello, haz clic con el botón derecho del ratón en el icono de redes del panel superior del escritorio y escoge la opción ***Editar las conexiones***. Colócate en la pestaña ***Inalámbrica*** y haz clic en el botón ***Añadir***. Asegúrate que está marcada la casilla de verificación ***Conectar automáticamente*** y haz clic en el botón ***Aplicar***.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/inalambrica_automatica.gif" class="media" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:inalambrica_automatica.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/inalambrica_automatica.gif" title="Conexión inalámbrica automática" alt="Conexión inalámbrica automática" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/inalambrica_automatica.gif" class="media wikilink2" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:inalambrica_automatica.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/inalambrica_automatica.gif" title="Conexión inalámbrica automática" alt="Conexión inalámbrica automática" class="media" width="90" /></a>
 
 Si aún así tu conexión no termina de funcionar tendrás que probar a hacer la configuración de forma manual. Dentro de esa ventana, entra en la pestaña ***Ajustes de Ipv4*** y rellena los apartados referidos a:
 
@@ -37,7 +37,7 @@ Si aún así tu conexión no termina de funcionar tendrás que probar a hacer la
 
 Para conocer todos estos datos, lo más fácil es que te los proporcione el Servicio Técnico de tu proveedor.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/inalmabrica_manual.gif" class="media" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:inalmabrica_manual.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/inalmabrica_manual.gif" title="Conexión inalámbrica manual" alt="Conexión inalámbrica manual" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/inalmabrica_manual.gif" class="media wikilink2" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:inalmabrica_manual.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/inalmabrica_manual.gif" title="Conexión inalámbrica manual" alt="Conexión inalámbrica manual" class="media" width="90" /></a>
 
 ------------------------------------------------------------------------
 

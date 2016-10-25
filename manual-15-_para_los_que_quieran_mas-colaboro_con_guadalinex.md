@@ -25,7 +25,7 @@ Puedes aportar experiencia y conocimiento en campos como:
 
 -   **Mirrors**: Si tienes una buena infraestructura técnica como para ser mirror contacta con nosotros y estaremos encantados de añadirte a nuestra lista de sitios de descarga.
 
-&lt;WRAP round info&gt;Para más información sobre cómo colaborar con Guadalinex: <a href="http://www.guadalinex.org/guadapedia/index.php/Colaboraciones" class="uri" class="urlextern" title="http://www.guadalinex.org/guadapedia/index.php/Colaboraciones">http://www.guadalinex.org/guadapedia/index.php/Colaboraciones</a>&lt;/WRAP&gt;
+Para más información sobre cómo colaborar con Guadalinex: <a href="http://www.guadalinex.org/guadapedia/index.php/Colaboraciones" class="uri" class="urlextern" title="http://www.guadalinex.org/guadapedia/index.php/Colaboraciones">http://www.guadalinex.org/guadapedia/index.php/Colaboraciones</a>
 
 ------------------------------------------------------------------------
 

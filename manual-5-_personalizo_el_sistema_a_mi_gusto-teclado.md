@@ -1,13 +1,13 @@
 Teclado
 =======
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/teclado.png" class="media" title="manual:5-_personalizo_el_sistema_a_mi_gusto:teclado.png"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/teclado.png" title="Teclado" alt="Teclado" class="mediaright" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/teclado.png" class="media wikilink2" title="manual:5-_personalizo_el_sistema_a_mi_gusto:teclado.png"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/teclado.png" title="Teclado" alt="Teclado" class="mediaright" /></a>
 
 Lo mismo que puedes modificar el modo de funcionamiento de tu ratón, también puedes cambiar las opciones de uso que te ofrece tu teclado.
 
 Para acceder a dichas opciones que te vamos a explicar a continuación haz clic en el panel superior del escritorio, en el menú **Sistema→Preferencias→Teclado**.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/entrar_teclado.gif" class="media" title="manual:5-_personalizo_el_sistema_a_mi_gusto:entrar_teclado.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/entrar_teclado.gif" title="Preferencias teclado" alt="Preferencias teclado" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/entrar_teclado.gif" class="media wikilink2" title="manual:5-_personalizo_el_sistema_a_mi_gusto:entrar_teclado.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/entrar_teclado.gif" title="Preferencias teclado" alt="Preferencias teclado" class="media" width="90" /></a>
 
 En la ventana que se te abre podrás ver cinco pestañas en la parte superior:
 
@@ -15,11 +15,11 @@ En la ventana que se te abre podrás ver cinco pestañas en la parte superior:
 
 -Repetición de teclas: puedes activar o desactivar la repetición de teclas, es decir, que cuando pulses una tecla y la dejes pulsada el programa siga escribiendo esa letra repetidamente hasta que dejes de pulsarla, o si por el contrario, aunque dejes la tecla pulsada el programa solo escriba esa letra una sola vez.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/repeticion_teclas.gif" class="media" title="manual:5-_personalizo_el_sistema_a_mi_gusto:repeticion_teclas.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/repeticion_teclas.gif" title="Repetición de teclas" alt="Repetición de teclas" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/repeticion_teclas.gif" class="media wikilink2" title="manual:5-_personalizo_el_sistema_a_mi_gusto:repeticion_teclas.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/repeticion_teclas.gif" title="Repetición de teclas" alt="Repetición de teclas" class="media" width="90" /></a>
 
 -Parpadeo del cursor: puedes activar o desactivar el parpadeo del <a href="./manual-14-_glosario_de_terminos-de_la_a_a_la_z#c" class="wikilink1" title="manual:14-_glosario_de_terminos:de_la_a_a_la_z">cursor</a> de manera que aparezca fijo o en movimiento.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/parpadeo_cursor.gif" class="media" title="manual:5-_personalizo_el_sistema_a_mi_gusto:parpadeo_cursor.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/parpadeo_cursor.gif" title="Parpadeo del cursor" alt="Parpadeo del cursor" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/parpadeo_cursor.gif" class="media wikilink2" title="manual:5-_personalizo_el_sistema_a_mi_gusto:parpadeo_cursor.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/parpadeo_cursor.gif" title="Parpadeo del cursor" alt="Parpadeo del cursor" class="media" width="90" /></a>
 
 -   **Distribuciones**: apartado para especificar al sistema tu tipo de teclado y el idioma que quieres utilizar al escribir.
 
@@ -35,11 +35,11 @@ Este apartado te permite además configurar tu teclado de manera que puedas escr
 
 -Ahora, abre tu procesador de textos y para poder escribir en árabe haz clic con el botón derecho del ratón encima de la miniaplicación ***Esp*** del panel superior. Selecciona la opción ***Grupos*** y el idioma en el que quieras escribir, en este caso el árabe.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/opciones_de_distribuciones.gif" class="media" title="manual:5-_personalizo_el_sistema_a_mi_gusto:opciones_de_distribuciones.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/opciones_de_distribuciones.gif" title="Distribuciones" alt="Distribuciones" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/opciones_de_distribuciones.gif" class="media wikilink2" title="manual:5-_personalizo_el_sistema_a_mi_gusto:opciones_de_distribuciones.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/opciones_de_distribuciones.gif" title="Distribuciones" alt="Distribuciones" class="media" width="90" /></a>
 
 Dentro de esta pestaña de las ***Distribuciones*** hay un botón llamado ***Opciones*** donde puedes configurar la posición de determinadas teclas dentro de tu teclado. Por ejemplo, podrías configurar tu teclado para que el símbolo del euro no sólo estuviera en la tecla de la letra E, sino también en la tecla del número 2.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/opciones_de_distribuciones.gif" class="media" title="manual:5-_personalizo_el_sistema_a_mi_gusto:opciones_de_distribuciones.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/opciones_de_distribuciones.gif" title="Opciones de distribuciones" alt="Opciones de distribuciones" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/opciones_de_distribuciones.gif" class="media wikilink2" title="manual:5-_personalizo_el_sistema_a_mi_gusto:opciones_de_distribuciones.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/opciones_de_distribuciones.gif" title="Opciones de distribuciones" alt="Opciones de distribuciones" class="media" width="90" /></a>
 
 -   **Accesibilidad**: el contenido de esta pestaña te lo explicamos en el apartado concreto sobre <a href="http://forja.guadalinex.org/webs/guadalinexv7/doku.php?id=manual:6-_todos_nuestros_usuarios_cuentan._accesibilidad.:accesibilidad_en_el_teclado" class="urlextern" title="http://forja.guadalinex.org/webs/guadalinexv7/doku.php?id=manual:6-_todos_nuestros_usuarios_cuentan._accesibilidad.:accesibilidad_en_el_teclado">accesibilidad del teclado</a> que se incluye en este manual.
 
@@ -47,13 +47,13 @@ Dentro de esta pestaña de las ***Distribuciones*** hay un botón llamado ***Opc
 
 -   **Teclas del ratón**: permite controlar el <a href="./manual-14-_glosario_de_terminos-de_la_a_a_la_z#p" class="wikilink1" title="manual:14-_glosario_de_terminos:de_la_a_a_la_z">puntero</a> con el teclado.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/teclas_del_raton.gif" class="media" title="manual:5-_personalizo_el_sistema_a_mi_gusto:teclas_del_raton.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/teclas_del_raton.gif" title="Teclas del ratón" alt="Teclas del ratón" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/teclas_del_raton.gif" class="media wikilink2" title="manual:5-_personalizo_el_sistema_a_mi_gusto:teclas_del_raton.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/teclas_del_raton.gif" title="Teclas del ratón" alt="Teclas del ratón" class="media" width="90" /></a>
 
 -   **Descanso de escritura**: puedes preparar tu ordenador para que cada cierto tiempo te bloquee la pantalla para que te tomes un descanso. También puedes decirle el tiempo que quieres que dure el descanso para que te desbloquee la pantalla después.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/descanso_escritura.gif" class="media" title="manual:5-_personalizo_el_sistema_a_mi_gusto:descanso_escritura.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/descanso_escritura.gif" title="Descanso de escritura" alt="Descanso de escritura" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/descanso_escritura.gif" class="media wikilink2" title="manual:5-_personalizo_el_sistema_a_mi_gusto:descanso_escritura.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/descanso_escritura.gif" title="Descanso de escritura" alt="Descanso de escritura" class="media" width="90" /></a>
 
-&lt;WRAP round info&gt;El cursor es esa pequeña barra vertical que parpadea y que aparece en todos los programas en los que puedes escribir texto, indicando el lugar por donde vas a empezar a escribir.&lt;/WRAP&gt;
+El cursor es esa pequeña barra vertical que parpadea y que aparece en todos los programas en los que puedes escribir texto, indicando el lugar por donde vas a empezar a escribir.
 
 ------------------------------------------------------------------------
 

@@ -19,7 +19,7 @@ Pero si no sabes cual es ese <a href="./manual-14-_glosario_de_terminos-de_la_a_
 
 -   Para finalizar, haz clic en el botón ***Añadir*** de la ventana ***Añadir programa al inicio***.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/aplicacion_al_inicio.gif" class="media" title="manual:5-_personalizo_el_sistema_a_mi_gusto:aplicacion_al_inicio.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/aplicacion_al_inicio.gif" title="Aplicación al inicio" alt="Aplicación al inicio" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/aplicacion_al_inicio.gif" class="media wikilink2" title="manual:5-_personalizo_el_sistema_a_mi_gusto:aplicacion_al_inicio.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/aplicacion_al_inicio.gif" title="Aplicación al inicio" alt="Aplicación al inicio" class="media" width="90" /></a>
 
 ------------------------------------------------------------------------
 

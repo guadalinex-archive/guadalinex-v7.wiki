@@ -21,7 +21,7 @@ Las opciones que encuentras en la ventana que se abre son :
 
 -   **Subtítulos y OSD**: te permite habilitar la OSD, elegir el idioma de los subtítulos, la codificación por defecto, el tipo de letra, el tamaño, el color, el efecto, etc…
 
-&lt;WRAP round info&gt;OSD (On-Screen Display) son elementos que se utilizan para mostrar los menús de configuración en los dispositivos de grabación o reproducción de vídeo, por ejemplo, para seleccionar el canal, información sobre el volumen, el número de canal actual, ajustar el color, brillo, contraste, configurar el día y la hora, etc…&lt;/WRAP&gt;
+OSD (On-Screen Display) son elementos que se utilizan para mostrar los menús de configuración en los dispositivos de grabación o reproducción de vídeo, por ejemplo, para seleccionar el canal, información sobre el volumen, el número de canal actual, ajustar el color, brillo, contraste, configurar el día y la hora, etc…
 
 -   **Entrada y códecs**: para elegir el aparato de disco por defecto, seleccionar puerto y proxy, el nivel de caché por defecto, los códecs, el filtro de acceso, etc…
 
@@ -29,7 +29,7 @@ Las opciones que encuentras en la ventana que se abre son :
 
 -   **Teclas rápidas**: en otro apartado de este manual te comentábamos las ventajas de los llamados ***Atajos***, que te permiten realizar acciones en tu ordenador con sólo pulsar una o varias teclas. Pues este apartado de las preferencias de VLC hace referencia a los ***Atajos*** que se utilizan en el entorno de nuestro reproductor.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/preferencias_vlc.gif" class="media" title="manual:12-_sacando_el_maximo_partido_a_mi_tiempo_libre:preferencias_vlc.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/preferencias_vlc.gif" title="Preferencias" alt="Preferencias" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/preferencias_vlc.gif" class="media wikilink2" title="manual:12-_sacando_el_maximo_partido_a_mi_tiempo_libre:preferencias_vlc.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/preferencias_vlc.gif" title="Preferencias" alt="Preferencias" class="media" width="90" /></a>
 
 Entre las teclas que más vas a utilizar destacamos:
 

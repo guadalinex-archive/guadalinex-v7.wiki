@@ -5,7 +5,7 @@ Además poseeremos una rama “unstable” la cual es la rama principal de la pa
 Esquema del SVN
 ===============
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/svngv7.jpeg" class="media" title="svngv7.jpeg"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/svngv7.jpeg" title="SVNGV7" alt="SVNGV7" class="media" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/svngv7.jpeg" class="media wikilink2" title="svngv7.jpeg"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/svngv7.jpeg" title="SVNGV7" alt="SVNGV7" class="media" /></a>
 
 Por un lado tenemos la carpeta /apps donde alojaremos el código **upstream** del proyecto concreto, es decir, aquí es donde se exportará la rama **trunk** del proyecto en *LaunchPad*.
 
@@ -41,17 +41,17 @@ gv7@gv7-laptop:~/Proyectos/getapixel$ gpg --armor --sign --detach-sig getapixel-
 
 Esto nos creará un nuevo archivo llamado *getapixel-0.0.4.tar.bz.asc*. El siguiente paso es irnos a la serie **trunk** de nuestro proyecto y crear un release, para ello hacemos click en el enlace “Create release” el cual nos llevará a una pantalla como la siguiente
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/releaselp.jpeg" class="media" title="releaselp.jpeg"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/releaselp.jpeg" title="releaselp" alt="releaselp" class="media" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/releaselp.jpeg" class="media wikilink2" title="releaselp.jpeg"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/releaselp.jpeg" title="releaselp" alt="releaselp" class="media" /></a>
 
 Añadimos la *release* a un nuevo *milestone* (clickando sobre “Create Milestone”), a este nuevo *milestone* le pondremos el nombre de la nueva versión, es decir, 0.0.4. Añadimos una fecha de publicación y creamos la *release*.
 
 Ahora la siguiente pantalla que nos aparecerá es la de *release*, más abajo tenéis un botón con el titulo “Add Download File”, haced click en este para subir el **tarball**
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/addfile.jpeg" class="media" title="addfile.jpeg"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/addfile.jpeg" class="media" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/addfile.jpeg" class="media wikilink2" title="addfile.jpeg"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/addfile.jpeg" class="media" /></a>
 
 Ahora tendremos la siguiente pantalla:
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/uploadfile.jpeg" class="media" title="uploadfile.jpeg"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/uploadfile.jpeg" class="media" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/uploadfile.jpeg" class="media wikilink2" title="uploadfile.jpeg"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/uploadfile.jpeg" class="media" /></a>
 
 Aquí debemos poner en descripción el texto **tarball**, en file seleccionamos nuestro **tarball**, en este caso *getapixel-0.0.4.tar.gz*, mientras que en GPG signature seleccionaremos la firma, es decir el fichero *getapixel-0.0.4.tar.gz.asc*. En file content type dejamos *Code Release Tarball* y subimos finalmente el **tarball**
 

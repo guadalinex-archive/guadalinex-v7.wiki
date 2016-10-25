@@ -5,7 +5,7 @@ Lo primero que debes hacer es entrar en el programa. Para ello, haz clic en el p
 
 Ya debes estar dentro de la ventana principal de Nanny y ahora haz clic en la opción ***No tiene privilegios de administración*** para convertirte en administrador.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/entrar_a_nanny.gif" class="media" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:entrar_a_nanny.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/entrar_a_nanny.gif" title="Entrar a Nanny" alt="Entrar a Nanny" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/entrar_a_nanny.gif" class="media wikilink2" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:entrar_a_nanny.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/entrar_a_nanny.gif" title="Entrar a Nanny" alt="Entrar a Nanny" class="media" width="90" /></a>
 
 ------------------------------------------------------------------------
 

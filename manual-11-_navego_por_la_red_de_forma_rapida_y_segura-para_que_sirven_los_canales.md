@@ -9,7 +9,7 @@ Si quieres crear otro canal, vuelve a hacer clic en el menú **Gwibber→Canal n
 
 Para eliminar un canal debes hacer clic en el símbolo con forma de cruz que encuentras en la parte superior derecha de cada columna o canal.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/crear_canales_gwibber.gif" class="media" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:crear_canales_gwibber.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/crear_canales_gwibber.gif" title="Crear canales" alt="Crear canales" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/crear_canales_gwibber.gif" class="media wikilink2" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:crear_canales_gwibber.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/crear_canales_gwibber.gif" title="Crear canales" alt="Crear canales" class="media" width="90" /></a>
 
 ------------------------------------------------------------------------
 

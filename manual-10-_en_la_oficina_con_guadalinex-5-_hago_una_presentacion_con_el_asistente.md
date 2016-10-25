@@ -31,7 +31,7 @@ Como ya te hemos comentado antes el asistente de presentaciones se abre directam
 
 -   Tipo de presentación: se refiere concretamente al tiempo que quieres que esté la diapositiva fija antes del cambio a la siguiente y al tiempo que deseas que dure la pausa entre una diapositiva y otra. Si escoges la opción ***Predeterminado*** el programa especificará automáticamente estos datos por ti.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/presentacion_con_asistente.gif" class="media" title="manual:10-_en_la_oficina_con_guadalinex:presentacion_con_asistente.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/presentacion_con_asistente.gif" title="Presentación con asistente" alt="Presentación con asistente" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/presentacion_con_asistente.gif" class="media wikilink2" title="manual:10-_en_la_oficina_con_guadalinex:presentacion_con_asistente.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/presentacion_con_asistente.gif" title="Presentación con asistente" alt="Presentación con asistente" class="media" width="90" /></a>
 
 ------------------------------------------------------------------------
 

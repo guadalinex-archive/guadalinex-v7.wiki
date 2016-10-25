@@ -13,7 +13,7 @@ Espacio ubicado debajo de la barra de menús. Contiene botones que representan a
 
 -   Botón con una casa: te lleva directamente a la página de inicio, que es la primera página que nos aparece cuando abrimos el navegador web.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/barra_herramientas_firefox.gif" class="media" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:barra_herramientas_firefox.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/barra_herramientas_firefox.gif" title="Barra de herramientas" alt="Barra de herramientas" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/barra_herramientas_firefox.gif" class="media wikilink2" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:barra_herramientas_firefox.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/barra_herramientas_firefox.gif" title="Barra de herramientas" alt="Barra de herramientas" class="media" width="90" /></a>
 
 ------------------------------------------------------------------------
 

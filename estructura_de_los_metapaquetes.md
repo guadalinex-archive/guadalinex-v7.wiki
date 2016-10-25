@@ -223,6 +223,6 @@ Descripción
 
 ##### Estructura de metapaquetes de forma gráfica
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/metapackagesv7.png" class="media" title="metapackagesv7.png"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/metapackagesv7.png" class="media" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/metapackagesv7.png" class="media wikilink2" title="metapackagesv7.png"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/metapackagesv7.png" class="media" /></a>
 
 

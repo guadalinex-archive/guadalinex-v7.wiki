@@ -17,15 +17,15 @@ En la ventana que se abre, tienes que activar la casilla de verificación de la 
 
 Ya están activadas todas las funcionalidades de accesibilidad de Gnome.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_todos_los_usuarios_cuentan.accesibilidad/que_significa_la_accesibilidad_en_un_sistema_operativo/activar_tecnologias_de_asistencia.gif" class="media" title="manual:9-_todos_los_usuarios_cuentan.accesibilidad:que_significa_la_accesibilidad_en_un_sistema_operativo:activar_tecnologias_de_asistencia.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_todos_los_usuarios_cuentan.accesibilidad/que_significa_la_accesibilidad_en_un_sistema_operativo/activar_tecnologias_de_asistencia.gif" title="Activar tecnologías de asistencia" alt="Activar tecnologías de asistencia" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_todos_los_usuarios_cuentan.accesibilidad/que_significa_la_accesibilidad_en_un_sistema_operativo/activar_tecnologias_de_asistencia.gif" class="media wikilink2" title="manual:9-_todos_los_usuarios_cuentan.accesibilidad:que_significa_la_accesibilidad_en_un_sistema_operativo:activar_tecnologias_de_asistencia.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_todos_los_usuarios_cuentan.accesibilidad/que_significa_la_accesibilidad_en_un_sistema_operativo/activar_tecnologias_de_asistencia.gif" title="Activar tecnologías de asistencia" alt="Activar tecnologías de asistencia" class="media" width="90" /></a>
 
-&lt;WRAP round info&gt;Para más información sobre accesibilidad:
+Para más información sobre accesibilidad:
 
 <a href="http://www.nosolousabilidad.com/articulos/accesibilidad.htm" class="uri" class="urlextern" title="http://www.nosolousabilidad.com/articulos/accesibilidad.htm">http://www.nosolousabilidad.com/articulos/accesibilidad.htm</a>
 
 <a href="http://es.wikipedia.org/wiki/Accesibilidad" class="uri" class="urlextern" title="http://es.wikipedia.org/wiki/Accesibilidad">http://es.wikipedia.org/wiki/Accesibilidad</a>
 
-<a href="http://es.wikipedia.org/wiki/Accesibilidad_web" class="uri" class="urlextern" title="http://es.wikipedia.org/wiki/Accesibilidad_web">http://es.wikipedia.org/wiki/Accesibilidad_web</a>&lt;/WRAP&gt;
+<a href="http://es.wikipedia.org/wiki/Accesibilidad_web" class="uri" class="urlextern" title="http://es.wikipedia.org/wiki/Accesibilidad_web">http://es.wikipedia.org/wiki/Accesibilidad_web</a>
 
 ------------------------------------------------------------------------
 

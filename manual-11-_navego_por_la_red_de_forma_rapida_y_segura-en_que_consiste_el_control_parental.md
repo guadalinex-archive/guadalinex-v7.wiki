@@ -1,7 +1,7 @@
 ¿En que consiste el control parental?
 =====================================
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/nanny.png" class="media" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:nanny.png"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/nanny.png" title="Nanny" alt="Nanny" class="mediaright" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/nanny.png" class="media wikilink2" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:nanny.png"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/nanny.png" title="Nanny" alt="Nanny" class="mediaright" /></a>
 
 Actualmente el acceso a Internet se ha convertido en parte de nuestras vidas y su uso continuado en una tarea cotidiana que la realizamos casi sin darnos cuenta. Pero ese uso generalizado también se ha extendido a los menores de edad y adolescentes que prácticamente están acostumbrados a navegar por la red desde muy pequeños en sus hogares o centros educativos, y están expuestos a todo tipo de páginas webs cuyo contenido no es adecuado para los menores.
 

@@ -1,7 +1,7 @@
 Aprendo a utilizar el navegador Firefox
 =======================================
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/foto_firefox.png" class="media" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:foto_firefox.png"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/foto_firefox.png" title="Navegador web Firefox" alt="Navegador web Firefox" class="mediaright" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/foto_firefox.png" class="media wikilink2" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:foto_firefox.png"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/foto_firefox.png" title="Navegador web Firefox" alt="Navegador web Firefox" class="mediaright" /></a>
 
 Si ya has contratado tu conexión de Internet con un proveedor y has configurado correctamente el ordenador para activar dicha conexión, lo único que te queda es saber cómo entrar en Internet para empezar a navegar.
 
@@ -9,11 +9,11 @@ El acceso a Internet se realiza a través de un programa que se dedica a procesa
 
 Para abrir el navegador Firefox tienes que acceder al panel superior del escritorio y hacer clic en **Aplicaciones→Internet→Navegador Web (Firefox)**.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/entrar_navegador_por_aplicaciones.gif" class="media" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:entrar_navegador_por_aplicaciones.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/entrar_navegador_por_aplicaciones.gif" title="Entrar a Firefox" alt="Entrar a Firefox" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/entrar_navegador_por_aplicaciones.gif" class="media wikilink2" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:entrar_navegador_por_aplicaciones.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/entrar_navegador_por_aplicaciones.gif" title="Entrar a Firefox" alt="Entrar a Firefox" class="media" width="90" /></a>
 
 También puedes encontrar en la barra animada o en el escritorio clásico un icono del navegador y acceder a él haciendo doble clic.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/entrar_navegador_por_cairo.gif" class="media" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:entrar_navegador_por_cairo.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/entrar_navegador_por_cairo.gif" title="Entrar a Firefox" alt="Entrar a Firefox" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/entrar_navegador_por_cairo.gif" class="media wikilink2" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:entrar_navegador_por_cairo.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/entrar_navegador_por_cairo.gif" title="Entrar a Firefox" alt="Entrar a Firefox" class="media" width="90" /></a>
 
 Una vez que el navegador se ha abierto en tu pantalla, vamos a explicarte las diferentes herramientas del entorno de Firefox que te harán más fácil y más práctica tu navegación en Internet, aunque muchas de estas herramientas, a estas alturas, ya las conoces o te suenan.
 
@@ -41,13 +41,13 @@ Una vez que el navegador se ha abierto en tu pantalla, vamos a explicarte las di
 
 **—————————————————————————–**
 
-&lt;WRAP round info&gt;Para más información sobre el navegador web Firefox:
+Para más información sobre el navegador web Firefox:
 
 <a href="http://www.mozilla-europe.org/es/firefox/" class="uri" class="urlextern" title="http://www.mozilla-europe.org/es/firefox/">http://www.mozilla-europe.org/es/firefox/</a>
 
 <a href="http://es.wikipedia.org/wiki/Bon_Echo" class="uri" class="urlextern" title="http://es.wikipedia.org/wiki/Bon_Echo">http://es.wikipedia.org/wiki/Bon_Echo</a>
 
-<a href="http://www.mozilla.org/" class="uri" class="urlextern" title="http://www.mozilla.org/">http://www.mozilla.org/</a>&lt;/WRAP&gt;
+<a href="http://www.mozilla.org/" class="uri" class="urlextern" title="http://www.mozilla.org/">http://www.mozilla.org/</a>
 
 ------------------------------------------------------------------------
 

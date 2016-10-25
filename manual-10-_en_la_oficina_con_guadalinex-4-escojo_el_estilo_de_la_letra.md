@@ -5,7 +5,7 @@ Todas las herramientas disponibles a tu alcance para darle al texto un formato d
 
 -   **Fuente**: para cambiar el tipo de letra debes acceder a la barra de menús **Formato→Carácter→Fuente→Fuente**. También podemos modificar el tipo de letra desde el menú desplegable de la barra de formato.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/fuente.gif" class="media" title="manual:10-_en_la_oficina_con_guadalinex:fuente.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/fuente.gif" title="Fuente" alt="Fuente" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/fuente.gif" class="media wikilink2" title="manual:10-_en_la_oficina_con_guadalinex:fuente.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/fuente.gif" title="Fuente" alt="Fuente" class="media" width="90" /></a>
 
 -   **Tipo de letra**: para cambiar el estilo de letra debes acceder a la barra de menús **Formato→Carácter→Fuente→Tipo de letra**. También se puede modificar en la barra de formato. Puedes observar tres tipos de formato de letra:
 
@@ -17,13 +17,13 @@ Todas las herramientas disponibles a tu alcance para darle al texto un formato d
 
 -   negrita cursiva: letra inclinada y además con el borde más grueso.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/tipo_letra.gif" class="media" title="manual:10-_en_la_oficina_con_guadalinex:tipo_letra.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/tipo_letra.gif" title="Tipo de letra" alt="Tipo de letra" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/tipo_letra.gif" class="media wikilink2" title="manual:10-_en_la_oficina_con_guadalinex:tipo_letra.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/tipo_letra.gif" title="Tipo de letra" alt="Tipo de letra" class="media" width="90" /></a>
 
 -   **Tamaño**: puedes modificar el tamaño de la letra disminuyéndolo o aumentándolo a través del menú **Formato→Carácter→Fuente→Tamaño**, o también por la barra de formato.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/tamano_letra.gif" class="media" title="manual:10-_en_la_oficina_con_guadalinex:tamano_letra.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/tamano_letra.gif" title="Tamaño" alt="Tamaño" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/tamano_letra.gif" class="media wikilink2" title="manual:10-_en_la_oficina_con_guadalinex:tamano_letra.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/tamano_letra.gif" title="Tamaño" alt="Tamaño" class="media" width="90" /></a>
 
-&lt;WRAP round info&gt;Si lees en algún otro sitio las palabras ***fuente***, ***tipografía***, ***carácter***, referidas al entorno del procesador de textos, en realidad, dichos términos se refieren a las letras del texto que estás escribiendo.&lt;/WRAP&gt;
+Si lees en algún otro sitio las palabras ***fuente***, ***tipografía***, ***carácter***, referidas al entorno del procesador de textos, en realidad, dichos términos se refieren a las letras del texto que estás escribiendo.
 
 ------------------------------------------------------------------------
 

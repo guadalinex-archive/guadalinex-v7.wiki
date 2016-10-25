@@ -17,7 +17,7 @@ Si alguna vez, por ejemplo, te encuentras en la situación de que el sistema ha 
 
 -Reproducción: ofrece todas las tareas que se pueden realizar con la reproducción que se está cursando en ese momento, del tipo, seleccionar título, capítulo, título anterior, título siguiente, capítulo anterior, capítulo siguiente, etc…
 
-&lt;WRAP round important&gt;Hay que diferenciar entre ***Título*** y ***Capítulo***. En VLC un capítulo es cada parte de información en la que se divide el DVD, por ejemplo, los trailers del principio, los avisos legales contra la piratería, la película en sí, los extras, etc… En cambio, un título es cada una de las partes en las que VLC divide la película para que sea más fácil su manejo a la hora de avanzar o retroceder, en definitiva, a la hora de navegar por ella.&lt;/WRAP&gt;
+Hay que diferenciar entre ***Título*** y ***Capítulo***. En VLC un capítulo es cada parte de información en la que se divide el DVD, por ejemplo, los trailers del principio, los avisos legales contra la piratería, la película en sí, los extras, etc… En cambio, un título es cada una de las partes en las que VLC divide la película para que sea más fácil su manejo a la hora de avanzar o retroceder, en definitiva, a la hora de navegar por ella.
 
 -Audio: aunque no te lo hemos dicho, nuestro reproductor mutimedia VLC también permite reproducir CDs de audio para que puedas escuchar todas tus canciones. En este menú podrás seleccionar las pistas de audio que quieras reproducir, los canales de audio (derecho, izquierdo, …), el dispositivo de audio, subir o bajar el volumen, etc…
 

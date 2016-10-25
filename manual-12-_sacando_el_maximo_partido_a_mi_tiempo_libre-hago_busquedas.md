@@ -7,11 +7,11 @@ Puedes realizar dos tipos de búsquedas:
 
 -   **Búsqueda sencilla**: haces clic en el botón con forma de ***prismáticos*** de la barra de botones. Debes rellenar los campos de búsqueda en la ventana que se te abre. Puedes escribir sólo uno o todos los que te acuerdes. Cuando acabes haz clic en el botón ***Buscar***. Para hacer una nueva búsqueda pulsa el botón ***Limpiar*** y los campos aparecerán de nuevo en blanco.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/busqueda_sencilla.gif" class="media" title="manual:12-_sacando_el_maximo_partido_a_mi_tiempo_libre:busqueda_sencilla.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/busqueda_sencilla.gif" title="Búsqueda sencilla" alt="Búsqueda sencilla" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/busqueda_sencilla.gif" class="media wikilink2" title="manual:12-_sacando_el_maximo_partido_a_mi_tiempo_libre:busqueda_sencilla.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/busqueda_sencilla.gif" title="Búsqueda sencilla" alt="Búsqueda sencilla" class="media" width="90" /></a>
 
 -   **Búsqueda avanzada**: si la búsqueda sencilla no te ha dado muy buenos resultados, puedes especificar los términos de búsqueda a través de el modo avanzado. Haz clic en el menú **Visualización→Búsqueda avanzada** y rellena los campos por los que buscar.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/busqueda_avanzada.gif" class="media" title="manual:12-_sacando_el_maximo_partido_a_mi_tiempo_libre:busqueda_avanzada.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/busqueda_avanzada.gif" title="Búsqueda avanzada" alt="Búsqueda avanzada" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/busqueda_avanzada.gif" class="media wikilink2" title="manual:12-_sacando_el_maximo_partido_a_mi_tiempo_libre:busqueda_avanzada.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/busqueda_avanzada.gif" title="Búsqueda avanzada" alt="Búsqueda avanzada" class="media" width="90" /></a>
 
 ------------------------------------------------------------------------
 

@@ -7,7 +7,7 @@ Coloca tu ratón en el panel superior del escritorio y accede al menú ***Aplica
 
 Una vez que se te abra la ventana del programa, haz clic en la barra de menús en el menú ***Archivo→Abrir*** y se te abrirá la ventana del administrador de archivos Nautilus para que añadas tu archivo en formato PDF.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/abrir_pdf_mod.gif" class="media" title="manual:10-_en_la_oficina_con_guadalinex:abrir_pdf_mod.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/abrir_pdf_mod.gif" title="Abrir y añadir archivos" alt="Abrir y añadir archivos" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/abrir_pdf_mod.gif" class="media wikilink2" title="manual:10-_en_la_oficina_con_guadalinex:abrir_pdf_mod.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/abrir_pdf_mod.gif" title="Abrir y añadir archivos" alt="Abrir y añadir archivos" class="media" width="90" /></a>
 
 ------------------------------------------------------------------------
 

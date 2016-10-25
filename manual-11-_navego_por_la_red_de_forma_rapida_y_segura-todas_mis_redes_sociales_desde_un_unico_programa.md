@@ -1,7 +1,7 @@
 Todas mis redes sociales desde un único programa
 ================================================
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/gwibber.png" class="media" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:gwibber.png"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/gwibber.png" title="Gwibber" alt="Gwibber" class="mediaright" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/gwibber.png" class="media wikilink2" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:gwibber.png"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/gwibber.png" title="Gwibber" alt="Gwibber" class="mediaright" /></a>
 
 Nuestros hábitos para comunicarnos por la red han ido cambiando con los años, y actualmente las redes sociales se han convertido en un fenómeno social que está revolucionando la forma de comunicarte e interactuar dentro de tu vida social.
 

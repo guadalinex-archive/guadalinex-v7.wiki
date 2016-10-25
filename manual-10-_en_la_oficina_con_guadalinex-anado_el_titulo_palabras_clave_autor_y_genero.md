@@ -7,7 +7,7 @@ Para etiquetar tu documento tienes que hacer clic en el tercer icono de la barra
 
 Una vez que termines de rellenar todas las etiquetas haz clic en el botón ***Cerrar*** y tus datos quedarán guardados.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/etiquetas_documento.gif" class="media" title="manual:10-_en_la_oficina_con_guadalinex:etiquetas_documento.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/etiquetas_documento.gif" title="Etiquetar documento" alt="Etiquetar documento" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/etiquetas_documento.gif" class="media wikilink2" title="manual:10-_en_la_oficina_con_guadalinex:etiquetas_documento.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/etiquetas_documento.gif" title="Etiquetar documento" alt="Etiquetar documento" class="media" width="90" /></a>
 
 ------------------------------------------------------------------------
 

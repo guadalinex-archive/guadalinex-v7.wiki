@@ -7,7 +7,7 @@ En 1983 Stallman crea el sistema ***GNU***, que pretendía ser un sistema operat
 
 Para asegurarse de que se mantenía GNU como sistema operativo libre Stallman creó la ***Licencia General Pública de GNU (GPL)***, donde se recoge el ***Copyleft***, un tipo de licencia que se contrapone al famoso <a href="./manual-14-_glosario_de_terminos-de_la_a_a_la_z#c" class="wikilink1" title="manual:14-_glosario_de_terminos:de_la_a_a_la_z">Copyright</a> y que pretendía velar por los derechos del sistema libre GNU de ejecutarlo, copiarlo, modificarlo y distribuirlo como se desee.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/1-_lo_que_necesito_saber_sobre_software_libre/copyleft.png" class="media" title="manual:1-_lo_que_necesito_saber_sobre_software_libre:copyleft.png"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/1-_lo_que_necesito_saber_sobre_software_libre/copyleft.png" title="Copyleft" alt="Copyleft" class="mediaright" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/1-_lo_que_necesito_saber_sobre_software_libre/copyleft.png" class="media wikilink2" title="manual:1-_lo_que_necesito_saber_sobre_software_libre:copyleft.png"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/1-_lo_que_necesito_saber_sobre_software_libre/copyleft.png" title="Copyleft" alt="Copyleft" class="mediaright" /></a>
 
 Y en 1985 fundó la ***Free Software Foundation*** (Fundación para el Software Libre) para asegurarse de que el proyecto GNU recibiera apoyo legal y financiero.
 
@@ -27,7 +27,7 @@ También debería tener la libertad de hacer modificaciones y usarlas en privado
 
 Esta libertad debe incluir las formas binarias o ejecutables del programa, así como el código fuente, tanto para versiones modificadas como para las que no lo están.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/1-_lo_que_necesito_saber_sobre_software_libre/fsf.jpg" class="media" title="manual:1-_lo_que_necesito_saber_sobre_software_libre:fsf.jpg"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/1-_lo_que_necesito_saber_sobre_software_libre/fsf.jpg" title="Free Software Foundation" alt="Free Software Foundation" class="mediaright" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/1-_lo_que_necesito_saber_sobre_software_libre/fsf.jpg" class="media wikilink2" title="manual:1-_lo_que_necesito_saber_sobre_software_libre:fsf.jpg"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/1-_lo_que_necesito_saber_sobre_software_libre/fsf.jpg" title="Free Software Foundation" alt="Free Software Foundation" class="mediaright" /></a>
 
 -   ***La libertad de mejorar el programa y publicar sus mejoras y versiones modificadas en general, para que se beneficie toda la comunidad***. El acceso al código fuente es una condición necesaria.
 
@@ -39,7 +39,7 @@ El ***software no libre o privativo*** es aquel software distribuido bajo una li
 
 En la actualidad, el software libre se ha convertido en algo más que simple tecnología informática, se ha desarrollado toda una filosofía paralela de carácter social basada en la manera de ver y entender lo que empezaron a llamar ***conocimiento libre***, un movimiento que va más allá de la mera cuestión tecnológica y que para muchos es una forma de entender la vida y el trabajo dentro del software libre.
 
-&lt;WRAP round tip&gt;¿Sabías que, en 1996 un asteroide recibió el nombre de ***9793 Torvalds*** en honor a Linus Torvalds?.&lt;/WRAP&gt;
+¿Sabías que, en 1996 un asteroide recibió el nombre de ***9793 Torvalds*** en honor a Linus Torvalds?.
 
 Categorías de software libre
 ----------------------------
@@ -58,13 +58,13 @@ Vamos a comentarte una serie de categorías dentro del software libre que nos pa
 
 **———————————————————————–**
 
-&lt;WRAP round info&gt;Para más información sobre el Software Libre:
+Para más información sobre el Software Libre:
 
 <a href="http://www.gnu.org/philosophy/free-sw.es.html" class="uri" class="urlextern" title="http://www.gnu.org/philosophy/free-sw.es.html">http://www.gnu.org/philosophy/free-sw.es.html</a>
 
 <a href="http://es.wikipedia.org/wiki/C%C3%B3digo_libre" class="urlextern" title="http://es.wikipedia.org/wiki/C%C3%B3digo_libre">http://es.wikipedia.org/wiki/C%C3%B3digo_libre</a>
 
-<a href="http://www.fsf.org/" class="uri" class="urlextern" title="http://www.fsf.org/">http://www.fsf.org/</a>&lt;/WRAP&gt;
+<a href="http://www.fsf.org/" class="uri" class="urlextern" title="http://www.fsf.org/">http://www.fsf.org/</a>
 
 ------------------------------------------------------------------------
 

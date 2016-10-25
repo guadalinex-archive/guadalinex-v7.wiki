@@ -10,19 +10,19 @@ Tienes que acceder al menú ***Insertar*** de la barra de menús y elegir la opc
 
 -   **Desplazar celdas hacia abajo**: mueve el dato de la celda o celdas que has seleccionado con el ratón una fila más abajo, es decir, inserta una celda en blanco encima de la que tienes seleccionada.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/desplazar_celda_abajo.gif" class="media" title="manual:10-_en_la_oficina_con_guadalinex:desplazar_celda_abajo.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/desplazar_celda_abajo.gif" title="Desplazar celda abajo" alt="Desplazar celda abajo" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/desplazar_celda_abajo.gif" class="media wikilink2" title="manual:10-_en_la_oficina_con_guadalinex:desplazar_celda_abajo.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/desplazar_celda_abajo.gif" title="Desplazar celda abajo" alt="Desplazar celda abajo" class="media" width="90" /></a>
 
 -   **Desplazar celdas a la derecha**: mueve el dato de la celda o celdas que has seleccionado una columna más a la derecha, es decir, inserta una celda en blanco a la izquierda de la que tienes seleccionada.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/desplazar_celda_derecha.gif" class="media" title="manual:10-_en_la_oficina_con_guadalinex:desplazar_celda_derecha.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/desplazar_celda_derecha.gif" title="Desplazar celda derecha" alt="Desplazar celda derecha" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/desplazar_celda_derecha.gif" class="media wikilink2" title="manual:10-_en_la_oficina_con_guadalinex:desplazar_celda_derecha.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/desplazar_celda_derecha.gif" title="Desplazar celda derecha" alt="Desplazar celda derecha" class="media" width="90" /></a>
 
 -   **Insertar filas completas**: incorpora una fila encima de la celda o celdas que tienes seleccionadas.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/inserta_filas_completas.gif" class="media" title="manual:10-_en_la_oficina_con_guadalinex:inserta_filas_completas.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/inserta_filas_completas.gif" title="Insertar filas completas" alt="Insertar filas completas" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/inserta_filas_completas.gif" class="media wikilink2" title="manual:10-_en_la_oficina_con_guadalinex:inserta_filas_completas.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/inserta_filas_completas.gif" title="Insertar filas completas" alt="Insertar filas completas" class="media" width="90" /></a>
 
 -   **Insertar columnas completas**: incorpora una columna a la izquierda de la celda o celdas que tienes seleccionadas.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/inserta_columnas_completas.gif" class="media" title="manual:10-_en_la_oficina_con_guadalinex:inserta_columnas_completas.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/inserta_columnas_completas.gif" title="Insertar columnas completas" alt="Insertar columnas completas" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/inserta_columnas_completas.gif" class="media wikilink2" title="manual:10-_en_la_oficina_con_guadalinex:inserta_columnas_completas.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/inserta_columnas_completas.gif" title="Insertar columnas completas" alt="Insertar columnas completas" class="media" width="90" /></a>
 
 Mover los datos de las celdas
 -----------------------------
@@ -35,14 +35,14 @@ Tienes que hacer clic sin soltar el botón izquierdo del ratón en la primera de
 
 Una vez seleccionadas todas las celdas que nos interesan vuelve a hacer clic sin soltar el botón izquierdo del ratón sobre ellas, y arrastra todas las celdas seleccionadas con sus datos correspondientes hasta el lugar de las nuevas celdas donde quieres colocarlos, una vez colocados, ya puedes soltar el ratón.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/mover_datos_celda.gif" class="media" title="manual:10-_en_la_oficina_con_guadalinex:mover_datos_celda.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/mover_datos_celda.gif" title="Mover datos" alt="Mover datos" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/mover_datos_celda.gif" class="media wikilink2" title="manual:10-_en_la_oficina_con_guadalinex:mover_datos_celda.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/mover_datos_celda.gif" title="Mover datos" alt="Mover datos" class="media" width="90" /></a>
 
 Modificar celdas
 ----------------
 
 Esto si que te va a resultar de lo más fácil, haz clic con el ratón en la celda que contenga aquel dato que quieres modificar, y cuando la celda se convierta en un rectángulo con los bordes negros escribe directamente el dato corregido.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/modificar_celda.gif" class="media" title="manual:10-_en_la_oficina_con_guadalinex:modificar_celda.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/modificar_celda.gif" title="Modificar celdas" alt="Modificar celdas" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/modificar_celda.gif" class="media wikilink2" title="manual:10-_en_la_oficina_con_guadalinex:modificar_celda.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/modificar_celda.gif" title="Modificar celdas" alt="Modificar celdas" class="media" width="90" /></a>
 
 Eliminar filas, columnas y celdas
 ---------------------------------
@@ -53,15 +53,15 @@ Te enseñamos varias formas de hacerlo, para que elijas la que te resulte más f
 
 -   Selecciona en color gris las filas, columnas o celdas que quieres eliminar, accede al menú ***Editar*** de la barra de menús, y haz clic en la opción ***Eliminar contenidos***.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/eliminar_celda1.gif" class="media" title="manual:10-_en_la_oficina_con_guadalinex:eliminar_celda1.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/eliminar_celda1.gif" title="Eliminar celda" alt="Eliminar celda" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/eliminar_celda1.gif" class="media wikilink2" title="manual:10-_en_la_oficina_con_guadalinex:eliminar_celda1.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/eliminar_celda1.gif" title="Eliminar celda" alt="Eliminar celda" class="media" width="90" /></a>
 
 -   Selecciona las filas, columnas o celdas que quieres suprimir, haz clic con el botón derecho del ratón encima de la parte gris seleccionada, y escoge la opción ***Eliminar contenidos***.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/eliminar_celda2.gif" class="media" title="manual:10-_en_la_oficina_con_guadalinex:eliminar_celda2.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/eliminar_celda2.gif" title="Eliminar celda" alt="Eliminar celda" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/eliminar_celda2.gif" class="media wikilink2" title="manual:10-_en_la_oficina_con_guadalinex:eliminar_celda2.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/eliminar_celda2.gif" title="Eliminar celda" alt="Eliminar celda" class="media" width="90" /></a>
 
 -   Selecciona las filas, columnas o celdas que vas a borrar y pulsa la tecla ***suprimir***.
 
-&lt;WRAP round info&gt; Junto a la opción de ***Eliminar*** verás que también aparece la opción ***Eliminar contenidos***, que te permite otras posibilidades, como suprimir sólo el contenido de las celdas, es decir, los datos en sí sin eliminar la fila, la columna o la celda completa.&lt;/WRAP&gt;
+Junto a la opción de ***Eliminar*** verás que también aparece la opción ***Eliminar contenidos***, que te permite otras posibilidades, como suprimir sólo el contenido de las celdas, es decir, los datos en sí sin eliminar la fila, la columna o la celda completa.
 
 ------------------------------------------------------------------------
 

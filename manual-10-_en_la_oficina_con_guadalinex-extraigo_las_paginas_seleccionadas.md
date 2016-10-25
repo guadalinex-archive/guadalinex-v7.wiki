@@ -9,7 +9,7 @@ Lo primero que debes hacer es seleccionar aquellas páginas que quieres extraer.
 
 Si quieres almacenar esas páginas seleccionadas en un documento aparte tienes que guardarlas. Para ello haz clic en la barra de menús en el menú ***Archivo→Guardar como*** y guárdalas con otro nombre.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/extraer_paginas_seleccionadas.gif" class="media" title="manual:10-_en_la_oficina_con_guadalinex:extraer_paginas_seleccionadas.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/extraer_paginas_seleccionadas.gif" title="Extraer páginas" alt="Extraer páginas" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/extraer_paginas_seleccionadas.gif" class="media wikilink2" title="manual:10-_en_la_oficina_con_guadalinex:extraer_paginas_seleccionadas.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/extraer_paginas_seleccionadas.gif" title="Extraer páginas" alt="Extraer páginas" class="media" width="90" /></a>
 
 ------------------------------------------------------------------------
 

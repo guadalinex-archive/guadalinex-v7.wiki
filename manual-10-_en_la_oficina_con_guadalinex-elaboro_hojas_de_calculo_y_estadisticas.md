@@ -1,7 +1,7 @@
 Elaboro hojas de cálculo y estadísticas
 =======================================
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/calc.png" class="media" title="manual:10-_en_la_oficina_con_guadalinex:calc.png"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/calc.png" title="Calc" alt="Calc" class="mediaright" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/calc.png" class="media wikilink2" title="manual:10-_en_la_oficina_con_guadalinex:calc.png"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/calc.png" title="Calc" alt="Calc" class="mediaright" /></a>
 
 ***OpenOffice Calc*** es como llamamos en Guadalinex a un programa, que se se utiliza, de forma general, para generar hojas de cálculo. Y te preguntarás, ¿qué son las hojas de cálculo?, pues son hojas en blanco que contienen tablas a modo de filas y columnas para ir introduciendo datos. Las filas y columnas están compuestas por celdas, espacios rectangulares donde irás escribiendo los datos. Una vez que hayas completado las tablas con todos los datos necesarios para tu trabajo puedes hacer operaciones matemáticas, tanto sencillas como complejas, y generar estadísticas a modo de tablas o de gráficos.
 
@@ -23,13 +23,13 @@ Elaboro hojas de cálculo y estadísticas
 
 <a href="./manual-10-_en_la_oficina_con_guadalinex-9-_guardo_y_guardo_en_otros_formatos" class="wikilink1" title="manual:10-_en_la_oficina_con_guadalinex:9-_guardo_y_guardo_en_otros_formatos">9- Guardo y guardo en otros formatos.</a>
 
-&lt;WRAP round info&gt;Para más información sobre el programa de hojas de cálculo OpenOffice Calc:
+Para más información sobre el programa de hojas de cálculo OpenOffice Calc:
 
 <a href="http://www.guadalinex.org/mas-programas/descargas/documentos-de-guadalinex/fasciculos/5-Writer_y_Calc.pdf/view" class="uri" class="urlextern" title="http://www.guadalinex.org/mas-programas/descargas/documentos-de-guadalinex/fasciculos/5-Writer_y_Calc.pdf/view">http://www.guadalinex.org/mas-programas/descargas/documentos-de-guadalinex/fasciculos/5-Writer_y_Calc.pdf/view</a>
 
 <a href="http://es.wikipedia.org/wiki/Calc" class="uri" class="urlextern" title="http://es.wikipedia.org/wiki/Calc">http://es.wikipedia.org/wiki/Calc</a>
 
-<a href="http://www.openoffice.org/product/calc.html" class="uri" class="urlextern" title="http://www.openoffice.org/product/calc.html">http://www.openoffice.org/product/calc.html</a>&lt;/WRAP&gt;
+<a href="http://www.openoffice.org/product/calc.html" class="uri" class="urlextern" title="http://www.openoffice.org/product/calc.html">http://www.openoffice.org/product/calc.html</a>
 
 ------------------------------------------------------------------------
 

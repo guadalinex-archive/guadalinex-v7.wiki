@@ -1,6 +1,6 @@
 Para evaluar el cambio de la aplicación para Backup de Guadalinex V6 (BackInTime) haremos la pruebas con un equipo con Ubuntu Lucid Lynk Beta1, el cual tiene el siguiente sistema de ficheros:
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/gparted-backups.png" class="media" title="gparted-backups.png"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/gparted-backups.png" class="mediacenter" width="500" height="400" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/gparted-backups.png" class="media wikilink2" title="gparted-backups.png"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/gparted-backups.png" class="mediacenter" width="500" height="400" /></a>
 
 Nota: El directorio /home ha sido rellanado con imágenes iso, videos, documentos, etc.
 

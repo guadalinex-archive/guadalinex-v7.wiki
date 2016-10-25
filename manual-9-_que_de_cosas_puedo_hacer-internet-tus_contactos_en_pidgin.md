@@ -44,7 +44,7 @@ Podrás ordenarlos manualmente; por orden alfabético; por estado, de manera que
 
 **Explicación animada**
 
-&lt;WRAP round info&gt;En el programa de mensajería Pidgin se suele denominar ***Registros*** a las conversaciones que has mantenido con tus contactos.&lt;/WRAP&gt;
+En el programa de mensajería Pidgin se suele denominar ***Registros*** a las conversaciones que has mantenido con tus contactos.
 
 Puedes repasar todas las conversaciones que hayas tenido con un usuario en concreto si haces clic en el menú **Amigos→Ver registro del usuario**. A continuación, debes introducir el nombre o apodo de esa persona en concreto,y después de hacer clic en el botón ***Aceptar*** te muestra automáticamente un historial de conversaciones mantenidas con esa persona y la fecha en la que se realizaron.
 

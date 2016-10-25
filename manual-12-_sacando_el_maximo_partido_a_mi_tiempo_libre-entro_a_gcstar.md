@@ -5,7 +5,7 @@ Lo primero que debes hacer es entrar en el programa para descubrir todas sus pos
 
 Colocate con el ratón en el panel superior del escritorio y haz clic en el menú **Aplicaciones→Oficina→Gestor de colecciones (GCstar).**
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/entrar_gcstar.gif" class="media" title="manual:12-_sacando_el_maximo_partido_a_mi_tiempo_libre:entrar_gcstar.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/entrar_gcstar.gif" title="Entrar a GCstar" alt="Entrar a GCstar" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/entrar_gcstar.gif" class="media wikilink2" title="manual:12-_sacando_el_maximo_partido_a_mi_tiempo_libre:entrar_gcstar.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/entrar_gcstar.gif" title="Entrar a GCstar" alt="Entrar a GCstar" class="media" width="90" /></a>
 
 ------------------------------------------------------------------------
 

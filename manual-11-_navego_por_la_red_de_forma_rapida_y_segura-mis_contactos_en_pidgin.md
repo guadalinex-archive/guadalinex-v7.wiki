@@ -22,20 +22,20 @@ En la ventana que se abre debes rellenar los campos:
 
 Haz clic en el botón ***Añadir*** y ya tienes añadido a tu amigo, y deberás hacer la misma operación cada vez que quieras añadir a un contacto nuevo.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/anadir_un_contacto_pidgin.gif" class="media" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:anadir_un_contacto_pidgin.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/anadir_un_contacto_pidgin.gif" title="Añadir un contacto" alt="Añadir un contacto" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/anadir_un_contacto_pidgin.gif" class="media wikilink2" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:anadir_un_contacto_pidgin.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/anadir_un_contacto_pidgin.gif" title="Añadir un contacto" alt="Añadir un contacto" class="media" width="90" /></a>
 
 Eliminar un contacto
 --------------------
 
 Para eliminar un contacto de la lista de tus amigos, debes posicionarte encima de ese contacto, haces clic con el botón derecho del ratón y escoges la opción ***Eliminar*** del menú desplegable.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/eliminar_contacto_pidgin.gif" class="media" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:eliminar_contacto_pidgin.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/eliminar_contacto_pidgin.gif" title="Eliminar un contacto" alt="Eliminar un contacto" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/eliminar_contacto_pidgin.gif" class="media wikilink2" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:eliminar_contacto_pidgin.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/eliminar_contacto_pidgin.gif" title="Eliminar un contacto" alt="Eliminar un contacto" class="media" width="90" /></a>
 
 Con esta opción sólo eliminas a ese contacto de la ventana de la lista de amigos, pero esa persona como te mantiene añadido puede volver a ponerse en contacto contigo en cualquier momento. Si lo que quieres es evitar cualquier conversación con ese contacto, es mejor que selecciones la opción ***Bloquear*** de ese mismo menú desplegable.
 
 Si luego decides desbloquear a esa persona debes de entrar desde la ventana ***Lista de amigos*** al menú **Amigos→Mostrar→Amigos desconectados**. La persona que has bloqueado aparecerá como ***No autorizado***, haz clic encima de ella con el botón derecho del ratón y escoge la opción ***Desbloquear*** del menú desplegable.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/bloquear_amigo_pidgin.gif" class="media" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:bloquear_amigo_pidgin.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/bloquear_amigo_pidgin.gif" title="Bloquear un contacto" alt="Bloquear un contacto" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/bloquear_amigo_pidgin.gif" class="media wikilink2" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:bloquear_amigo_pidgin.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/bloquear_amigo_pidgin.gif" title="Bloquear un contacto" alt="Bloquear un contacto" class="media" width="90" /></a>
 
 Ordenar tus contactos
 ---------------------
@@ -44,9 +44,9 @@ Puedes ordenar tus contactos de formas diferentes dentro de la ventana ***Lista 
 
 Podrás ordenarlos manualmente; por orden alfabético; por estado, de manera que te aparezcan en primer lugar los usuarios que están conectados, y a continuación, los que están desconectados; por actividad de registro reciente, es decir, te permite ordenarlos por la frecuencia con la que hablas con ellos, de forma que te colocará en primer lugar aquel usuario con el que hayas hablado más, y en último lugar, con el que hayas tenido menos conversaciones o ninguna.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/ordenar_amigos_pidgin.gif" class="media" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:ordenar_amigos_pidgin.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/ordenar_amigos_pidgin.gif" title="Ordenar los contactos" alt="Ordenar los contactos" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/ordenar_amigos_pidgin.gif" class="media wikilink2" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:ordenar_amigos_pidgin.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/ordenar_amigos_pidgin.gif" title="Ordenar los contactos" alt="Ordenar los contactos" class="media" width="90" /></a>
 
-&lt;WRAP round info&gt;En el programa de mensajería Pidgin se suele denominar ***Registros*** a las conversaciones que has mantenido con tus contactos.&lt;/WRAP&gt;
+En el programa de mensajería Pidgin se suele denominar ***Registros*** a las conversaciones que has mantenido con tus contactos.
 
 Puedes repasar todas las conversaciones que hayas tenido con un usuario en concreto si haces clic en el menú **Amigos→Ver registro del usuario**. A continuación, debes introducir el nombre o apodo de esa persona en concreto,y después de hacer clic en el botón ***Aceptar*** te muestra automáticamente un historial de conversaciones mantenidas con esa persona y la fecha en la que se realizaron.
 

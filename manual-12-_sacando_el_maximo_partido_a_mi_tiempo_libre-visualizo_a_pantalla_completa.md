@@ -7,7 +7,7 @@ La ventana de reproducción de tu película te ofrece la imagen a tamaño un poc
 
 Como puedes observar, ahora ves la imagen a tamaño completo de la pantalla, pero ha desaparecido la ventana principal del VLC. No te preocupes, con solo mover el ratón aparecerá de nuevo y también puedes acceder a las principales opciones de la reproducción haciendo clic con el botón derecho del ratón.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/pantalla_completa_vlc.gif" class="media" title="manual:12-_sacando_el_maximo_partido_a_mi_tiempo_libre:pantalla_completa_vlc.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/pantalla_completa_vlc.gif" title="Pantalla completa" alt="Pantalla completa" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/pantalla_completa_vlc.gif" class="media wikilink2" title="manual:12-_sacando_el_maximo_partido_a_mi_tiempo_libre:pantalla_completa_vlc.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/pantalla_completa_vlc.gif" title="Pantalla completa" alt="Pantalla completa" class="media" width="90" /></a>
 
 Para salir del modo de pantalla completa debes pulsar la tecla ***Escape***.
 

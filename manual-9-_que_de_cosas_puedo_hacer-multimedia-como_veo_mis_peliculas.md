@@ -23,11 +23,11 @@ Para entrar a nuestro reproductor de vídeo VLC, debes hacer clic en el panel su
 
 **————————————————————————————**
 
-&lt;WRAP round info&gt;Para más información sobre el reproductor multimedia VLC:
+Para más información sobre el reproductor multimedia VLC:
 
 <a href="http://es.wikipedia.org/wiki/VLC_media_player" class="uri" class="urlextern" title="http://es.wikipedia.org/wiki/VLC_media_player">http://es.wikipedia.org/wiki/VLC_media_player</a>
 
-<a href="http://www.videolan.org/vlc/" class="uri" class="urlextern" title="http://www.videolan.org/vlc/">http://www.videolan.org/vlc/</a>&lt;/WRAP&gt;
+<a href="http://www.videolan.org/vlc/" class="uri" class="urlextern" title="http://www.videolan.org/vlc/">http://www.videolan.org/vlc/</a>
 
 ------------------------------------------------------------------------
 

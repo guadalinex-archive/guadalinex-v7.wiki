@@ -19,7 +19,7 @@ A continuación, como vas a realizar tareas de administración debes convertirte
 
 Después te aparecerá la ventana de descarga del programa que vas a instalar y se procederá a su instalación.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/6-_anado_quito_y_actualizo_programas_a_medida/instalar_desde_firefox.gif" class="media" title="manual:6-_anado_quito_y_actualizo_programas_a_medida:instalar_desde_firefox.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/6-_anado_quito_y_actualizo_programas_a_medida/instalar_desde_firefox.gif" title="Instalar paquete desde Firefox" alt="Instalar paquete desde Firefox" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/6-_anado_quito_y_actualizo_programas_a_medida/instalar_desde_firefox.gif" class="media wikilink2" title="manual:6-_anado_quito_y_actualizo_programas_a_medida:instalar_desde_firefox.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/6-_anado_quito_y_actualizo_programas_a_medida/instalar_desde_firefox.gif" title="Instalar paquete desde Firefox" alt="Instalar paquete desde Firefox" class="media" width="90" /></a>
 
 No debes preocuparte sobre si este modo rápido de descarga e instalación de programas es igual de seguro y estable que la opción ***Añadir y Quitar*** del menú ***Aplicaciones***, o el gestor de paquetes ***Synaptic***, ya que con este sistema la descarga de tu programa se realiza desde los <a href="./manual-14-_glosario_de_terminos-de_la_a_a_la_z#r" class="wikilink1" title="manual:14-_glosario_de_terminos:de_la_a_a_la_z">repositorios</a> oficiales de Guadalinex.
 

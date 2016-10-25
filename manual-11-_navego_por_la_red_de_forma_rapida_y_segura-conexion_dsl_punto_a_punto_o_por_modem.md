@@ -11,11 +11,11 @@ Si tienes un módem compatible con Guadalinex para configurar la conexión acced
 
 En la ventana que te aparece, marcas la casilla de verificación ***Conectar automáticamente***.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/dsl_automatica.gif" class="media" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:dsl_automatica.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/dsl_automatica.gif" title="Conexión DSL automática" alt="Conexión DSL automática" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/dsl_automatica.gif" class="media wikilink2" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:dsl_automatica.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/dsl_automatica.gif" title="Conexión DSL automática" alt="Conexión DSL automática" class="media" width="90" /></a>
 
 Si tu ordenador no establece la conexión a Internet inténtalo de forma manual en la pestaña ***Ajustes de IPV4*** y pídele al servicio técnico de tu proveedor que te proporcione esos datos que debes especificar.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/dsl_manual.gif" class="media" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:dsl_manual.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/dsl_manual.gif" title="Conexión DSL manual" alt="Conexión DSL manual" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/dsl_manual.gif" class="media wikilink2" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:dsl_manual.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/dsl_manual.gif" title="Conexión DSL manual" alt="Conexión DSL manual" class="media" width="90" /></a>
 
 ------------------------------------------------------------------------
 

@@ -7,7 +7,7 @@ El programa ya te da por defecto en el panel lateral de la izquierda de la venta
 
 Para borrar una etiqueta de las que ya están creadas posiciónate con el ratón encima, haces clic con el botón derecho y escoges la opción ***Borrar etiqueta***.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/borrar_etiqueta.gif" class="media" title="manual:12-_sacando_el_maximo_partido_a_mi_tiempo_libre:borrar_etiqueta.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/borrar_etiqueta.gif" title="Borrar etiqueta" alt="Borrar etiqueta" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/borrar_etiqueta.gif" class="media wikilink2" title="manual:12-_sacando_el_maximo_partido_a_mi_tiempo_libre:borrar_etiqueta.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/borrar_etiqueta.gif" title="Borrar etiqueta" alt="Borrar etiqueta" class="media" width="90" /></a>
 
 Si deseas crear tus propias etiquetas colócate en la barra de menús y haz clic en **Etiquetas→Crear una etiqueta.**
 
@@ -15,7 +15,7 @@ El gestor de fotos te permite crear una etiqueta madre, que es la que aparecerá
 
 Puedes comprobar que se ha añadido esa etiqueta *Guadalinex* a la lista de etiquetas del panel lateral.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/crear_etiqueta_madre.gif" class="media" title="manual:12-_sacando_el_maximo_partido_a_mi_tiempo_libre:crear_etiqueta_madre.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/crear_etiqueta_madre.gif" title="Crear etiqueta madre" alt="Crear etiqueta madre" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/crear_etiqueta_madre.gif" class="media wikilink2" title="manual:12-_sacando_el_maximo_partido_a_mi_tiempo_libre:crear_etiqueta_madre.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/crear_etiqueta_madre.gif" title="Crear etiqueta madre" alt="Crear etiqueta madre" class="media" width="90" /></a>
 
 Ahora vamos a crear una etiqueta hija llamada *Andatuz* que colocaremos dentro de su etiqueta madre *Guadalinex*. Para ello, colócate con el ratón encima de la etiqueta madre *Guadalinex*, haces clic en el botón derecho y seleccionas la opción ***Crear una etiqueta*** del menú desplegable.
 
@@ -23,21 +23,21 @@ En el apartado ***Nombre de la etiqueta nueva*** de la ventana que se te abre es
 
 Y ya está tu etiqueta *Andatuz* dentro de la etiqueta *Guadalinex* en el panel lateral de la izquierda.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/crear_etiqueta_hija.gif" class="media" title="manual:12-_sacando_el_maximo_partido_a_mi_tiempo_libre:crear_etiqueta_hija.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/crear_etiqueta_hija.gif" title="Crear etiqueta hija" alt="Crear etiqueta hija" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/crear_etiqueta_hija.gif" class="media wikilink2" title="manual:12-_sacando_el_maximo_partido_a_mi_tiempo_libre:crear_etiqueta_hija.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/crear_etiqueta_hija.gif" title="Crear etiqueta hija" alt="Crear etiqueta hija" class="media" width="90" /></a>
 
 Y por último, lo único que te falta es etiquetar las fotos que tienes y que quieras colocar dentro de la carpeta *Andatuz*. Colócate encima de la foto a la que le quieras añadir una etiqueta, haces clic con el botón derecho del ratón y seleccionas, en nuestro caso y siguiendo el ejemplo, **Adjuntar etiqueta→Guadalinex→Andatuz.**
 
 Si vas al panel lateral y haces doble clic sobre la etiqueta *Andatuz* podrás observar que se han incluido en este grupo de etiquetas la foto de nuestra mascota oficial, y además, se ha añadido el icono correspondiente a la etiqueta a la que pertenecen.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/adjudicar_etiqueta_a_la_foto.gif" class="media" title="manual:12-_sacando_el_maximo_partido_a_mi_tiempo_libre:adjudicar_etiqueta_a_la_foto.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/adjudicar_etiqueta_a_la_foto.gif" title="Añadir etiquetas a una foto" alt="Añadir etiquetas a una foto" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/adjudicar_etiqueta_a_la_foto.gif" class="media wikilink2" title="manual:12-_sacando_el_maximo_partido_a_mi_tiempo_libre:adjudicar_etiqueta_a_la_foto.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/adjudicar_etiqueta_a_la_foto.gif" title="Añadir etiquetas a una foto" alt="Añadir etiquetas a una foto" class="media" width="90" /></a>
 
 Pero si lo que quieres es sacar a una foto de un grupo de etiquetas concreto, haz clic con el botón derecho del ratón encima de la foto y selecciona la opción ***Quitar etiqueta***.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/quitar_etiqueta.gif" class="media" title="manual:12-_sacando_el_maximo_partido_a_mi_tiempo_libre:quitar_etiqueta.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/quitar_etiqueta.gif" title="Quitar etiquetas" alt="Quitar etiquetas" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/quitar_etiqueta.gif" class="media wikilink2" title="manual:12-_sacando_el_maximo_partido_a_mi_tiempo_libre:quitar_etiqueta.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/quitar_etiqueta.gif" title="Quitar etiquetas" alt="Quitar etiquetas" class="media" width="90" /></a>
 
 Para modificar una etiqueta, sigue el mismo proceso de antes, haces clic con el botón derecho del ratón encima de la etiqueta que quieres cambiar y escoge la opción ***Editar la etiqueta seleccionada***.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/editar_etiqueta.gif" class="media" title="manual:12-_sacando_el_maximo_partido_a_mi_tiempo_libre:editar_etiqueta.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/editar_etiqueta.gif" title="Editar etiquetas" alt="Editar etiquetas" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/editar_etiqueta.gif" class="media wikilink2" title="manual:12-_sacando_el_maximo_partido_a_mi_tiempo_libre:editar_etiqueta.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/editar_etiqueta.gif" title="Editar etiquetas" alt="Editar etiquetas" class="media" width="90" /></a>
 
 ------------------------------------------------------------------------
 

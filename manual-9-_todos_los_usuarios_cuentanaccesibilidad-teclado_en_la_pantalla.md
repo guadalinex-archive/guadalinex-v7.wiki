@@ -9,7 +9,7 @@ Para entrar al teclado en pantalla onBoard, tienes que hacer clic en el panel su
 
 A continuación, te aparecerá el teclado en la pantalla y tienes que abrir el procesador de textos y empezar a escribir haciendo clic con el ratón en cada tecla.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_todos_los_usuarios_cuentan.accesibilidad/accesibilidad_teclado_en_pantalla.gif" class="media" title="manual:9-_todos_los_usuarios_cuentan.accesibilidad:accesibilidad_teclado_en_pantalla.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_todos_los_usuarios_cuentan.accesibilidad/accesibilidad_teclado_en_pantalla.gif" title="Teclado en pantalla" alt="Teclado en pantalla" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_todos_los_usuarios_cuentan.accesibilidad/accesibilidad_teclado_en_pantalla.gif" class="media wikilink2" title="manual:9-_todos_los_usuarios_cuentan.accesibilidad:accesibilidad_teclado_en_pantalla.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_todos_los_usuarios_cuentan.accesibilidad/accesibilidad_teclado_en_pantalla.gif" title="Teclado en pantalla" alt="Teclado en pantalla" class="media" width="90" /></a>
 
 ------------------------------------------------------------------------
 

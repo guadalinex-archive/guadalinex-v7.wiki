@@ -11,7 +11,7 @@ A veces se utiliza la expresión ***software de código abierto*** para referirs
 
 Al igual que el software libre presenta 4 libertades que debe recoger un software para que sea libre, el software de código abierto presenta 10 premisas que debe contemplar un software para que sea de código abierto y éstas son:
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/1-_lo_que_necesito_saber_sobre_software_libre/copyright2.png" class="media" title="manual:1-_lo_que_necesito_saber_sobre_software_libre:copyright2.png"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/1-_lo_que_necesito_saber_sobre_software_libre/copyright2.png" title="Copyright" alt="Copyright" class="mediaright" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/1-_lo_que_necesito_saber_sobre_software_libre/copyright2.png" class="media wikilink2" title="manual:1-_lo_que_necesito_saber_sobre_software_libre:copyright2.png"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/1-_lo_que_necesito_saber_sobre_software_libre/copyright2.png" title="Copyright" alt="Copyright" class="mediaright" /></a>
 
 1.  Libre redistribución: el software debe poder ser regalado o vendido libremente.
 
@@ -52,7 +52,7 @@ Categorías de software no libre
 
 **———————————————————————**
 
-&lt;WRAP round info&gt;Para más información sobre el Software Libre y Software de Código Abierto:
+Para más información sobre el Software Libre y Software de Código Abierto:
 
 <a href="http://www.gnu.org/philosophy/free-sw.es.html" class="uri" class="urlextern" title="http://www.gnu.org/philosophy/free-sw.es.html">http://www.gnu.org/philosophy/free-sw.es.html</a>
 
@@ -64,7 +64,7 @@ Categorías de software no libre
 
 <a href="http://www.gnu.org/philosophy/categories.es.html#OpenSource" class="uri" class="urlextern" title="http://www.gnu.org/philosophy/categories.es.html#OpenSource">http://www.gnu.org/philosophy/categories.es.html#OpenSource</a>
 
-<a href="http://es.wikipedia.org/wiki/Software_propietario" class="uri" class="urlextern" title="http://es.wikipedia.org/wiki/Software_propietario">http://es.wikipedia.org/wiki/Software_propietario</a>&lt;/WRAP&gt;
+<a href="http://es.wikipedia.org/wiki/Software_propietario" class="uri" class="urlextern" title="http://es.wikipedia.org/wiki/Software_propietario">http://es.wikipedia.org/wiki/Software_propietario</a>
 
 ------------------------------------------------------------------------
 

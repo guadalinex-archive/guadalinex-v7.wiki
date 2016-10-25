@@ -9,7 +9,7 @@ Viendo la importancia que supone para tu sistema estar al día en las actualizac
 
 Y ahora, vamos a explicarte como se actualiza tu sistema y el proceso que tienes que seguir si además también quieres añadir o quitar programas.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/6-_anado_quito_y_actualizo_programas_a_medida/anadir_foto_gimp.gif" class="media" title="manual:6-_anado_quito_y_actualizo_programas_a_medida:anadir_foto_gimp.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/6-_anado_quito_y_actualizo_programas_a_medida/anadir_foto_gimp.gif" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/6-_anado_quito_y_actualizo_programas_a_medida/anadir_foto_gimp.gif" class="media wikilink2" title="manual:6-_anado_quito_y_actualizo_programas_a_medida:anadir_foto_gimp.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/6-_anado_quito_y_actualizo_programas_a_medida/anadir_foto_gimp.gif" class="media" width="90" /></a>
 
 ------------------------------------------------------------------------
 

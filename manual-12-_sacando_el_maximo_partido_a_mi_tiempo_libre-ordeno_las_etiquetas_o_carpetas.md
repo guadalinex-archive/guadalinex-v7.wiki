@@ -5,7 +5,7 @@ Este programa, por defecto, ordena las carpetas o etiquetas por meses y años. S
 
 Pero también puedes ordenar tus fotos por carpetas. Para cambiar la forma de ordenarlas, haces clic con el botón derecho del ratón encima de la barra de la fecha y podrás invertir el orden de los meses y los años.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/ordenar_por_mes_ano.gif" class="media" title="manual:12-_sacando_el_maximo_partido_a_mi_tiempo_libre:ordenar_por_mes_ano.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/ordenar_por_mes_ano.gif" title="Ordenar por mes y año" alt="Ordenar por mes y año" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/ordenar_por_mes_ano.gif" class="media wikilink2" title="manual:12-_sacando_el_maximo_partido_a_mi_tiempo_libre:ordenar_por_mes_ano.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/ordenar_por_mes_ano.gif" title="Ordenar por mes y año" alt="Ordenar por mes y año" class="media" width="90" /></a>
 
 ------------------------------------------------------------------------
 

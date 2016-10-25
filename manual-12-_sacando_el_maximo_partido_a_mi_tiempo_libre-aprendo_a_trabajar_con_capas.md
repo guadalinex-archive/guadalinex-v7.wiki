@@ -11,13 +11,13 @@ Para empezar a experimentar con las capas debes saber como se añaden. Haz clic 
 
 A continuación debes especificar las propiedades que va a tener tu capa nueva, del tipo nombre, anchura, altura y tipo de relleno de la capa.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/crear_capa_gimp.gif" class="media" title="manual:12-_sacando_el_maximo_partido_a_mi_tiempo_libre:crear_capa_gimp.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/crear_capa_gimp.gif" title="Crear capa nueva" alt="Crear capa nueva" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/crear_capa_gimp.gif" class="media wikilink2" title="manual:12-_sacando_el_maximo_partido_a_mi_tiempo_libre:crear_capa_gimp.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/crear_capa_gimp.gif" title="Crear capa nueva" alt="Crear capa nueva" class="media" width="90" /></a>
 
 **-Borrar una capa.**
 
 Tienes que hacer clic en la barra de menús en el menú **Capa→Borrar la capa**, pero ten en cuenta que con esta opción eliminas la última capa que has añadido.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/borrar_capa_gimp.gif" class="media" title="manual:12-_sacando_el_maximo_partido_a_mi_tiempo_libre:borrar_capa_gimp.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/borrar_capa_gimp.gif" title="Borrar capa" alt="Borrar capa" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/borrar_capa_gimp.gif" class="media wikilink2" title="manual:12-_sacando_el_maximo_partido_a_mi_tiempo_libre:borrar_capa_gimp.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/borrar_capa_gimp.gif" title="Borrar capa" alt="Borrar capa" class="media" width="90" /></a>
 
 ------------------------------------------------------------------------
 

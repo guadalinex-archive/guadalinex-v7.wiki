@@ -3,11 +3,11 @@ Lector de pantalla y magnificador del tamaño
 
 El programa Orca permite a personas con deficiencias visuales o ceguera manejarse en el entorno de su ordenador, así como personas con deficiencias motoras. Utiliza una combinación de voz, braille y magnificación.
 
-&lt;WRAP round info&gt;En el entorno de Orca se le llama ***Magnificador*** al modo lupa que te permite visualizar lo que aparece en pantalla en ese momento con una gran ampliación.&lt;/WRAP&gt;
+En el entorno de Orca se le llama ***Magnificador*** al modo lupa que te permite visualizar lo que aparece en pantalla en ese momento con una gran ampliación.
 
 Para entrar a este programa debes hacer clic en el panel superior del escritorio en el menú **Aplicaciones→Accesibilidad→Lector de pantalla y magnificador (Orca).**
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_todos_los_usuarios_cuentan.accesibilidad/entrar_a_orca.gif" class="media" title="manual:9-_todos_los_usuarios_cuentan.accesibilidad:entrar_a_orca.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_todos_los_usuarios_cuentan.accesibilidad/entrar_a_orca.gif" title="Entrar a Orca" alt="Entrar a Orca" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_todos_los_usuarios_cuentan.accesibilidad/entrar_a_orca.gif" class="media wikilink2" title="manual:9-_todos_los_usuarios_cuentan.accesibilidad:entrar_a_orca.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_todos_los_usuarios_cuentan.accesibilidad/entrar_a_orca.gif" title="Entrar a Orca" alt="Entrar a Orca" class="media" width="90" /></a>
 
 Una vez que hayas accedido, lo primero que te aparece es la ventana principal de Orca, donde debes hacer clic en el botón ***Preferencias*** si quieres configurar todas las opciones que te ofrece sobre voz, braille, eco de teclas, magnificador, atajos de teclado, pronunciación y atributos de texto.
 
@@ -42,13 +42,13 @@ También puedes marcar o desmarcar las casillas de verificación de opciones com
 
 En la última opción de este apartado ***Leer todo por*** puedes escoger entre que la voz te lea por frases o por líneas.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_todos_los_usuarios_cuentan.accesibilidad/preferencias_voz_orca.gif" class="media" title="manual:9-_todos_los_usuarios_cuentan.accesibilidad:preferencias_voz_orca.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_todos_los_usuarios_cuentan.accesibilidad/preferencias_voz_orca.gif" title="Preferencias de voz" alt="Preferencias de voz" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_todos_los_usuarios_cuentan.accesibilidad/preferencias_voz_orca.gif" class="media wikilink2" title="manual:9-_todos_los_usuarios_cuentan.accesibilidad:preferencias_voz_orca.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_todos_los_usuarios_cuentan.accesibilidad/preferencias_voz_orca.gif" title="Preferencias de voz" alt="Preferencias de voz" class="media" width="90" /></a>
 
 Para configurar las opciones de braille, tienes que hacer clic en el botón ***Preferencias*** y entrar en la pestaña ***Braille***.
 
 En la ventana que se abre, debes marcar las casillas de verificación de las opciones ***Activar soporte braille*** y ***Activar monitor braille***.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_todos_los_usuarios_cuentan.accesibilidad/preferencias_braille_orca.gif" class="media" title="manual:9-_todos_los_usuarios_cuentan.accesibilidad:preferencias_braille_orca.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_todos_los_usuarios_cuentan.accesibilidad/preferencias_braille_orca.gif" title="Preferencias de braille" alt="Preferencias de braille" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_todos_los_usuarios_cuentan.accesibilidad/preferencias_braille_orca.gif" class="media wikilink2" title="manual:9-_todos_los_usuarios_cuentan.accesibilidad:preferencias_braille_orca.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_todos_los_usuarios_cuentan.accesibilidad/preferencias_braille_orca.gif" title="Preferencias de braille" alt="Preferencias de braille" class="media" width="90" /></a>
 
 Magnificador
 ------------
@@ -59,7 +59,7 @@ Para configurar el magnificador tienes que hacer clic en el botón ***Preferenci
 
 En primer lugar, marca la casilla de verificación ***Activar magnificador***. A continuación, tu pantalla aparecerá en modo ampliado y la elección del resto de opciones deberás hacerla ya en este formato.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_todos_los_usuarios_cuentan.accesibilidad/preferencias_magnificador_orca.gif" class="media" title="manual:9-_todos_los_usuarios_cuentan.accesibilidad:preferencias_magnificador_orca.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_todos_los_usuarios_cuentan.accesibilidad/preferencias_magnificador_orca.gif" title="Preferencias de magnificador" alt="Preferencias de magnificador" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_todos_los_usuarios_cuentan.accesibilidad/preferencias_magnificador_orca.gif" class="media wikilink2" title="manual:9-_todos_los_usuarios_cuentan.accesibilidad:preferencias_magnificador_orca.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_todos_los_usuarios_cuentan.accesibilidad/preferencias_magnificador_orca.gif" title="Preferencias de magnificador" alt="Preferencias de magnificador" class="media" width="90" /></a>
 
 Podrás modificar, por ejemplo:
 

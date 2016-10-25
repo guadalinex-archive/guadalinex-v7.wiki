@@ -5,7 +5,7 @@ Esta opción resulta muy práctica cuando observas que el contenido de una pági
 
 Para rotar tus páginas debes seleccionar primero la página en cuestión. Una vez que la tengas seleccionada haz clic en los botones de girar a la derecha o a la izquierda situados en la barra de herramientas.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/rotar_paginas.gif" class="media" title="manual:10-_en_la_oficina_con_guadalinex:rotar_paginas.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/rotar_paginas.gif" title="Rotar páginas" alt="Rotar páginas" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/rotar_paginas.gif" class="media wikilink2" title="manual:10-_en_la_oficina_con_guadalinex:rotar_paginas.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/rotar_paginas.gif" title="Rotar páginas" alt="Rotar páginas" class="media" width="90" /></a>
 
 ------------------------------------------------------------------------
 

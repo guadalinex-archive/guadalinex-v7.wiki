@@ -23,7 +23,7 @@ Todas las herramientas disponibles a tu alcance para darle al texto un formato d
 
 **Explicación Animada**\*
 
-&lt;WRAP round info&gt;Si lees en algún otro sitio las palabras ***fuente***, ***tipografía***, ***carácter***, referidas al entorno del procesador de textos, en realidad, dichos términos se refieren a las letras del texto que estás escribiendo.&lt;/WRAP&gt;
+Si lees en algún otro sitio las palabras ***fuente***, ***tipografía***, ***carácter***, referidas al entorno del procesador de textos, en realidad, dichos términos se refieren a las letras del texto que estás escribiendo.
 
 ------------------------------------------------------------------------
 

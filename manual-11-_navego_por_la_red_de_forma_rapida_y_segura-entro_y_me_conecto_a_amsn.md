@@ -7,11 +7,11 @@ Lo primero que se abre es la ventana de conexión a tu aMSN, donde debes teclear
 
 Y por último, haces clic en el botón ***Iniciar sesión*** para conectarte.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/entrar_amsn.gif" class="media" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:entrar_amsn.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/entrar_amsn.gif" title="Entrar a amsn" alt="Entrar a amsn" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/entrar_amsn.gif" class="media wikilink2" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:entrar_amsn.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/entrar_amsn.gif" title="Entrar a amsn" alt="Entrar a amsn" class="media" width="90" /></a>
 
 La primera ventana del aMSN te ofrece información sobre tu nombre y el estado en el que te encuentras al conectarte, el número de mensajes nuevos que tienes en la bandeja de entrada de tu correo Hotmail, ya que desde el aMSN también puedes acceder a tu cuenta de correo, y un listado de las personas con las que puedes hablar, que aparecerán divididas en ***Conectados*** y ***Desconectados***, evidentemente, sólo podrás establecer una conversación con aquellas personas que están conectadas
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/ventana_principal_amsn.jpg" class="media" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:ventana_principal_amsn.jpg"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/ventana_principal_amsn.jpg" title="Ventana principal" alt="Ventana principal" class="media" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/ventana_principal_amsn.jpg" class="media wikilink2" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:ventana_principal_amsn.jpg"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/ventana_principal_amsn.jpg" title="Ventana principal" alt="Ventana principal" class="media" /></a>
 
 ------------------------------------------------------------------------
 

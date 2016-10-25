@@ -9,7 +9,7 @@ Son muchas las funciones que puedes aplicar a los datos de tu tabla, y no podemo
 
 Al igual que has hecho en el apartado de las fórmulas con la suma, selecciona la celda donde quieres que aparezca el resultado del promedio, haz clic en el botón de asistente de funciones, y busca dentro del área de la estadística la opción ***promedio***. Haz clic en la pestaña ***siguiente***, y en el espacio reservado al número 1, escribe el primer dato del conjunto del que quieres calcular el promedio, en el número 2, escribe el segundo dato, y así sucesivamente hasta que completes todos los datos. Por último, haces clic en ***Aceptar***, y en la celda que has elegido para que te muestre el resultado verás aparecer la cifra correspondiente al promedio del conjunto de tus datos.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/promedio_datos.gif" class="media" title="manual:10-_en_la_oficina_con_guadalinex:promedio_datos.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/promedio_datos.gif" title="Promedio" alt="Promedio" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/promedio_datos.gif" class="media wikilink2" title="manual:10-_en_la_oficina_con_guadalinex:promedio_datos.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/promedio_datos.gif" title="Promedio" alt="Promedio" class="media" width="90" /></a>
 
 ------------------------------------------------------------------------
 

@@ -15,11 +15,11 @@ En esta ventana de conversación de Pidgin te encuentras de arriba abajo:
 
 -Un recuadro blanco inferior: donde vas a escribir el diálogo de tu conversación para después pulsar la tecla ***Intro*** y que le llegue a la persona con la que estás hablando.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/conversacion.gif" class="media" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:conversacion.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/conversacion.gif" title="Iniciar una conversación" alt="Iniciar una conversación" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/conversacion.gif" class="media wikilink2" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:conversacion.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/conversacion.gif" title="Iniciar una conversación" alt="Iniciar una conversación" class="media" width="90" /></a>
 
 Si entras en el menú ***Conversación*** observarás que hay muchas acciones del Pidgin que también se pueden hacer desde aquí y que ya te hemos explicado, como por ejemplo, ver el historial de conversaciones que has mantenido con ese contacto, eliminar o bloquear a esa persona, insertar un enlace a una página web en una conversación, etc…
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/opciones_pestana_conversacion.gif" class="media" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:opciones_pestana_conversacion.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/opciones_pestana_conversacion.gif" title="Menú conversación" alt="Menú conversación" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/opciones_pestana_conversacion.gif" class="media wikilink2" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:opciones_pestana_conversacion.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/opciones_pestana_conversacion.gif" title="Menú conversación" alt="Menú conversación" class="media" width="90" /></a>
 
 ------------------------------------------------------------------------
 

@@ -12,14 +12,14 @@ Una vez que tienes creado tu grupo, ahora tienes que añadir usuarios a ese grup
 
 Observarás, que en tu ventana ***Lista de amigos***, te va a ir ordenando tus contactos por grupos, aparecerá el nombre del grupo y a continuación los nombres de las personas que pertenecen a dicho grupo.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/anadir_grupo_pidgin.gif" class="media" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:anadir_grupo_pidgin.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/anadir_grupo_pidgin.gif" title="Añadir grupo" alt="Añadir grupo" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/anadir_grupo_pidgin.gif" class="media wikilink2" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:anadir_grupo_pidgin.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/anadir_grupo_pidgin.gif" title="Añadir grupo" alt="Añadir grupo" class="media" width="90" /></a>
 
 Cambiar el nombre a un grupo
 ----------------------------
 
 Para cambiar el nombre de un grupo y tener la posibilidad de renombrarlo, tienes que hacer clic con el botón derecho del ratón encima del nombre del grupo y seleccionar la opción ***Renombrar*** del menú desplegable. Puedes observar como el nombre de ese grupo aparece seleccionado en negro, indicativo de que puedes teclear directamente el nuevo nombre que le quieres dar y pulsar la tecla ***Intro***.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/cambiar_nombre_grupo_pidgin.gif" class="media" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:cambiar_nombre_grupo_pidgin.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/cambiar_nombre_grupo_pidgin.gif" title="Cambiar el nombre a un grupo" alt="Cambiar el nombre a un grupo" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/cambiar_nombre_grupo_pidgin.gif" class="media wikilink2" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:cambiar_nombre_grupo_pidgin.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/cambiar_nombre_grupo_pidgin.gif" title="Cambiar el nombre a un grupo" alt="Cambiar el nombre a un grupo" class="media" width="90" /></a>
 
 Borrar un grupo
 ---------------
@@ -32,7 +32,7 @@ Si tu intención es sólo borrar ese grupo pero no esos contactos, tendrás prim
 
 Para hacer esto, utiliza para cada usuario la opción ***Mover a*** del botón derecho del ratón que te hemos explicado anteriormente.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/borrar_grupo_pidgin.gif" class="media" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:borrar_grupo_pidgin.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/borrar_grupo_pidgin.gif" title="Borrar un grupo" alt="Borrar un grupo" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/borrar_grupo_pidgin.gif" class="media wikilink2" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:borrar_grupo_pidgin.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/borrar_grupo_pidgin.gif" title="Borrar un grupo" alt="Borrar un grupo" class="media" width="90" /></a>
 
 ------------------------------------------------------------------------
 

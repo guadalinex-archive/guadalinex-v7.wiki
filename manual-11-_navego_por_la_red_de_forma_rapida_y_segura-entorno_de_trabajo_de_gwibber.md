@@ -7,7 +7,7 @@ Hay varios grupos de iconos y se repiten, sólo hay una distinción, los primero
 
 A continuación, vamos a explicarte las tareas que realizan esos iconos:
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/entorno_trabajo_gwibber.png" class="media" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:entorno_trabajo_gwibber.png"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/entorno_trabajo_gwibber.png" title="Entorno de trabajo de Gwibber" alt="Entorno de trabajo de Gwibber" class="media" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/entorno_trabajo_gwibber.png" class="media wikilink2" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:entorno_trabajo_gwibber.png"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/entorno_trabajo_gwibber.png" title="Entorno de trabajo de Gwibber" alt="Entorno de trabajo de Gwibber" class="media" /></a>
 
 -   **Inicio**: si se refiere al conjunto de todas las redes que tienes agregadas será un icono con forma de casa, pero si se refiere a cada red concreta, aparecerá un dibujo del logotipo de esa red. Sea cual sea con este icono accedes a la página de inicio o principal de la red social.
 

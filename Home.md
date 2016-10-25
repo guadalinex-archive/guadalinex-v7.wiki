@@ -1,7 +1,7 @@
 Documentación de Desarrollo de Guadalinex V7
 ============================================
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/dottedlynxfront.png" class="media" title="dottedlynxfront.png"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/dottedlynxfront.png" class="mediaright" width="300" /></a>En estas páginas detallaremos el proceso de desarrollo de Guadalinex V7 (codename Lince).
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/dottedlynxfront.png" class="media wikilink2" title="dottedlynxfront.png"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/dottedlynxfront.png" class="mediaright" width="300" /></a>En estas páginas detallaremos el proceso de desarrollo de Guadalinex V7 (codename Lince).
 
 Roadmap
 -------

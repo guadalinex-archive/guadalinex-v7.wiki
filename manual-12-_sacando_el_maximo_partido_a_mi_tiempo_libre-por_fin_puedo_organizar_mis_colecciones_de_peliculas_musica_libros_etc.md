@@ -1,7 +1,7 @@
 Por fin puedo organizar mis colecciones de películas, música, libros, etc...
 ============================================================================
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/gcstar.png" class="media" title="manual:12-_sacando_el_maximo_partido_a_mi_tiempo_libre:gcstar.png"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/gcstar.png" title="GCstar" alt="GCstar" class="mediaright" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/gcstar.png" class="media wikilink2" title="manual:12-_sacando_el_maximo_partido_a_mi_tiempo_libre:gcstar.png"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/gcstar.png" title="GCstar" alt="GCstar" class="mediaright" /></a>
 
 Seguro que habrás pensado más de una vez en la gran cantidad de libros, películas, CDs de música, etc… que inundan las estanterías de tu casa y que te gustaría tener un programa para organizar todo ese material. De esta manera evitarías adquirir un libro o película que ya tienes o no se te olvidaría a quién le dejaste el último capítulo de tu serie preferida.
 

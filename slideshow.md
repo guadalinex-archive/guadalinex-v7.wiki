@@ -121,12 +121,12 @@ Indice de páginas para el slideshow de instalación
 
 Archivo con la presentación en html/javascript:
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/slideshow-21may2010.tar.gz" class="media mediafile mf_gz" title="slideshow-21may2010.tar.gz (390.1 KB)">slideshow-21may2010.tar.gz</a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/slideshow-21may2010.tar.gz" class="media mediafile mf_gz wikilink2" title="slideshow-21may2010.tar.gz">slideshow-21may2010.tar.gz</a>
 
 ### rc1
 
 Archivo con la presentación actualizada:
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/slideshow-final-10jun2010.tar.gz" class="media mediafile mf_gz" title="slideshow-final-10jun2010.tar.gz (466.1 KB)">slideshow-final-10jun2010.tar.gz</a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/slideshow-final-10jun2010.tar.gz" class="media mediafile mf_gz wikilink2" title="slideshow-final-10jun2010.tar.gz">slideshow-final-10jun2010.tar.gz</a>
 
 

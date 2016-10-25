@@ -19,7 +19,7 @@ Lo primero que tienes que hacer es seleccionar aquellas celdas cuyos datos quier
 
 -   **Elementos de gráficos**: permite poner un título y subtítulo al gráfico, elegir en qué lugar quieres que aparezcan las leyendas, si quieres que aparezcan las cuadrículas de la tabla.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/diagrama.gif" class="media" title="manual:10-_en_la_oficina_con_guadalinex:diagrama.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/diagrama.gif" title="Diagrama" alt="Diagrama" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/diagrama.gif" class="media wikilink2" title="manual:10-_en_la_oficina_con_guadalinex:diagrama.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/diagrama.gif" title="Diagrama" alt="Diagrama" class="media" width="90" /></a>
 
 ------------------------------------------------------------------------
 

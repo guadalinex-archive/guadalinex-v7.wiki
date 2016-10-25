@@ -1,7 +1,7 @@
 Correo electrónico y agenda.2x1 con Evolution
 =============================================
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/evolution.png" class="media" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:evolution.png"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/evolution.png" title="Evolution" alt="Evolution" class="mediaright" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/evolution.png" class="media wikilink2" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:evolution.png"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/evolution.png" title="Evolution" alt="Evolution" class="mediaright" /></a>
 
 El gestor de correo electrónico Evolution es considerado como una de las herramientas más potentes para manejar y gestionar las cuentas de correo electrónico.
 
@@ -17,7 +17,7 @@ Sin duda, es un gestor de correo muy completo y extenso que necesitaría un manu
 
 Pues bien, para entrar al gestor de correo Evolution, colócate con el ratón en el panel superior del escritorio, y haz clic en el menú **Aplicaciones→Oficina→Cliente de correo y calendario (Evolution).**
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/entrar_a_evolution2.gif" class="media" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:entrar_a_evolution2.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/entrar_a_evolution2.gif" title="Entrar a Evolution" alt="Entrar a Evolution" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/entrar_a_evolution2.gif" class="media wikilink2" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:entrar_a_evolution2.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/entrar_a_evolution2.gif" title="Entrar a Evolution" alt="Entrar a Evolution" class="media" width="90" /></a>
 
 Aunque también puedes acceder al programa a través de un <a href="./manual-14-_glosario_de_terminos-de_la_a_a_la_z#l" class="wikilink1" title="manual:14-_glosario_de_terminos:de_la_a_a_la_z">lanzador</a> que abre Evolution y que Guadalinex incluye por defecto en el panel superior del escritorio, junto al lanzador del navegador web Firefox.
 

@@ -11,7 +11,7 @@ Cuando te decidas, haz clic en el icono de notificaciones y automáticamente se 
 
 Ya tienes abierta la ventana de actualizaciones, y podrás observar que te informa de que hay actualizaciones de software disponibles para tu equipo, y además te muestra un listado que especifica cuales son. Por defecto, vienen marcadas todas las casillas de verificación de las actualizaciones, si quieres instalar sólo algunas tendrás que ir marcando y desmarcando según lo que quieras hacer. Y para terminar, sólo tienes que hacer clic en el botón ***Instalar actualizaciones***, que el sistema se pondrá a descargar toda la información disponible para actualizar.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/6-_anado_quito_y_actualizo_programas_a_medida/instalar_actualizaciones.gif" class="media" title="manual:6-_anado_quito_y_actualizo_programas_a_medida:instalar_actualizaciones.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/6-_anado_quito_y_actualizo_programas_a_medida/instalar_actualizaciones.gif" title="Instalar actualizaciones" alt="Instalar actualizaciones" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/6-_anado_quito_y_actualizo_programas_a_medida/instalar_actualizaciones.gif" class="media wikilink2" title="manual:6-_anado_quito_y_actualizo_programas_a_medida:instalar_actualizaciones.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/6-_anado_quito_y_actualizo_programas_a_medida/instalar_actualizaciones.gif" title="Instalar actualizaciones" alt="Instalar actualizaciones" class="media" width="90" /></a>
 
 ------------------------------------------------------------------------
 

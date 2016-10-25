@@ -20,7 +20,7 @@ Para instalar este driver colócate con el ratón en el panel superior del escri
 
 En la parte superior derecha de la ventana, puedes ver un recuadro blanco para hacer búsquedas, teclea en su interior la palabra ***ndis*** en minúsculas. A continuación te aparece el driver que estabas buscando que se llama ***Controladores para redes inalámbricas de Windows***. Solo tienes que marcar la casilla de verificación y después haces clic en el botón ***Aplicar cambios***, situado en la parte inferior derecha de la ventana. Y con esto, ya tienes hecho tu apaño para que tu tarjeta de red funcione con Guadalinex.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/instalar_ndis.gif" class="media" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:instalar_ndis.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/instalar_ndis.gif" title="Instalar Ndis" alt="Instalar Ndis" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/instalar_ndis.gif" class="media wikilink2" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:instalar_ndis.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/instalar_ndis.gif" title="Instalar Ndis" alt="Instalar Ndis" class="media" width="90" /></a>
 
 Si tu ordenador es un modelo más antiguo y no tiene insertada la tarjeta de red de fábrica, no te preocupes, puedes comprar tarjetas de red que se conectan de forma externa a tu ordenador a través de los puertos USB.
 

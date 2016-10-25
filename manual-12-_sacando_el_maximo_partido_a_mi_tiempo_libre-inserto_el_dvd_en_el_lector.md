@@ -5,7 +5,7 @@ Lo primero que debes hacer es insertar tu película en el lector de DVD de tu or
 
 De forma inmediata, se abrirá la ventana principal de nuestro reproductor y el menú de selección de opciones de la película que hayas insertado en el lector.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/insertar_dvd_vlc.gif" class="media" title="manual:12-_sacando_el_maximo_partido_a_mi_tiempo_libre:insertar_dvd_vlc.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/insertar_dvd_vlc.gif" title="Insertar DVD" alt="Insertar DVD" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/insertar_dvd_vlc.gif" class="media wikilink2" title="manual:12-_sacando_el_maximo_partido_a_mi_tiempo_libre:insertar_dvd_vlc.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/insertar_dvd_vlc.gif" title="Insertar DVD" alt="Insertar DVD" class="media" width="90" /></a>
 
 ------------------------------------------------------------------------
 

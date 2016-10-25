@@ -7,7 +7,7 @@ Todas estas herramientas se distribuyen en barras colocadas en la parte superior
 
 -   <a href="./manual-14-_glosario_de_terminos-de_la_a_a_la_z#b" class="wikilink1" title="manual:14-_glosario_de_terminos:de_la_a_a_la_z">Barra de título</a>: espacio destinado a mostrar el título de la ventana, que engloba el nombre del documento, y el nombre del programa que estamos utilizando, en este caso, OpenOffice.org Writer. En la barra de título se encuentran los botones para minimizar, maximizar, o cerrar la ventana.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_que_de_cosas_puedo_hacer/oficina/barra_titulo3.jpg" class="media" title="manual:9-_que_de_cosas_puedo_hacer:oficina:barra_titulo3.jpg"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_que_de_cosas_puedo_hacer/oficina/barra_titulo3.jpg" class="media" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_que_de_cosas_puedo_hacer/oficina/barra_titulo3.jpg" class="media wikilink2" title="manual:9-_que_de_cosas_puedo_hacer:oficina:barra_titulo3.jpg"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_que_de_cosas_puedo_hacer/oficina/barra_titulo3.jpg" class="media" /></a>
 
 -   <a href="./manual-14-_glosario_de_terminos-de_la_a_a_la_z#b" class="wikilink1" title="manual:14-_glosario_de_terminos:de_la_a_a_la_z">Barra de menús</a>: espacio situado debajo de la barra de título. Contiene una serie de opciones a elegir por el usuario para realizar determinadas tareas en el documento. Estas opciones se recogen a modo de 9 menús desplegables: Archivo, Editar, Ver, Insertar, Formato, Tabla, Herramientas, Ventana y Ayuda.
 

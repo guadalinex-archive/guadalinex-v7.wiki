@@ -10,7 +10,7 @@ Para entrar a este apartado, debes hacer clic en el botón ***Calendarios*** del
 
 En la ventana que se abre puedes observar que en esta sección el entorno de trabajo es algo diferente al del resto de apartados. En la barra de iconos aparecen botones que ya conoces en Evolution, y otros nuevos que pertenecen exclusivamente al entorno de los calendarios y que te explicamos a continuación:
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/entorno_trabajo_evolution.png" class="media" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:entorno_trabajo_evolution.png"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/entorno_trabajo_evolution.png" title="Entorno de trabajo del calendario" alt="Entorno de trabajo del calendario" class="media" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/entorno_trabajo_evolution.png" class="media wikilink2" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:entorno_trabajo_evolution.png"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/entorno_trabajo_evolution.png" title="Entorno de trabajo del calendario" alt="Entorno de trabajo del calendario" class="media" /></a>
 
 -Retroceder: retrocede un día, una semana, un mes,… en el calendario, según sea el formato con el que estás trabajando.
 
@@ -30,7 +30,7 @@ En la ventana que se abre puedes observar que en esta sección el entorno de tra
 
 -Lista: muestra como una lista.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/entorno_trabajo_evolution2.gif" class="media" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:entorno_trabajo_evolution2.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/entorno_trabajo_evolution2.gif" title="Entorno de trabajo del calendario" alt="Entorno de trabajo del calendario" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/entorno_trabajo_evolution2.gif" class="media wikilink2" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:entorno_trabajo_evolution2.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/entorno_trabajo_evolution2.gif" title="Entorno de trabajo del calendario" alt="Entorno de trabajo del calendario" class="media" width="90" /></a>
 
 Citas, tareas y notas
 ---------------------
@@ -49,7 +49,7 @@ Cuando acabes de rellenar todos los datos, no olvides hacer clic en el botón **
 
 Ya has creado tu cita, y debería aparecerte ya en tu calendario, además, si colocas el ratón encima te muestra todos los detalles de esa cita.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/crear_cita_evolution.gif" class="media" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:crear_cita_evolution.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/crear_cita_evolution.gif" title="Crear una cita" alt="Crear una cita" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/crear_cita_evolution.gif" class="media wikilink2" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:crear_cita_evolution.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/crear_cita_evolution.gif" title="Crear una cita" alt="Crear una cita" class="media" width="90" /></a>
 
 Imagínate ahora que en tu trabajo tienes que entregar un informe de presupuestos con fecha límite, y quieres registrarlo como tareas pendientes para que no se te olvide ni hacerlo, ni entregarlo a tiempo. Lo que puedes hacer es registrarlo como una tarea en Evolution.
 
@@ -59,7 +59,7 @@ En esa ventana, vas incluir todos los datos o detalles de la tarea, como el resu
 
 Tu tarea está creada y debería de aparecer en la parte derecha de tu ventana, en el apartado de tareas, junto al calendario.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/crear_tarea_evolution.gif" class="media" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:crear_tarea_evolution.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/crear_tarea_evolution.gif" title="Crear una tarea" alt="Crear una tarea" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/crear_tarea_evolution.gif" class="media wikilink2" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:crear_tarea_evolution.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/crear_tarea_evolution.gif" title="Crear una tarea" alt="Crear una tarea" class="media" width="90" /></a>
 
 ### Modificar y borrar citas y tareas
 
@@ -67,7 +67,7 @@ Para modificar alguna cita o tarea, tienes que hacer clic con el botón derecho 
 
 En el caso de que quieras borrar citas o tareas, posiciónate con el ratón encima de la cita o tarea que quieras eliminar de tu calendario, haces clic con el botón derecho del ratón, y escoges la opción ***Borrar*** del menú desplegable. Así de fácil y rápido.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/editar_o_borrar_citas_evolution.gif" class="media" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:editar_o_borrar_citas_evolution.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/editar_o_borrar_citas_evolution.gif" title="Editar o eliminar citas o tareas" alt="Editar o eliminar citas o tareas" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/editar_o_borrar_citas_evolution.gif" class="media wikilink2" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:editar_o_borrar_citas_evolution.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/editar_o_borrar_citas_evolution.gif" title="Editar o eliminar citas o tareas" alt="Editar o eliminar citas o tareas" class="media" width="90" /></a>
 
 ### Calendario del panel superior del escritorio
 
@@ -75,7 +75,7 @@ Ahora que ya sabes registrar tus citas y tu tareas pendientes de realizar, quiz�
 
 Como te hemos comentado anteriormente, Evolution interactúa con el calendario del panel superior de tu escritorio para que puedas consultar tu agenda de forma rápida sin tener que abrir el programa. Sólo tienes que hacer clic encima de la fecha y hora del panel , desplegar el calendario, y observarás como los días que tienen asignadas citas o tareas aparecen señalados en otro color, haz clic encima del día concreto y ya verás las cosas que tienes que hacer y que registraste en la agenda.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/calendario_panel_evolution.gif" class="media" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:calendario_panel_evolution.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/calendario_panel_evolution.gif" title="Calendario del panel superior" alt="Calendario del panel superior" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/calendario_panel_evolution.gif" class="media wikilink2" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:calendario_panel_evolution.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/calendario_panel_evolution.gif" title="Calendario del panel superior" alt="Calendario del panel superior" class="media" width="90" /></a>
 
 ### Convertir en tarea
 
@@ -83,7 +83,7 @@ Todas las secciones del panel lateral izquierdo de la ventana principal de Evolu
 
 Para ello, debes colocarte con el ratón encima del correo concreto, hacer clic con el botón derecho y elegir la opción ***Crear una tarea*** del menú desplegable. A continuación, puedes abrir el apartado de ***Tareas*** y comprobar que ese correo aparece registrado ya como tareas pendientes.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/crear_tarea_a_partir_de_correo_evoltion.gif" class="media" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:crear_tarea_a_partir_de_correo_evoltion.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/crear_tarea_a_partir_de_correo_evoltion.gif" title="Convertir correo en tarea" alt="Convertir correo en tarea" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/crear_tarea_a_partir_de_correo_evoltion.gif" class="media wikilink2" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:crear_tarea_a_partir_de_correo_evoltion.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/crear_tarea_a_partir_de_correo_evoltion.gif" title="Convertir correo en tarea" alt="Convertir correo en tarea" class="media" width="90" /></a>
 
 Alertas
 -------
@@ -94,13 +94,13 @@ Para acceder a las opciones de alerta para las citas, primero debes posicionarte
 
 En esa ventana, en la barra de iconos, debes hacer clic en el icono de ***Alertas***. Te permite la posibilidad de configurar la alerta para que aparezca una <a href="./manual-14-_glosario_de_terminos-de_la_a_a_la_z#v" class="wikilink1" title="manual:14-_glosario_de_terminos:de_la_a_a_la_z">ventana emergente</a> 15 minutos , una hora, o un día antes de la cita.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/alerta_evolution.gif" class="media" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:alerta_evolution.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/alerta_evolution.gif" title="Alerta" alt="Alerta" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/alerta_evolution.gif" class="media wikilink2" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:alerta_evolution.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/alerta_evolution.gif" title="Alerta" alt="Alerta" class="media" width="90" /></a>
 
 Pero si lo que quieres es personalizar la alerta y especificar tú mismo el tiempo, tienes que escoger la opción ***Personalizar*** y hacer clic en el botón ***Añadir***.
 
 Debes ir rellenando todos esos datos según sea la forma en que quieres que te avise el programa, si deseas que te avise con una alerta emergente antes del comienzo de la cita, después del comienzo de la cita, si quieres repetir la alerta cada cierto tiempo, incluso, hasta puedes establecer un mensaje personalizado que será el texto que aparezca en la ventana emergente que te avisa.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/alerta_personalizada_evolution.gif" class="media" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:alerta_personalizada_evolution.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/alerta_personalizada_evolution.gif" title="Alerta personalizada" alt="Alerta personalizada" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/alerta_personalizada_evolution.gif" class="media wikilink2" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:alerta_personalizada_evolution.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/alerta_personalizada_evolution.gif" title="Alerta personalizada" alt="Alerta personalizada" class="media" width="90" /></a>
 
 Te aconsejamos que utilices las alertas, ya que son herramientas muy prácticas que no dejan que se te olviden las cosas.
 

@@ -22,7 +22,7 @@ Una vez que tengas en pantalla aquello que quieres capturar a modo de foto, sól
 
 De forma automática aparece en tu pantalla una ventana con la imagen de la captura que acabas de tomar y la posibilidad de dar nombre a esa captura y guardarla en tu ordenador en la carpeta o lugar que prefieras.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_que_de_cosas_puedo_hacer/captura_con_impr_pant.gif" class="media" title="manual:9-_que_de_cosas_puedo_hacer:captura_con_impr_pant.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_que_de_cosas_puedo_hacer/captura_con_impr_pant.gif" title="Captura conImpr Pant" alt="Captura conImpr Pant" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_que_de_cosas_puedo_hacer/captura_con_impr_pant.gif" class="media wikilink2" title="manual:9-_que_de_cosas_puedo_hacer:captura_con_impr_pant.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_que_de_cosas_puedo_hacer/captura_con_impr_pant.gif" title="Captura conImpr Pant" alt="Captura conImpr Pant" class="media" width="90" /></a>
 
 Captura de pantalla a través del menú Aplicaciones
 --------------------------------------------------
@@ -43,7 +43,7 @@ En la opción ***Capturar tras un retardo de*** puedes controlar el tiempo que q
 
 En el apartado de ***Efectos*** puedes activar o desactivar la opción de que el puntero aparezca en tus capturas. Y además, cuando hagas capturas de la ventana actual puedes incluir o no el borde de la misma, incluso aplicarle algún tipo de efecto como sombra o bordes.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_que_de_cosas_puedo_hacer/captura_menu_aplicaciones.gif" class="media" title="manual:9-_que_de_cosas_puedo_hacer:captura_menu_aplicaciones.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_que_de_cosas_puedo_hacer/captura_menu_aplicaciones.gif" title="Captura con programa" alt="Captura con programa" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_que_de_cosas_puedo_hacer/captura_menu_aplicaciones.gif" class="media wikilink2" title="manual:9-_que_de_cosas_puedo_hacer:captura_menu_aplicaciones.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_que_de_cosas_puedo_hacer/captura_menu_aplicaciones.gif" title="Captura con programa" alt="Captura con programa" class="media" width="90" /></a>
 
 ------------------------------------------------------------------------
 

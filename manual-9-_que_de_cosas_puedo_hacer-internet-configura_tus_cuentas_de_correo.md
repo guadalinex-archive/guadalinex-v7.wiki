@@ -23,7 +23,7 @@ En este cliente de correo se hacen diferencias técnicas entre la ***Recepción 
 
 Estas diferencias técnicas hacen referencia a que Evolution utiliza un servidor para la recepción de correo y otro servidor para el envío de correo. Estos dos servidores son como almacenes virtuales, uno donde se guardan los correos para enviarlos a otras personas, y otro donde se almacenan los correos nuevos que llegan a tu cuenta y que te envían otros.
 
-&lt;WRAP round info&gt;Estos conceptos técnicos también puedes encontrártelos bajo los términos ***Correo entrante*** referido a la recepción de correo, y ***Correo saliente*** que hace referencia al envío de correo.&lt;/WRAP&gt;
+Estos conceptos técnicos también puedes encontrártelos bajo los términos ***Correo entrante*** referido a la recepción de correo, y ***Correo saliente*** que hace referencia al envío de correo.
 
 Así que para configurar correctamente tu Evolution, tienes que decirle a tu ordenador cual es el lugar donde se ubican estos dos servidores o almacenes virtuales. Si tus clientes de correo son de los más conocidos y utilizados, tipo yahoo, hotmail, gmail, etc…, no debes preocuparte, porque el programa te añade automáticamente el nombre de la ubicación del servidor en cuestión. Pero si son clientes de correo menos populares, tienes que buscar esa información sobre los servidores.
 

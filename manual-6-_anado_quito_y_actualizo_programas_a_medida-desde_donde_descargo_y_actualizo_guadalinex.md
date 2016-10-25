@@ -31,7 +31,7 @@ A continuación, puedes elegir entre tres repositorios distintos para hacer tus 
 
 Sólo tienes que seleccionar con un clic aquel repositorio que quieras utilizar para actualizar tu equipo, y por último haces clic en el botón ***Aceptar***.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/6-_anado_quito_y_actualizo_programas_a_medida/descarga_watermain.gif" class="media" title="manual:6-_anado_quito_y_actualizo_programas_a_medida:descarga_watermain.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/6-_anado_quito_y_actualizo_programas_a_medida/descarga_watermain.gif" title="Sitios de descarga" alt="Sitios de descarga" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/6-_anado_quito_y_actualizo_programas_a_medida/descarga_watermain.gif" class="media wikilink2" title="manual:6-_anado_quito_y_actualizo_programas_a_medida:descarga_watermain.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/6-_anado_quito_y_actualizo_programas_a_medida/descarga_watermain.gif" title="Sitios de descarga" alt="Sitios de descarga" class="media" width="90" /></a>
 
 ------------------------------------------------------------------------
 

@@ -13,7 +13,7 @@ En el apartado ***Prestatario*** puedes ya seleccionar el nombre de la persona e
 
 En el apartado ***Fecha*** si haces clic en la opción ***Cambiar fecha*** puedes apuntar el día en el que le dejaste ese libro, disco, película,… y además, cuando te lo devuelva, puedes hacer clic en la opción ***Película devuelta*** y quedarán registradas las fechas en el cuadro central blanco de la ventana.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/prestatario.gif" class="media" title="manual:12-_sacando_el_maximo_partido_a_mi_tiempo_libre:prestatario.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/prestatario.gif" title="Prestatario" alt="Prestatario" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/prestatario.gif" class="media wikilink2" title="manual:12-_sacando_el_maximo_partido_a_mi_tiempo_libre:prestatario.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/prestatario.gif" title="Prestatario" alt="Prestatario" class="media" width="90" /></a>
 
 Con esta opción de préstamo que incluye GCstar ya no te olvidarás de quién tiene tus cosas, todo queda registrado.
 

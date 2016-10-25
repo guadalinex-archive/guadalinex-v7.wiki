@@ -3,7 +3,7 @@
 
 Vamos a empezar abriendo tu hoja de cálculo para poder ir introduciendo datos en las tablas, para ello accede al menú del panel superior del escritorio **Aplicaciones→Oficina→Hojas de cálculo (OpenOffice.org calc)**.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/abro_hoja_de_calculo.gif" class="media" title="manual:10-_en_la_oficina_con_guadalinex:abro_hoja_de_calculo.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/abro_hoja_de_calculo.gif" title="Abrir hoja de cálculo" alt="Abrir hoja de cálculo" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/abro_hoja_de_calculo.gif" class="media wikilink2" title="manual:10-_en_la_oficina_con_guadalinex:abro_hoja_de_calculo.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/abro_hoja_de_calculo.gif" title="Abrir hoja de cálculo" alt="Abrir hoja de cálculo" class="media" width="90" /></a>
 
 ------------------------------------------------------------------------
 

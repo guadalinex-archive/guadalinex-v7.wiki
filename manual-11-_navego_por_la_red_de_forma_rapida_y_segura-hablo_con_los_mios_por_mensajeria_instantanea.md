@@ -1,7 +1,7 @@
 Hablo con los míos por mensajería instantánea
 =============================================
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/pidgin.png" class="media" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:pidgin.png"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/pidgin.png" title="Pidgin" alt="Pidgin" class="mediaright" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/pidgin.png" class="media wikilink2" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:pidgin.png"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/pidgin.png" title="Pidgin" alt="Pidgin" class="mediaright" /></a>
 
 A través del correo electrónico puedes comunicarte con los tuyos sin importar en que parte del mundo se encuentren. Pero este tipo de comunicación no se establece de forma inmediata, si la persona a la que has enviado el correo no está conectada a Internet en ese momento, y no tiene abierto su correo, no podrá leerlo, tendrás que esperar a que se conecte, abra su programa de correo, lea tu correo, lo conteste, y te lo envíe.
 

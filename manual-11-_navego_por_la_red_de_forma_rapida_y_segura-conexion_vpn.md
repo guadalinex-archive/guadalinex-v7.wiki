@@ -13,11 +13,11 @@ Si tu intención es utilizar esta conexión, haz clic con el botón derecho del 
 
 En esa ventana marca la casilla de verificación ***Conectar automáticamente***.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/vpn_automatica.gif" class="media" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:vpn_automatica.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/vpn_automatica.gif" title="Conexión VPN automática" alt="Conexión VPN automática" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/vpn_automatica.gif" class="media wikilink2" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:vpn_automatica.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/vpn_automatica.gif" title="Conexión VPN automática" alt="Conexión VPN automática" class="media" width="90" /></a>
 
 Si tienes algún problema para conectarte prueba a hacerlo de forma manual en la pestaña ***Ajustes de IPv4***. Los datos que debes especificar es mejor que te los proporcionen en tu trabajo o que le preguntes a alguien que pertenezca a la red local privada.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/vpn_manual.gif" class="media" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:vpn_manual.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/vpn_manual.gif" title="Conexión VPN manual" alt="Conexión VPN manual" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/vpn_manual.gif" class="media wikilink2" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:vpn_manual.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/vpn_manual.gif" title="Conexión VPN manual" alt="Conexión VPN manual" class="media" width="90" /></a>
 
 ------------------------------------------------------------------------
 

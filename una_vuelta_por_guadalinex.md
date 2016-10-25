@@ -47,6 +47,4 @@ Gracias por llegar hasta aquí. Solo nos falta invitarte a participar en la comu
 Grabación editada
 -----------------
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/una_vuelta_por_guadalinex.ogg" class="media mediafile mf_ogg" title="una_vuelta_por_guadalinex.ogg (3.8 MB)">una_vuelta_por_guadalinex.ogg</a>
-
 

@@ -9,11 +9,11 @@ Para hacer esto, tienes que hacer clic con el botón derecho del ratón encima d
 
 -   **Importar archivo**: si lo que quieres es importar a Rhythmbox una sola canción.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/importar_archivo_rhythmbox.gif" class="media" title="manual:12-_sacando_el_maximo_partido_a_mi_tiempo_libre:importar_archivo_rhythmbox.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/importar_archivo_rhythmbox.gif" title="Importar archivo" alt="Importar archivo" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/importar_archivo_rhythmbox.gif" class="media wikilink2" title="manual:12-_sacando_el_maximo_partido_a_mi_tiempo_libre:importar_archivo_rhythmbox.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/importar_archivo_rhythmbox.gif" title="Importar archivo" alt="Importar archivo" class="media" width="90" /></a>
 
 -   **Importar carpeta**: si lo que prefieres es importar una carpeta entera que contenga canciones o álbumes dentro.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/importar_carpeta_rhythmbox.gif" class="media" title="manual:12-_sacando_el_maximo_partido_a_mi_tiempo_libre:importar_carpeta_rhythmbox.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/importar_carpeta_rhythmbox.gif" title="Importar carpeta" alt="Importar carpeta" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/importar_carpeta_rhythmbox.gif" class="media wikilink2" title="manual:12-_sacando_el_maximo_partido_a_mi_tiempo_libre:importar_carpeta_rhythmbox.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/importar_carpeta_rhythmbox.gif" title="Importar carpeta" alt="Importar carpeta" class="media" width="90" /></a>
 
 En los dos casos se abrirá el administrador de archivos Nautilus para que puedas rescatar las canciones que quieras de la parte del disco duro del ordenador donde las tienes guardadas.
 
@@ -26,7 +26,7 @@ Una vez dentro del programa, en el panel lateral de la lista de fuentes o seccio
 
 Ya estás visualizando el contenido del CD, ahora lo único que te queda por hacer es importar esas canciones desde el CD al reproductor. Para ello, colócate con el ratón encima del título del CD que aparece en la sección ***Dispositivos***, haces clic con el botón derecho del ratón y selecciona la opción ***Extraer a la fonoteca***.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/extraer_cd_a_la_fonoteca_rhythmbox.gif" class="media" title="manual:12-_sacando_el_maximo_partido_a_mi_tiempo_libre:extraer_cd_a_la_fonoteca_rhythmbox.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/extraer_cd_a_la_fonoteca_rhythmbox.gif" title="Extraer CD a la fonoteca" alt="Extraer CD a la fonoteca" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/extraer_cd_a_la_fonoteca_rhythmbox.gif" class="media wikilink2" title="manual:12-_sacando_el_maximo_partido_a_mi_tiempo_libre:extraer_cd_a_la_fonoteca_rhythmbox.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/extraer_cd_a_la_fonoteca_rhythmbox.gif" title="Extraer CD a la fonoteca" alt="Extraer CD a la fonoteca" class="media" width="90" /></a>
 
 También puedes hacer lo mismo haciendo clic en el botón ***Extraer*** que aparece en la barra de herramientas.
 
@@ -39,11 +39,11 @@ Cuando quieras eliminar de tu fonoteca canciones por cualquier motivo dispones d
 
 -   Opción ***Eliminar***: seleccionas la canción que quieres borrar, haces clic con el botón derecho del ratón encima de ella y escoges la opción ***Eliminar***. Si eliges esta opción vas a eliminar la pista de la base de datos de la fonoteca de Rhythmbox, pero permanecerá en la parte del disco duro del ordenador donde la tenías guardada.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/eliminar_archivo_rhythmbox.gif" class="media" title="manual:12-_sacando_el_maximo_partido_a_mi_tiempo_libre:eliminar_archivo_rhythmbox.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/eliminar_archivo_rhythmbox.gif" title="Eliminar canción" alt="Eliminar canción" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/eliminar_archivo_rhythmbox.gif" class="media wikilink2" title="manual:12-_sacando_el_maximo_partido_a_mi_tiempo_libre:eliminar_archivo_rhythmbox.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/eliminar_archivo_rhythmbox.gif" title="Eliminar canción" alt="Eliminar canción" class="media" width="90" /></a>
 
 -   Opción ***Mover a la papelera***: seleccionas la canción que quieres borrar, haces clic con el botón derecho del ratón encima de ella y escoges la opción ***Mover a la papelera***. Si eliges esta opción vas a borrar la pista de la base de datos de la fonoteca, pero además la vas a eliminar de la parte del disco duro del ordenador donde la tenías guardada y la mandarás a la papelera.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/mover_papelera_archivo_rhythmbox.gif" class="media" title="manual:12-_sacando_el_maximo_partido_a_mi_tiempo_libre:mover_papelera_archivo_rhythmbox.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/mover_papelera_archivo_rhythmbox.gif" title="Eliminar canción" alt="Eliminar canción" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/mover_papelera_archivo_rhythmbox.gif" class="media wikilink2" title="manual:12-_sacando_el_maximo_partido_a_mi_tiempo_libre:mover_papelera_archivo_rhythmbox.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/mover_papelera_archivo_rhythmbox.gif" title="Eliminar canción" alt="Eliminar canción" class="media" width="90" /></a>
 
 ------------------------------------------------------------------------
 

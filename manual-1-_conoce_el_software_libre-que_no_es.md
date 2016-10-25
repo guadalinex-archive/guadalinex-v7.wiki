@@ -50,7 +50,7 @@ Categorías de software no libre
 
 **———————————————————————**
 
-&lt;WRAP round info&gt;Para más información sobre el Software Libre y Software de Código Abierto:
+Para más información sobre el Software Libre y Software de Código Abierto:
 
 <a href="http://www.gnu.org/philosophy/free-sw.es.html" class="uri" class="urlextern" title="http://www.gnu.org/philosophy/free-sw.es.html">http://www.gnu.org/philosophy/free-sw.es.html</a>
 
@@ -62,7 +62,7 @@ Categorías de software no libre
 
 <a href="http://www.gnu.org/philosophy/categories.es.html#OpenSource" class="uri" class="urlextern" title="http://www.gnu.org/philosophy/categories.es.html#OpenSource">http://www.gnu.org/philosophy/categories.es.html#OpenSource</a>
 
-<a href="http://es.wikipedia.org/wiki/Software_propietario" class="uri" class="urlextern" title="http://es.wikipedia.org/wiki/Software_propietario">http://es.wikipedia.org/wiki/Software_propietario</a>&lt;/WRAP&gt;
+<a href="http://es.wikipedia.org/wiki/Software_propietario" class="uri" class="urlextern" title="http://es.wikipedia.org/wiki/Software_propietario">http://es.wikipedia.org/wiki/Software_propietario</a>
 
 ------------------------------------------------------------------------
 

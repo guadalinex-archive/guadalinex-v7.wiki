@@ -11,7 +11,7 @@ A continuación, una vez que tienes seleccionada la celda donde quieres que apar
 
 En la barra de fórmulas te aparecerá una especie de resumen de lo que el programa ha ejecutado, algo como =SUMA(A1:A4) , que quiere decir que se ha hecho una suma de los datos contenidos entre las celdas A1 y A4, ambas incluidas, el signo de los dos puntos : es indicativo del intervalo de celdas que se están sumando.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/suma_datos.gif" class="media" title="manual:10-_en_la_oficina_con_guadalinex:suma_datos.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/suma_datos.gif" title="Suma" alt="Suma" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/suma_datos.gif" class="media wikilink2" title="manual:10-_en_la_oficina_con_guadalinex:suma_datos.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/suma_datos.gif" title="Suma" alt="Suma" class="media" width="90" /></a>
 
 Además de la suma, se pueden aplicar a tus datos muchas otras operaciones matemáticas, te vamos a mostrar ejemplos de las más básicas:
 

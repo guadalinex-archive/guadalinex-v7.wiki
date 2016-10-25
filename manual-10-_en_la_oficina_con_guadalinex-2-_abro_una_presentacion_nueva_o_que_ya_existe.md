@@ -7,7 +7,7 @@ Si no tienes mucha experiencia en esto de crear diapositivas te recomendamos que
 
 Si lo que quieres es abrir una presentación que ya existe, en la primera pantalla del asistente puedes picar la opción ***Abrir una presentación existente***, y ya sabes, te aparecerá la ventana del administrador de archivos Nautilus para que busques la presentación que quieras abrir allí donde la tengas guardada.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/abrir_presentacion_existente.gif" class="media" title="manual:10-_en_la_oficina_con_guadalinex:abrir_presentacion_existente.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/abrir_presentacion_existente.gif" title="Abrir presentación existente" alt="Abrir presentación existente" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/abrir_presentacion_existente.gif" class="media wikilink2" title="manual:10-_en_la_oficina_con_guadalinex:abrir_presentacion_existente.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/abrir_presentacion_existente.gif" title="Abrir presentación existente" alt="Abrir presentación existente" class="media" width="90" /></a>
 
 ------------------------------------------------------------------------
 

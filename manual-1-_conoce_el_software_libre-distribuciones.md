@@ -28,7 +28,7 @@ El contrato social de Debian con la comunidad de software libre se basa en cinco
 
 -   ***Trabajos que no siguen nuestros estándares de software libre***. Incluir paquetes que no son parte de Debian configurados para usarse con Debian, para así dar soporte e infraestructura para paquetes no libres.
 
-&lt;WRAP round info&gt;Para más información sobre Debian: <a href="http://www.debian.org/index.es.html" class="uri" class="urlextern" title="http://www.debian.org/index.es.html">http://www.debian.org/index.es.html</a>&lt;/WRAP&gt;
+Para más información sobre Debian: <a href="http://www.debian.org/index.es.html" class="uri" class="urlextern" title="http://www.debian.org/index.es.html">http://www.debian.org/index.es.html</a>
 
 Ubuntu
 ------
@@ -45,9 +45,9 @@ Los principios de Ubuntu se resumen en:
 
 -   Está totalmente comprometido con los principios de desarrollo del <a href="./manual-14-_glosario_de_terminos-de_la_a_a_la_z#s" class="wikilink1" title="manual:14-_glosario_de_terminos:de_la_a_a_la_z">software de código abierto</a>. El código está disponible para poder descargarlo, modificarlo y usarlo del modo que más te convenga. Por tanto, al desarrollar programas puede utilizarse el trabajo de los demás y construir a partir de éste.
 
-&lt;WRAP round tip&gt;¿Sabías que el eslogan de Ubuntu es ***Linux para seres humanos*** (Linux for Human Beings)?, muy en su línea de hacer sistemas operativos accesibles y fáciles de usar.&lt;/WRAP&gt;
+¿Sabías que el eslogan de Ubuntu es ***Linux para seres humanos*** (Linux for Human Beings)?, muy en su línea de hacer sistemas operativos accesibles y fáciles de usar.
 
-&lt;WRAP round info&gt;Para más información sobre Ubuntu: <a href="http://www.ubuntu-es.org/" class="uri" class="urlextern" title="http://www.ubuntu-es.org/">http://www.ubuntu-es.org/</a>&lt;/WRAP&gt;
+Para más información sobre Ubuntu: <a href="http://www.ubuntu-es.org/" class="uri" class="urlextern" title="http://www.ubuntu-es.org/">http://www.ubuntu-es.org/</a>
 
 Fedora Core
 -----------
@@ -56,7 +56,7 @@ Nace como distribución de GNU/Linux para propósitos generales, que se mantiene
 
 La filosofía del proyecto se basa en que los desarrolladores prefieren hacer modificaciones en las fuentes originales en lugar de aplicar parches específicos en su distribución, de esta forma se aseguran de que las actualizaciones estén disponibles para todas las versiones de GNU/Linux.
 
-&lt;WRAP round info&gt;Para más información sobre Fedora: <a href="http://fedoraproject.org/es/" class="uri" class="urlextern" title="http://fedoraproject.org/es/">http://fedoraproject.org/es/</a>&lt;/WRAP&gt;
+Para más información sobre Fedora: <a href="http://fedoraproject.org/es/" class="uri" class="urlextern" title="http://fedoraproject.org/es/">http://fedoraproject.org/es/</a>
 
 Mandriva Linux
 --------------
@@ -65,7 +65,7 @@ Distribución GNU/Linux que nace en Julio de 1998 tras la fusión de la distribu
 
 La primera versión se basó en Red Hat Linux V.5.1, pero después siguió su propio camino incorporando herramientas propias o modificadas enfocadas a facilitar la configuración de sistemas.
 
-&lt;WRAP round info&gt;Para más información sobre Mandriva: <a href="http://www.mandriva.com/es" class="uri" class="urlextern" title="http://www.mandriva.com/es">http://www.mandriva.com/es</a>&lt;/WRAP&gt;
+Para más información sobre Mandriva: <a href="http://www.mandriva.com/es" class="uri" class="urlextern" title="http://www.mandriva.com/es">http://www.mandriva.com/es</a>
 
 SUSE Linux
 ----------
@@ -80,14 +80,14 @@ Los objetivos principales del proyecto se resumen en:
 
 -   Simplificar y abrir los procesos de desarrollo y creación de paquetes para que SUSE Linux sea la primera opción como plataforma para desarrolladores de Linux y de aplicaciones.
 
-&lt;WRAP round info&gt;Para más información sobre SUSE Linux: <a href="http://es.opensuse.org/Bienvenidos_a_openSUSE.org" class="uri" class="urlextern" title="http://es.opensuse.org/Bienvenidos_a_openSUSE.org">http://es.opensuse.org/Bienvenidos_a_openSUSE.org</a>&lt;/WRAP&gt;
+Para más información sobre SUSE Linux: <a href="http://es.opensuse.org/Bienvenidos_a_openSUSE.org" class="uri" class="urlextern" title="http://es.opensuse.org/Bienvenidos_a_openSUSE.org">http://es.opensuse.org/Bienvenidos_a_openSUSE.org</a>
 
 Gentoo Linux
 ------------
 
 Es una distribución GNU/Linux orientada a usuarios con cierto nivel y experiencia en sistemas operativos. Fue fundada por Daniel Robbins en el 2002. Su filosofía se centra en dar al usuario el mayor grado de control y en facilitar el uso de las últimas versiones disponibles con actualizaciones continuas.
 
-&lt;WRAP round info&gt;Para más información sobre Gentoo Linux: <a href="http://www.gentoo.org/" class="uri" class="urlextern" title="http://www.gentoo.org/">http://www.gentoo.org/</a>&lt;/WRAP&gt;
+Para más información sobre Gentoo Linux: <a href="http://www.gentoo.org/" class="uri" class="urlextern" title="http://www.gentoo.org/">http://www.gentoo.org/</a>
 
 Slackware
 ---------
@@ -96,7 +96,7 @@ Distribución creada por Patrick Volkerding con su primer lanzamiento en 1993. E
 
 Entre sus objetivos principales predominan la simplicidad y la estabilidad, aunque su uso es complicado cuando se trata de usuarios principiantes ya que cuenta con una interfaz por texto en el programa de instalación.
 
-&lt;WRAP round info&gt;Para más información sobre Slackware: <a href="http://www.slackware.com/" class="uri" class="urlextern" title="http://www.slackware.com/">http://www.slackware.com/</a>&lt;/WRAP&gt;
+Para más información sobre Slackware: <a href="http://www.slackware.com/" class="uri" class="urlextern" title="http://www.slackware.com/">http://www.slackware.com/</a>
 
 knoppix
 -------
@@ -110,7 +110,7 @@ MEPIS Linux
 
 Distribución basada en Debian creada por Warren Woodford y que vio la luz en Noviembre del 2002. Puede utilizarse como CD live o instalarse en el disco duro del ordenador. Utiliza escritorio <a href="./manual-14-_glosario_de_terminos-de_la_a_a_la_z#k" class="wikilink1" title="manual:14-_glosario_de_terminos:de_la_a_a_la_z">KDE</a>. Se la considera una distribución fácil de usar y amigable, objetivos que persiguió su creador desde el principio.
 
-&lt;WRAP round info&gt;Para más información sobre MEPIS Linux: <a href="https://www.mepis.org/" class="uri" class="urlextern" title="https://www.mepis.org/">https://www.mepis.org/</a>&lt;/WRAP&gt;
+Para más información sobre MEPIS Linux: <a href="https://www.mepis.org/" class="uri" class="urlextern" title="https://www.mepis.org/">https://www.mepis.org/</a>
 
 Hasta aquí, las distribuciones internacionales más conocidas, y dentro del panorama nacional nos gustaría destacar:
 
@@ -128,7 +128,7 @@ Durante un tiempo el proyecto colaboró con la comunidad andaluza, y de esta col
 
 Actualmente gnuLinEx se utiliza principalmente en institutos públicos de educación secundaria, educación primaria y educación infantil, contando con un ordenador con gnuLinEx por cada dos alumnos.
 
-&lt;WRAP round info&gt;Para más información sobre gnuLinEx: <a href="http://www.linex.org/joomlaex/" class="uri" class="urlextern" title="http://www.linex.org/joomlaex/">http://www.linex.org/joomlaex/</a>&lt;/WRAP&gt;
+Para más información sobre gnuLinEx: <a href="http://www.linex.org/joomlaex/" class="uri" class="urlextern" title="http://www.linex.org/joomlaex/">http://www.linex.org/joomlaex/</a>
 
 Molinux
 -------
@@ -139,7 +139,7 @@ Molinux incorpora un núcleo Linux y está basado en Ubuntu y Gnome.
 
 Actualmente ofrece tres versiones, una versión estándar en CD-ROM, una versión educativa en DVD y una versión nómada para dispositivos USB externos.
 
-&lt;WRAP round info&gt;Para más información sobre Molinux: <a href="http://www.molinux.info/" class="uri" class="urlextern" title="http://www.molinux.info/">http://www.molinux.info/</a>&lt;/WRAP&gt;
+Para más información sobre Molinux: <a href="http://www.molinux.info/" class="uri" class="urlextern" title="http://www.molinux.info/">http://www.molinux.info/</a>
 
 Lliurex
 -------
@@ -148,7 +148,7 @@ Proyecto de la Comunidad Valenciana para impulsar el proceso de modernización t
 
 Lliurex nace en Mayo del 2005 en el II Congreso de Software Libre de la Comunidad Valenciana. Está basada en Debian Sarge, pero a partir del 2007 genera su migración a Ubuntu, en concreto Edubuntu Feisty Fawn 7.04, más centrada en el mundo de la educación.
 
-&lt;WRAP round info&gt;Para más información sobre Lliurex: <a href="http://lliurex.net/home/" class="uri" class="urlextern" title="http://lliurex.net/home/">http://lliurex.net/home/</a>&lt;/WRAP&gt;
+Para más información sobre Lliurex: <a href="http://lliurex.net/home/" class="uri" class="urlextern" title="http://lliurex.net/home/">http://lliurex.net/home/</a>
 
 Max
 ---
@@ -164,7 +164,7 @@ Càtix o CATix
 
 Distribución creada en Septiembre del 2004 por TecnoCampusMataró y la Regidoria Ciutat del Coneixement del Ayuntamiento de Barcelona. Está basada en Debian y usa escritorio KDE.
 
-&lt;WRAP round info&gt;Para más información sobre CATix: <a href="http://www.catix.cat/" class="uri" class="urlextern" title="http://www.catix.cat/">http://www.catix.cat/</a>&lt;/WRAP&gt;
+Para más información sobre CATix: <a href="http://www.catix.cat/" class="uri" class="urlextern" title="http://www.catix.cat/">http://www.catix.cat/</a>
 
 ------------------------------------------------------------------------
 

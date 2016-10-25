@@ -1,7 +1,7 @@
 Quiero pasar mis fotos de la cámara al ordenador
 ================================================
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/f-spot.png" class="media" title="manual:12-_sacando_el_maximo_partido_a_mi_tiempo_libre:f-spot.png"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/f-spot.png" title="F-spot" alt="F-spot" class="mediaright" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/f-spot.png" class="media wikilink2" title="manual:12-_sacando_el_maximo_partido_a_mi_tiempo_libre:f-spot.png"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/f-spot.png" title="F-spot" alt="F-spot" class="mediaright" /></a>
 
 Dentro de la variada lista de programas que te ofrece Guadalinex también tienes tu propio programa para gestionar las fotos de tu cámara. Puede que la tarjeta de memoria de tu cámara esté llena y haya llegado el momento de pasar esas fotos a tu ordenador y dejar vacía la tarjeta para poder seguir haciendo más fotos, aunque no es necesario que la tarjeta de memoria esté completamente llena, puedes volcar las fotos que haya a tu equipo en el momento que quieras.
 
@@ -15,7 +15,7 @@ En primer lugar, entra en el programa F-Spot, puedes hacerlo de dos formas disti
 
 -   **Menú *Aplicaciones***: Colocándote en el panel superior del escritorio y haciendo clic en **Aplicaciones→Gráficos→Gestor de fotos (F-spot).**
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/entrar_f-spot.gif" class="media" title="manual:12-_sacando_el_maximo_partido_a_mi_tiempo_libre:entrar_f-spot.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/entrar_f-spot.gif" title="Entrar a F-Spot" alt="Entrar a F-Spot" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/entrar_f-spot.gif" class="media wikilink2" title="manual:12-_sacando_el_maximo_partido_a_mi_tiempo_libre:entrar_f-spot.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/entrar_f-spot.gif" title="Entrar a F-Spot" alt="Entrar a F-Spot" class="media" width="90" /></a>
 
 -   <a href="./manual-12-_sacando_el_maximo_partido_a_mi_tiempo_libre-entorno_de_trabajo_de_f-spot" class="wikilink1" title="manual:12-_sacando_el_maximo_partido_a_mi_tiempo_libre:entorno_de_trabajo_de_f-spot">Entorno de trabajo de F-Spot.</a>
 

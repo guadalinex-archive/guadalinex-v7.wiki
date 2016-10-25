@@ -3,7 +3,7 @@
 
 Para que puedas modificar cualquier cosa que no te guste de los párrafos de tu texto, solo tienes que acceder al menú ***Formato*** de la barra de menús y seguir haciendo clic en la opción ***Párrafo***.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/menu_parrafo.gif" class="media" title="manual:10-_en_la_oficina_con_guadalinex:menu_parrafo.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/menu_parrafo.gif" title="Menú párrafo" alt="Menú párrafo" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/menu_parrafo.gif" class="media wikilink2" title="manual:10-_en_la_oficina_con_guadalinex:menu_parrafo.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/menu_parrafo.gif" title="Menú párrafo" alt="Menú párrafo" class="media" width="90" /></a>
 
 En la ventana que se te abre tienes puedes modificar las siguientes características del párrafo:
 
@@ -15,7 +15,7 @@ En la ventana que se te abre tienes puedes modificar las siguientes característ
 
 -   Interlineado: para fijar el espacio que quieres dejar entre las líneas de tu texto.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/sangrias_y_espacios.gif" class="media" title="manual:10-_en_la_oficina_con_guadalinex:sangrias_y_espacios.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/sangrias_y_espacios.gif" title="Sangrías y espacios" alt="Sangrías y espacios" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/sangrias_y_espacios.gif" class="media wikilink2" title="manual:10-_en_la_oficina_con_guadalinex:sangrias_y_espacios.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/sangrias_y_espacios.gif" title="Sangrías y espacios" alt="Sangrías y espacios" class="media" width="90" /></a>
 
 **2-Alineación**.
 
@@ -37,7 +37,7 @@ También puedes realizar el salto de página o columna con un <a href="./manual-
 
 - No separes los párrafos: desplaza todo un párrafo a la página o columna siguiente después del salto. - Mantener párrafos juntos: mantiene juntos el párrafo actual y el siguiente al insertar el salto. - Controles huérfanos: la línea huérfana es la primera línea de un párrafo que se queda sola en la parte inferior de la página anterior. En este apartado puedes especificar el número mínimo de líneas de un párrafo antes de un salto de página. - Control de ventana.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/flujo_texto.gif" class="media" title="manual:10-_en_la_oficina_con_guadalinex:flujo_texto.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/flujo_texto.gif" title="Flujo del texto" alt="Flujo del texto" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/flujo_texto.gif" class="media wikilink2" title="manual:10-_en_la_oficina_con_guadalinex:flujo_texto.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/flujo_texto.gif" title="Flujo del texto" alt="Flujo del texto" class="media" width="90" /></a>
 
 **4- Esquema y numeración**.
 
@@ -53,7 +53,7 @@ Puedes reiniciar la numeración en el párrafo actual marcando la opción ***Vov
 
 - Contar las líneas de este párrafo: incluye el párrafo actual en la numeración de las líneas. - Volver a empezar en este párrafo: Reinicia la numeración de las filas en el párrafo actual. - Empezar con: especifica el número de línea en el que se debe reiniciar la numeración.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/esquema_y_numeracion.gif" class="media" title="manual:10-_en_la_oficina_con_guadalinex:esquema_y_numeracion.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/esquema_y_numeracion.gif" title="Esquema y numeración" alt="Esquema y numeración" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/esquema_y_numeracion.gif" class="media wikilink2" title="manual:10-_en_la_oficina_con_guadalinex:esquema_y_numeracion.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/esquema_y_numeracion.gif" title="Esquema y numeración" alt="Esquema y numeración" class="media" width="90" /></a>
 
 **5- Tabuladores**.
 
@@ -77,7 +77,7 @@ Para añadir un tabulador primero debes marcar el tipo, luego especificar la pos
 
 - Estilo de carácter: escoge el estilo de formato que quieres que tengan las iniciales.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/iniciales.gif" class="media" title="manual:10-_en_la_oficina_con_guadalinex:iniciales.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/iniciales.gif" title="Iniciales" alt="Iniciales" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/iniciales.gif" class="media wikilink2" title="manual:10-_en_la_oficina_con_guadalinex:iniciales.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/iniciales.gif" title="Iniciales" alt="Iniciales" class="media" width="90" /></a>
 
 **7- Borde**.
 
@@ -99,13 +99,13 @@ Para añadir un tabulador primero debes marcar el tipo, luego especificar la pos
 
 - Combinar con el párrafo siguiente: Combina el tipo de borde y de sombra del párrafo actual con el párrafo siguiente.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/borde.gif" class="media" title="manual:10-_en_la_oficina_con_guadalinex:borde.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/borde.gif" title="Borde" alt="Borde" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/borde.gif" class="media wikilink2" title="manual:10-_en_la_oficina_con_guadalinex:borde.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/borde.gif" title="Borde" alt="Borde" class="media" width="90" /></a>
 
 **8- Fondo**.
 
 -   Te permite determinar el color de fondo que va a tener el párrafo.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/fondo_parrafo.gif" class="media" title="manual:10-_en_la_oficina_con_guadalinex:fondo_parrafo.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/fondo_parrafo.gif" title="Fondo" alt="Fondo" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/fondo_parrafo.gif" class="media wikilink2" title="manual:10-_en_la_oficina_con_guadalinex:fondo_parrafo.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/fondo_parrafo.gif" title="Fondo" alt="Fondo" class="media" width="90" /></a>
 
 ------------------------------------------------------------------------
 

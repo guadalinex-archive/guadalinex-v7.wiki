@@ -1,7 +1,7 @@
 Montajes y retoques fotográficos profesionales
 ==============================================
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/gimp.png" class="media" title="manual:12-_sacando_el_maximo_partido_a_mi_tiempo_libre:gimp.png"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/gimp.png" title="Gimp" alt="Gimp" class="mediaright" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/gimp.png" class="media wikilink2" title="manual:12-_sacando_el_maximo_partido_a_mi_tiempo_libre:gimp.png"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/gimp.png" title="Gimp" alt="Gimp" class="mediaright" /></a>
 
 Gimp es una programa libre que te permite manipular y retocar tus fotos o imágenes. Se le considera un programa muy completo y potente dentro de los que realizan retoques fotográficos ya que aporta muchas funcionalidades, como poder crear botones y cabeceras para tus páginas web, animaciones, y además soporta numerosos formatos de archivos.
 

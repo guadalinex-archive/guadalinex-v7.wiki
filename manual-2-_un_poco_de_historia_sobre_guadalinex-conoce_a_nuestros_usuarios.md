@@ -31,7 +31,7 @@ Entre estos ámbitos vamos a mencionar:
 
 **—————————————————————————————————————————————————**
 
-&lt;WRAP round info&gt;Para más información sobre Quién usa Guadalinex:
+Para más información sobre Quién usa Guadalinex:
 
 <a href="http://www.guadalinfo.net" class="uri" class="urlextern" title="http://www.guadalinfo.net">http://www.guadalinfo.net</a>
 
@@ -43,7 +43,7 @@ Entre estos ámbitos vamos a mencionar:
 
 <a href="http://www.guadalinexedu.org/" class="uri" class="urlextern" title="http://www.guadalinexedu.org/">http://www.guadalinexedu.org/</a>
 
-<a href="http://averroes.ced.junta-andalucia.es/guadalinex" class="uri" class="urlextern" title="http://averroes.ced.junta-andalucia.es/guadalinex">http://averroes.ced.junta-andalucia.es/guadalinex</a>&lt;/WRAP&gt;
+<a href="http://averroes.ced.junta-andalucia.es/guadalinex" class="uri" class="urlextern" title="http://averroes.ced.junta-andalucia.es/guadalinex">http://averroes.ced.junta-andalucia.es/guadalinex</a>
 
 ------------------------------------------------------------------------
 

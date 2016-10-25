@@ -7,19 +7,19 @@ Dicha alineación puede ser:
 
 -   Alineado a la izquierda: el texto se ajusta al margen izquierdo de la hoja.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/alinear_izq.jpg" class="media" title="manual:10-_en_la_oficina_con_guadalinex:alinear_izq.jpg"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/alinear_izq.jpg" title="Alinear izquierda" alt="Alinear izquierda" class="media" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/alinear_izq.jpg" class="media wikilink2" title="manual:10-_en_la_oficina_con_guadalinex:alinear_izq.jpg"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/alinear_izq.jpg" title="Alinear izquierda" alt="Alinear izquierda" class="media" /></a>
 
 -   A la derecha: el texto se ajusta al margen derecho de la hoja.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/alinear_derecha.jpg" class="media" title="manual:10-_en_la_oficina_con_guadalinex:alinear_derecha.jpg"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/alinear_derecha.jpg" title="Alinear derecha" alt="Alinear derecha" class="media" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/alinear_derecha.jpg" class="media wikilink2" title="manual:10-_en_la_oficina_con_guadalinex:alinear_derecha.jpg"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/alinear_derecha.jpg" title="Alinear derecha" alt="Alinear derecha" class="media" /></a>
 
 -   Centrado: el texto queda centrado dentro de la hoja.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/alinear_centrado.jpg" class="media" title="manual:10-_en_la_oficina_con_guadalinex:alinear_centrado.jpg"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/alinear_centrado.jpg" title="Alinear centrado" alt="Alinear centrado" class="media" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/alinear_centrado.jpg" class="media wikilink2" title="manual:10-_en_la_oficina_con_guadalinex:alinear_centrado.jpg"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/alinear_centrado.jpg" title="Alinear centrado" alt="Alinear centrado" class="media" /></a>
 
 -   Justificado: el texto se ajusta tanto al margen de la derecha como al de la izquierda quedando totalmente encuadrado en la hoja.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/alinear_justificado.jpg" class="media" title="manual:10-_en_la_oficina_con_guadalinex:alinear_justificado.jpg"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/alinear_justificado.jpg" title="Alinear justificado" alt="Alinear justificado" class="media" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/alinear_justificado.jpg" class="media wikilink2" title="manual:10-_en_la_oficina_con_guadalinex:alinear_justificado.jpg"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/alinear_justificado.jpg" title="Alinear justificado" alt="Alinear justificado" class="media" /></a>
 
 ------------------------------------------------------------------------
 

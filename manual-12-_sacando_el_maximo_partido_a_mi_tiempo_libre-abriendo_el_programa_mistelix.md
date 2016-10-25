@@ -3,7 +3,7 @@ Abriendo el programa Mistelix
 
 Lo primero que debes hacer es abrir el programa para poder trabajar con él. Colócate con el ratón en el panel superior del escritorio y haz clic en el menú **Aplicaciones→Sonido y vídeo→Autoría de DVDs de vídeo (Mistelix)**.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/abrir_mistelix.gif" class="media" title="manual:12-_sacando_el_maximo_partido_a_mi_tiempo_libre:abrir_mistelix.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/abrir_mistelix.gif" title="Abrir Mistelix" alt="Abrir Mistelix" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/abrir_mistelix.gif" class="media wikilink2" title="manual:12-_sacando_el_maximo_partido_a_mi_tiempo_libre:abrir_mistelix.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/abrir_mistelix.gif" title="Abrir Mistelix" alt="Abrir Mistelix" class="media" width="90" /></a>
 
 ------------------------------------------------------------------------
 

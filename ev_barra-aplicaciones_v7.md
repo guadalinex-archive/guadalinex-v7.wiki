@@ -56,6 +56,6 @@ La vista por defecto será: el tipo que viene po defecto en Cairo-Dock El orden 
 
 El aspecto final de la barra quedará de la siguiente forma:
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/cairo_dock_v7.png" class="media" title="cairo_dock_v7.png"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/cairo_dock_v7.png" title=" " alt=" " class="media" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/cairo_dock_v7.png" class="media wikilink2" title="cairo_dock_v7.png"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/cairo_dock_v7.png" title=" " alt=" " class="media" /></a>
 
 
