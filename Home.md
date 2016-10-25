@@ -1,55 +1,75 @@
- Documentación de Desarrollo de Guadalinex V7 
-=
+Documentación de Desarrollo de Guadalinex V7
+============================================
 
-{  dottedlynxfront.png?300|}}En estas páginas detallaremos el proceso de desarrollo de Guadalinex V7 (codename Lince).
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/dottedlynxfront.png" class="media" title="dottedlynxfront.png"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/dottedlynxfront.png" class="mediaright" width="300" /></a>En estas páginas detallaremos el proceso de desarrollo de Guadalinex V7 (codename Lince).
 
 Roadmap
-==
+-------
 
- * Publicación de Guadalinex V7: **U + 30**  (*U* = la fecha en que se libere Ubuntu 10.4 *Lucid Lynx*)
- * [Encuesta para Mascota de esta versión](http://www.guadalinex.org/participa/encuestas/plonepopoll.2010-01-12.1063466425/plonepopoll_view)
- * [ideas y sugerencias](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/ideas_y_sugerencias-%5BGuadalinex-V7%5D)
- * [Encuentro de Colaboradores de Guadalinex](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/Encuentro_de_Colaboradores_de_Guadalinex-%5BGuadalinex-V7%5D)
- * [Encuentro de Desarrolladores de Guadalinex](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/Encuentro_de_Desarrolladores_de_Guadalinex-%5BGuadalinex-V7%5D)
- * [Liberación de la alfa](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/Liberación_de_la_alfa-%5BGuadalinex-V7%5D)
- * [Liberación de la beta](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/Liberación_de_la_beta-%5BGuadalinex-V7%5D)
- * [Liberación de la rc1](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/Liberación_de_la_rc1-%5BGuadalinex-V7%5D)
- * [Liberación de la rc2](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/Liberación_de_la_rc2-%5BGuadalinex-V7%5D)  
- * [Liberación de la rc3](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/Liberación_de_la_rc3-%5BGuadalinex-V7%5D)
- * [Versión final](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/Versión_final-%5BGuadalinex-V7%5D)
- * [Novedades y cambios](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/manual:14-_novedades_de_la_v7:nuestras_mejoras_y_novedades|Novedades_y_cambios-%5BGuadalinex-V7%5D) 
- * [Versión CD](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/Versión_CD-%5BGuadalinex-V7%5D)
+-   Publicación de Guadalinex V7: **U + 30** (*U* = la fecha en que se libere Ubuntu 10.4 *Lucid Lynx*)
 
+-   <a href="http://www.guadalinex.org/participa/encuestas/plonepopoll.2010-01-12.1063466425/plonepopoll_view" class="urlextern" title="http://www.guadalinex.org/participa/encuestas/plonepopoll.2010-01-12.1063466425/plonepopoll_view">Encuesta para Mascota de esta versión</a>
 
- Calidad 
-==
+-   <a href="./ideas_y_sugerencias" class="wikilink1" title="ideas_y_sugerencias">ideas y sugerencias</a>
 
- * Definición del [test de calidad] (https://github.com/junta-de-andalucia/guadalinex-v7/wiki/test_de_calidad-%5BGuadalinex-V7%5D)
- * Definición del [test de calidad para la actualizacion de V6 a V7](https://github.com/junta-de-andalucia/guadalinex-v7/wiki/test_de_calidad_para_la_actualizacion-%5BGuadalinex-V7%5D)
+-   <a href="./encuentro_de_colaboradores_de_guadalinex" class="wikilink1" title="encuentro_de_colaboradores_de_guadalinex">Encuentro de Colaboradores de Guadalinex</a>
 
+-   <a href="./encuentro_de_desarrolladores_de_guadalinex" class="wikilink1" title="encuentro_de_desarrolladores_de_guadalinex">Encuentro de Desarrolladores de Guadalinex</a>
 
+-   <a href="./liberacion_de_la_alfa" class="wikilink1" title="liberacion_de_la_alfa">Liberación de la alfa</a>
 
+-   <a href="./liberacion_de_la_beta" class="wikilink1" title="liberacion_de_la_beta">Liberación de la beta</a>
 
+-   <a href="./liberacion_de_la_rc1" class="wikilink1" title="liberacion_de_la_rc1">Liberación de la rc1</a>
 
+-   <a href="./liberacion_de_la_rc2" class="wikilink1" title="liberacion_de_la_rc2">Liberación de la rc2</a>
 
+-   <a href="./liberacion_de_la_rc3" class="wikilink1" title="liberacion_de_la_rc3">Liberación de la rc3</a>
 
+-   <a href="./version_final" class="wikilink1" title="version_final">Versión final</a>
 
- Tareas 
-==
+-   <a href="./manual-14-_novedades_de_la_v7-nuestras_mejoras_y_novedades" class="wikilink1" title="manual:14-_novedades_de_la_v7:nuestras_mejoras_y_novedades">Novedades y cambios</a>
 
- * [Diseños/Artwork](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/Diseños/Artwork-%5BGuadalinex-V7%5D)
- * [Usabilidad](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/Usabilidad-%5BGuadalinex-V7%5D)
- * [Documentación](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/Documentación-%5BGuadalinex-V7%5D) incluida en el DVD (Manuales, recetas, páginas de inicio, instalación...)
- * [Lista de aplicaciones de Lucid](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/Lista_de_aplicaciones_de_Lucid-%5BGuadalinex-V7%5D): la lista original de partida
- * [Aplicaciones incluidas por menu](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/Aplicaciones_incluidas_por_menu-%5BGuadalinex-V7%5D) (Actualizado a V7 alpha)
- * Análisis de la [Selección de aplicaciones](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/Selección_de_aplicaciones-%5BGuadalinex-V7%5D)
+-   <a href="./version_cd" class="wikilink1" title="version_cd">Versión CD</a>
 
- * [Entorno de desarrollo](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/Entorno_de_desarrollo-%5BGuadalinex-V7%5D)
+Calidad
+-------
 
- * [Informe Instalación](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/Informe_Instalación-%5BGuadalinex-V7%5D)
- * [Diferencias entre Ubuntu Lucid y Guadalinex V7](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/Diferencias_entre_Ubuntu_Lucid_y_Guadalinex_V7-%5BGuadalinex-V7%5D)
- * [Diferencias entre Guadalinex V6 y Guadalinex V7](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/Diferencias_entre_Guadalinex_V6_y_Guadalinex_V7-%5BGuadalinex-V7%5D)
- * [Tareas post-liberación V7](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/Tareas_post-liberación_V7-%5BGuadalinex-V7%5D)
- * [Software libre para windows](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/Software_libre_para_windows-%5BGuadalinex-V7%5D)
- * [Suplementos](https://github.com/junta-de-andalucia/guadalinex-V7/wiki/Suplementos-%5BGuadalinex-V7%5D)
+-   Definición del <a href="./test_de_calidad" class="wikilink1" title="test_de_calidad">test de calidad</a>
+
+-   Definición del <a href="./test_de_calidad_para_la_actualizacion" class="wikilink1" title="test_de_calidad_para_la_actualizacion">test de calidad para la actualizacion</a> de V6 a V7
+
+Tareas
+------
+
+-   <a href="./disenos_artwork" class="wikilink1" title="disenos_artwork">Diseños/Artwork</a>
+
+-   <a href="./usabilidad" class="wikilink1" title="usabilidad">Usabilidad</a>
+
+-   <a href="./documentacion" class="wikilink1" title="documentacion">Documentación</a> incluida en el DVD (Manuales, recetas, páginas de inicio, instalación…)
+
+-   <a href="./lista_de_aplicaciones_de_lucid" class="wikilink1" title="lista_de_aplicaciones_de_lucid">Lista de aplicaciones de Lucid</a>: la lista original de partida
+
+-   <a href="./aplicaciones_incluidas_por_menu" class="wikilink1" title="aplicaciones_incluidas_por_menu">Aplicaciones incluidas por menu</a> (Actualizado a V7 alpha)
+
+-   Análisis de la <a href="./seleccion_de_aplicaciones" class="wikilink1" title="seleccion_de_aplicaciones">Selección de aplicaciones</a>
+
+<!-- -->
+
+-   <a href="./entorno_de_desarrollo" class="wikilink1" title="entorno_de_desarrollo">Entorno de desarrollo</a>
+
+<!-- -->
+
+-   <a href="./informe_instalacion" class="wikilink1" title="informe_instalacion">Informe Instalación</a>
+
+-   <a href="./diferencias_entre_ubuntu_lucid_y_guadalinex_v7" class="wikilink1" title="diferencias_entre_ubuntu_lucid_y_guadalinex_v7">Diferencias entre Ubuntu Lucid y Guadalinex V7</a>
+
+-   <a href="./diferencias_entre_guadalinex_v6_y_guadalinex_v7" class="wikilink1" title="diferencias_entre_guadalinex_v6_y_guadalinex_v7">Diferencias entre Guadalinex V6 y Guadalinex V7</a>
+
+-   <a href="./tareas_post-liberacion_v7" class="wikilink1" title="tareas_post-liberacion_v7">Tareas post-liberación V7</a>
+
+-   <a href="./software_libre_para_windows" class="wikilink1" title="software_libre_para_windows">Software libre para windows</a>
+
+-   <a href="./suplementos" class="wikilink1" title="suplementos">Suplementos</a>
+
 

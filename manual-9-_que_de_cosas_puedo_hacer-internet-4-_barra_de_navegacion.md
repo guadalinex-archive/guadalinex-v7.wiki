@@ -1,0 +1,14 @@
+4- Barra de navegación
+======================
+
+Está situada a la derecha de la barra de herramientas. Representa un recuadro en blanco donde escribes las direcciones de las páginas web para poder acceder a ellas.
+
+**Explicación Animada**
+
+------------------------------------------------------------------------
+
+**Anterior**: <a href="./manual-9-_que_de_cosas_puedo_hacer-internet-3-_barra_de_herramientas" class="wikilink1" title="manual:9-_que_de_cosas_puedo_hacer:internet:3-_barra_de_herramientas">3 - Barra de herramientas</a>
+
+**Siguiente**: <a href="./manual-9-_que_de_cosas_puedo_hacer-internet-5-_barra_de_busqueda_web" class="wikilink1" title="manual:9-_que_de_cosas_puedo_hacer:internet:5-_barra_de_busqueda_web">5 - Barra de búsqueda web</a>
+
+
