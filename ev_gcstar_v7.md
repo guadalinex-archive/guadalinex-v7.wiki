@@ -1,5 +1,5 @@
-Evaluación de GCStar
---------------------
+<a href="" id="evaluacion_de_gcstar">Evaluación de GCStar</a>
+-------------------------------------------------------------
 
 30/Marzo/2010
 

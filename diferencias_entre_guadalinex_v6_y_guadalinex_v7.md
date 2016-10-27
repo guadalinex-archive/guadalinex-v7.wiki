@@ -1,7 +1,7 @@
-Diferencias técnicas entre Guadalinex V6 y Guadalinex V7
---------------------------------------------------------
+<a href="" id="diferencias_tecnicas_entre_guadalinex_v6_y_guadalinex_v7">Diferencias técnicas entre Guadalinex V6 y Guadalinex V7</a>
+-------------------------------------------------------------------------------------------------------------------------------------
 
-### Programas o características añadidas
+### <a href="" id="programas_o_caracteristicas_anadidas">Programas o características añadidas</a>
 
 -   dangerous
 

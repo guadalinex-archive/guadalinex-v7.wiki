@@ -1,5 +1,5 @@
-Los filtros
-===========
+<a href="" id="los_filtros">Los filtros</a>
+===========================================
 
 Los filtros junto con las capas son las herramientas más potentes que te ofrece Gimp, y si ya combinas las dos los resultados pueden ser fotos retocadas de manera muy compleja y sofisticada.
 

@@ -1,5 +1,5 @@
-Copias de seguridad personales.
-===============================
+<a href="" id="copias_de_seguridad_personales">Copias de seguridad personales.</a>
+==================================================================================
 
 Para realizar copia de seguridad o de respaldo de tus archivos personales tienes que posicionarte en el panel superior del escritorio y hacer clic en el menú **Aplicaciones→Accesorios→Copias de seguridad personales (backintime).**
 

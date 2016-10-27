@@ -1,7 +1,7 @@
 La página de primer inicio debe mostrar:
 
-¿Por dónde empiezo?
--------------------
+<a href="" id="por_donde_empiezo">¿Por dónde empiezo?</a>
+---------------------------------------------------------
 
 1- Un vistazo al escritorio. Equivalente al que tiene GV6. Un screenshoot sensible.
 
@@ -55,6 +55,6 @@ La página de primer inicio debe mostrar:
 
 -Cuentas con varios suplementos además de los programas que incluimos de serie. Una vez que hayas instalado Guadalinex vuelve a introducir el disco y sigue las instrucciones para instalarlos.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/primeros_pasos.png" class="media wikilink2" title="primeros_pasos.png"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/primeros_pasos.png" class="media" width="500" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/primeros_pasos.png" class="media" title="primeros_pasos.png"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/primeros_pasos.png" class="media" width="500" /></a>
 
 

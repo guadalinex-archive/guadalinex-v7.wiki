@@ -1,7 +1,7 @@
-Estructura de metapaquetes
---------------------------
+<a href="" id="estructura_de_metapaquetes">Estructura de metapaquetes</a>
+-------------------------------------------------------------------------
 
-#### Inicio
+#### <a href="" id="inicio">Inicio</a>
 
 La estructura de metapaquetes que se va a usar en Guadalinex v7 es muy similar a la estructura llevada a cabo en Guadalinex v6.
 
@@ -15,7 +15,7 @@ Todos los metapaquetes están construidos mediante el sistema <a href="https://l
 
 GCS es un sistema diseñador para poder crear metapaquetes automáticamente sin preocuparse demasiado en entender como funciona la paquetería Debian. Estos paquetes sólo tendrán dependencias y archivos de configuración.
 
-#### Metapaquetes de Guadalinex v7
+#### <a href="" id="metapaquetes_de_guadalinex_v7">Metapaquetes de Guadalinex v7</a>
 
 Los metapaquetes usados para Guadalinex v7 serán los siguientes:
 
@@ -221,8 +221,8 @@ Descripción
   sistema por primera vez.                                                    
 ```
 
-##### Estructura de metapaquetes de forma gráfica
+##### <a href="" id="estructura_de_metapaquetes_de_forma_grafica">Estructura de metapaquetes de forma gráfica</a>
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/metapackagesv7.png" class="media wikilink2" title="metapackagesv7.png"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/metapackagesv7.png" class="media" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/metapackagesv7.png" class="media" title="metapackagesv7.png"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/metapackagesv7.png" class="media" /></a>
 
 

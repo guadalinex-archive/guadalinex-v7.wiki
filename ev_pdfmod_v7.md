@@ -1,6 +1,6 @@
-#### Pdf Mod (pdfmod\_0.6-0ubuntu1)
+#### <a href="" id="pdf_mod_pdfmod_0.6-0ubuntu1">Pdf Mod (pdfmod_0.6-0ubuntu1)</a>
 
-##### Descripción de la aplicación
+##### <a href="" id="descripcion_de_la_aplicacion">Descripción de la aplicación</a>
 
 Pdf Mod es una sencilla aplicación para tratar documentos en formato pdf. La cual tiene las siguientes características:
 
@@ -14,7 +14,7 @@ Pdf Mod es una sencilla aplicación para tratar documentos en formato pdf. La cu
 
 -   Se pueden reordenar páginas arrastrando estas a la posición desea de manera sencilla y rápida.
 
-##### Enumeración de las ventajas e inconvenientes encontradas en la inclusión por defecto en GV7
+##### <a href="" id="enumeracion_de_las_ventajas_e_inconvenientes_encontradas_en_la_inclusion_por_defecto_en_gv7">Enumeración de las ventajas e inconvenientes encontradas en la inclusión por defecto en GV7</a>
 
 =Ventajas=
 

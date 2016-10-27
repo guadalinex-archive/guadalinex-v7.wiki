@@ -1,4 +1,4 @@
-#### Tesseract : Reconocedor óptico de caracteres
+#### <a href="" id="tesseract_reconocedor_optico_de_caracteres">Tesseract : Reconocedor óptico de caracteres</a>
 
 \* Aplicación desarrollada por HP (1985-1995) y en 2005 se encargó Google de liberarla (con licencia Apache) y mantener su desarrollo.
 
@@ -6,7 +6,7 @@
 
 \* Tiene la posibilidad de instalar un diccionario de idiomas para entrenar el OCR.
 
-##### ¿Cómo se emplea?
+##### <a href="" id="como_se_emplea">¿Cómo se emplea?</a>
 
 \* Es necesario tener la imagen escaneada en formato tiff (sin compresión), si no se tiene en formato tiff se convierte con el comando:
 
@@ -20,7 +20,7 @@ $ convert %archivo_origen% %archivo_destino.tif%
 $ tesseract %archivo.tif% %archivo_modotexto%
 ```
 
-##### Paquetes necesarios a instalar (disponibles en los repositorios de Ubuntu Lucid)
+##### <a href="" id="paquetes_necesarios_a_instalar_disponibles_en_los_repositorios_de_ubuntu_lucid">Paquetes necesarios a instalar (disponibles en los repositorios de Ubuntu Lucid)</a>
 
 \* tesseract-ocr (3 MB)
 

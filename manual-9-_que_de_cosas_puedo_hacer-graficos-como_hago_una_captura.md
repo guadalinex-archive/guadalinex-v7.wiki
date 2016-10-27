@@ -1,5 +1,5 @@
-¿Cómo hago una captura?.
-========================
+<a href="" id="como_hago_una_captura">¿Cómo hago una captura?.</a>
+==================================================================
 
 En más de una ocasión te habrás encontrado explicándole a un amigo, a un informático o incluso tratando de describir a los técnicos de soporte de nuestra web el problema que ha surgido en tu equipo, lo que te aparece en la pantalla, el mensaje de error que se adjunta, etc… y has pensado que tu problema técnico sería mucho más fácil de explicar si hicieras una foto de tu pantalla.
 
@@ -15,8 +15,8 @@ Hay varias formas de hacer una captura de pantalla, te explicamos dos procesos p
 
 -   También puedes acceder directamente al programa de capturas haciendo clic en el menú Aplicaciones.
 
-Captura de pantalla a través de la tecla Impr Pant
---------------------------------------------------
+<a href="" id="captura_de_pantalla_a_traves_de_la_tecla_impr_pant">Captura de pantalla a través de la tecla Impr Pant</a>
+-------------------------------------------------------------------------------------------------------------------------
 
 Una vez que tengas en pantalla aquello que quieres capturar a modo de foto, sólo tienes que pulsar la tecla ***Impr Pant***.
 
@@ -24,8 +24,8 @@ De forma automática aparece en tu pantalla una ventana con la imagen de la capt
 
 **Explicación animada**
 
-Captura de pantalla a través del menú Aplicaciones
---------------------------------------------------
+<a href="" id="captura_de_pantalla_a_traves_del_menu_aplicaciones">Captura de pantalla a través del menú Aplicaciones</a>
+-------------------------------------------------------------------------------------------------------------------------
 
 Una vez que hayas accedido al programa de capturas a través del menú **Aplicaciones→Accesorios→Capturar pantalla (gnome-screenshot)**, se abrirá una ventana con varias opciones de tipos de capturas:
 

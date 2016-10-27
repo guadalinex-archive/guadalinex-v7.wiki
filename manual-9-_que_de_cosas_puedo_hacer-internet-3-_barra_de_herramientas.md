@@ -1,5 +1,5 @@
-3- Barra de herramientas
-========================
+<a href="" id="barra_de_herramientas">3- Barra de herramientas</a>
+==================================================================
 
 Espacio ubicado debajo de la barra de menús. Contiene botones que representan aquellas tareas que más se utilizan en el entorno de una página web. Estos botones se resumen en:
 

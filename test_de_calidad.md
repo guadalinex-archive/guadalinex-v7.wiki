@@ -4,7 +4,7 @@ Las versiones de prueba se irán publicando y podréis poner vuestros informes d
 
 Hemos diseñado una lista de comprobación, para que podáis seguirla si queréis colaborar con la depuración.
 
-### Arranque en modo Live
+### <a href="" id="arranque_en_modo_live">Arranque en modo Live</a>
 
 -   ¿ El CD/DVD arranca ?
 
@@ -20,7 +20,7 @@ Hemos diseñado una lista de comprobación, para que podáis seguirla si queréi
 
 -   ¿ Sobra algún servicio en background ?
 
-### Instalación
+### <a href="" id="instalacion">Instalación</a>
 
 -   ¿ Ha podido completar el proceso de instalación? (hasta la expulsión del CD y el rearranque del equipo)
 
@@ -70,7 +70,7 @@ Hemos diseñado una lista de comprobación, para que podáis seguirla si queréi
 
 -   ¿La página de inicio del navegador dirige a URLs correctas?
 
-### Escritorio
+### <a href="" id="escritorio">Escritorio</a>
 
 -   ¿ Es correcto el fondo de pantalla ?
 
@@ -86,7 +86,7 @@ Hemos diseñado una lista de comprobación, para que podáis seguirla si queréi
 
 -   ¿ El diálogo de apagado bloquea el uso de las demás ventanas?
 
-### Aplicaciones
+### <a href="" id="aplicaciones">Aplicaciones</a>
 
 -   ¿ Están todas las aplicaciones solicitadas ?
 
@@ -194,7 +194,7 @@ Hemos diseñado una lista de comprobación, para que podáis seguirla si queréi
 
     -   MDB (MS-Access)
 
-### Funcionalidades
+### <a href="" id="funcionalidades">Funcionalidades</a>
 
 -   ¿ Se puede apagar el ordenador ?
 
@@ -250,9 +250,9 @@ Hemos diseñado una lista de comprobación, para que podáis seguirla si queréi
 
 -   ¿ Se pueden sincronizar agendas/contactos/tareas con una PDA/Smartphone?
 
--   ¿Responde el navegador a URLs tipo apt: *? ¿ y e2dk:* ?
+-   ¿Responde el navegador a URLs tipo apt:// ? ¿ y e2dk:// ?
 
-### Aspecto
+### <a href="" id="aspecto">Aspecto</a>
 
 -   ¿ Está personalizada la pantalla de ISOLINUX ?
 
@@ -276,7 +276,7 @@ Hemos diseñado una lista de comprobación, para que podáis seguirla si queréi
 
 -   ¿ Alguna opción o icono deja de verse al resaltarla con el ratón
 
-### Accesibilidad
+### <a href="" id="accesibilidad">Accesibilidad</a>
 
 -   ¿ Está incluido el sintetizador de voz en español ?
 
@@ -292,7 +292,7 @@ Hemos diseñado una lista de comprobación, para que podáis seguirla si queréi
 
 -   ¿ El perfil seleccionado funciona tras la instalación ?
 
-### Varios
+### <a href="" id="varios">Varios</a>
 
 -   ¿ Son correctas las fuentes de paquetes (/etc/apt/sources.list) ?
 

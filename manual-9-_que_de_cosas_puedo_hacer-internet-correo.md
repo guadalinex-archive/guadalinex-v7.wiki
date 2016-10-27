@@ -1,8 +1,8 @@
-Correo
-======
+<a href="" id="correo">Correo</a>
+=================================
 
-Enviar un mensaje
------------------
+<a href="" id="enviar_un_mensaje">Enviar un mensaje</a>
+-------------------------------------------------------
 
 En la sección anterior te hemos explicado las tareas que puedes realizar en este apartado del correo desde la barra de iconos. Pero todavía no te hemos explicado el proceso para enviar y recibir correos electrónicos desde Evolution.
 
@@ -32,8 +32,8 @@ Las opciones relacionadas con todas las tareas que te permite el programa realiz
 
 **Explicación animada**
 
-Personalizar los mensajes
--------------------------
+<a href="" id="personalizar_los_mensajes">Personalizar los mensajes</a>
+-----------------------------------------------------------------------
 
 Para que puedas gestionar y cambiar todos los aspectos que tienen que ver con la apariencia de tus mensajes y contactos, Evolution presenta dos amplios apartados que te resumimos a continuación:
 

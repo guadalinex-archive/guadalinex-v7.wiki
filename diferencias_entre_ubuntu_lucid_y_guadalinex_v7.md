@@ -1,14 +1,14 @@
-Diferencias entre Ubuntu Lucid y Guadalinex V7
-==============================================
+<a href="" id="diferencias_entre_ubuntu_lucid_y_guadalinex_v7">Diferencias entre Ubuntu Lucid y Guadalinex V7</a>
+=================================================================================================================
 
 Guadalinex V7 está basada en la versión 10.04 de Ubuntu, también conocida como Lucid Lynx. Pero se han cambiado algunas características para adaptarlas al usuario tipo de Guadalinex.
 
 En algunas ocasiones los cambios han sido cambios de aspecto, cambios de configuraciones del sistema o de programas concretos, o incluso se han añadido o quitado programas y funcionalidades a la lista original que trae de forma predeterminada Ubuntu.
 
-Diferencias técnicas entre Ubuntu Lucid y Guadalinex V7
--------------------------------------------------------
+<a href="" id="diferencias_tecnicas_entre_ubuntu_lucid_y_guadalinex_v7">Diferencias técnicas entre Ubuntu Lucid y Guadalinex V7</a>
+-----------------------------------------------------------------------------------------------------------------------------------
 
-### Programas o características cambiadas
+### <a href="" id="programas_o_caracteristicas_cambiadas">Programas o características cambiadas</a>
 
 -   **Notificaciones**: En Ubuntu se usa el nuevo **notify-osd** desarrollado por Canonical, mientras que Guadalinex usa el **notification-daemon** de GNOME. **notify-osd** aún no contempla las notificaciones interactivas.
 
@@ -38,7 +38,7 @@ Diferencias técnicas entre Ubuntu Lucid y Guadalinex V7
 
 -   **Diccionario mejorado** Está compuesto por casi cuatro veces más de entradas que el diccionario original. Incluye localismos.
 
-### Programas o características añadidas
+### <a href="" id="programas_o_caracteristicas_anadidas">Programas o características añadidas</a>
 
 Éstas son funcionalidades que no viene en CD de Ubuntu Lucid:
 

@@ -1,5 +1,5 @@
-Entorno de trabajo de Rhythmbox
-===============================
+<a href="" id="entorno_de_trabajo_de_rhythmbox">Entorno de trabajo de Rhythmbox</a>
+===================================================================================
 
 El entorno de trabajo de este reproductor de música consiste, como el resto de programas, en barras de herramientas repartidas por la ventana principal. Según la sección en la que estés realizando tareas (cola de reproducción, Música, podcasts, radio, etc…) la barra de herramientas añadirá nuevos botones para realizar tareas específicas. Desde aquí, te vamos a explicar primero los botones comunes a todas las secciones, y luego te comentaremos en cada sección los botones diferentes que se incluyen.
 
@@ -7,11 +7,11 @@ El entorno de trabajo de la ventana principal de Rhythmbox incluye, de arriba a 
 
 -   Barra de menús: espacio situado debajo de la barra de título. Contiene la totalidad de opciones para realizar determinadas tareas con tu reproductor de música Rhythmbox. Estas opciones se recogen a modo de 5 menús desplegables: ***Música, Editar, Ver, Control y Ayuda***.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_que_de_cosas_puedo_hacer/multimedia/barra_menus_rhythmbox.jpg" class="media wikilink2" title="manual:9-_que_de_cosas_puedo_hacer:multimedia:barra_menus_rhythmbox.jpg"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_que_de_cosas_puedo_hacer/multimedia/barra_menus_rhythmbox.jpg" title="Barra de menús" alt="Barra de menús" class="media" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_que_de_cosas_puedo_hacer/multimedia/barra_menus_rhythmbox.jpg" class="media" title="manual:9-_que_de_cosas_puedo_hacer:multimedia:barra_menus_rhythmbox.jpg"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_que_de_cosas_puedo_hacer/multimedia/barra_menus_rhythmbox.jpg" title="Barra de menús" alt="Barra de menús" class="media" /></a>
 
 -   Barra de herramientas: espacio situado debajo de la barra de menús. Contiene tareas que pueden realizarse desde la barra de menús, pero aquí están repetidas y representadas como iconos resumiendo las tareas que más se utilizan en Rhythmbox y para que las tengas más a mano. El área de la barra de herramientas proporciona información sobre la canción que se está reproduciendo en ese momento. Los iconos o botones de esta barra de herramientas y que son comunes a todas las secciones son:
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_que_de_cosas_puedo_hacer/multimedia/barra_herramientas_rhythmbox.jpg" class="media wikilink2" title="manual:9-_que_de_cosas_puedo_hacer:multimedia:barra_herramientas_rhythmbox.jpg"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_que_de_cosas_puedo_hacer/multimedia/barra_herramientas_rhythmbox.jpg" title="Barra de herramientas" alt="Barra de herramientas" class="media" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_que_de_cosas_puedo_hacer/multimedia/barra_herramientas_rhythmbox.jpg" class="media" title="manual:9-_que_de_cosas_puedo_hacer:multimedia:barra_herramientas_rhythmbox.jpg"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_que_de_cosas_puedo_hacer/multimedia/barra_herramientas_rhythmbox.jpg" title="Barra de herramientas" alt="Barra de herramientas" class="media" /></a>
 
 -Reproducir: úsalo para comenzar la reproducción de una canción. Si haces clic una vez reproduce y si vuelves a hacer clic cuando la reproducción está en marcha la para.
 
@@ -25,11 +25,11 @@ El entorno de trabajo de la ventana principal de Rhythmbox incluye, de arriba a 
 
 -Examinar: lo puedes usar para establecer el modo en el que quieres visualizar tus canciones, puedes verlas con información sobre el artista, el álbum, y la lista de canciones, o puedes visualizarlas solo a modo de una lista de canciones. Para cambiar de una opción a otra vas haciendo clic en este botón de ***Examinar***.
 
-En el entorno de Rhythmbox a este botón de ***Examinar*** se le nombra en muchas ocasiones como el ***Examinador***.
+&lt;WRAP round info&gt;En el entorno de Rhythmbox a este botón de ***Examinar*** se le nombra en muchas ocasiones como el ***Examinador***.&lt;/WRAP&gt;
 
 -Visualización: si haces clic en este botón el programa te abrirá una ventana para que selecciones los efectos visuales que quieres que se muestren durante la reproducción de tus canciones. Si vuelves a hacer clic se parará la visualización.
 
-En los reproductores de música es normal llamar a tus canciones “Pistas”, pista 1, pista 2, pista 3, etc…
+&lt;WRAP round info&gt;En los reproductores de música es normal llamar a tus canciones “Pistas”, pista 1, pista 2, pista 3, etc…&lt;/WRAP&gt;
 
 -   Barra deslizadora: te va mostrando el progreso del tiempo de reproducción de la canción en minutos. Si haces clic sin soltar el ratón en el recuadro que se mueve puedes avanzar o retroceder de forma manual dentro de la reproducción.
 
@@ -43,19 +43,19 @@ En los reproductores de música es normal llamar a tus canciones “Pistas”, p
 
 Con información sobre el artista, álbum y lista de canciones.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_que_de_cosas_puedo_hacer/multimedia/lista_de_pistas1.jpg" class="media wikilink2" title="manual:9-_que_de_cosas_puedo_hacer:multimedia:lista_de_pistas1.jpg"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_que_de_cosas_puedo_hacer/multimedia/lista_de_pistas1.jpg" title="Cuadro central" alt="Cuadro central" class="media" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_que_de_cosas_puedo_hacer/multimedia/lista_de_pistas1.jpg" class="media" title="manual:9-_que_de_cosas_puedo_hacer:multimedia:lista_de_pistas1.jpg"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_que_de_cosas_puedo_hacer/multimedia/lista_de_pistas1.jpg" title="Cuadro central" alt="Cuadro central" class="media" /></a>
 
 Lista de canciones.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_que_de_cosas_puedo_hacer/multimedia/lista_de_pistas2.jpg" class="media wikilink2" title="manual:9-_que_de_cosas_puedo_hacer:multimedia:lista_de_pistas2.jpg"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_que_de_cosas_puedo_hacer/multimedia/lista_de_pistas2.jpg" title="Cuadro central" alt="Cuadro central" class="media" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_que_de_cosas_puedo_hacer/multimedia/lista_de_pistas2.jpg" class="media" title="manual:9-_que_de_cosas_puedo_hacer:multimedia:lista_de_pistas2.jpg"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_que_de_cosas_puedo_hacer/multimedia/lista_de_pistas2.jpg" title="Cuadro central" alt="Cuadro central" class="media" /></a>
 
 -   Panel lateral: situado en el lateral izquierdo de la ventana. Este panel recoge la lista de fuentes o secciones desde las que puedes escuchar tu música. Estas fuentes o secciones se dividen en tres apartados: Fonoteca, Tiendas y Listas de reproducción.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_que_de_cosas_puedo_hacer/multimedia/panel_lista_fuentes.jpg" class="media wikilink2" title="manual:9-_que_de_cosas_puedo_hacer:multimedia:panel_lista_fuentes.jpg"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_que_de_cosas_puedo_hacer/multimedia/panel_lista_fuentes.jpg" title="Panel lateral" alt="Panel lateral" class="media" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_que_de_cosas_puedo_hacer/multimedia/panel_lista_fuentes.jpg" class="media" title="manual:9-_que_de_cosas_puedo_hacer:multimedia:panel_lista_fuentes.jpg"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_que_de_cosas_puedo_hacer/multimedia/panel_lista_fuentes.jpg" title="Panel lateral" alt="Panel lateral" class="media" /></a>
 
 -   Barra estado: te proporciona información sobre el número de canciones, la duración y el espacio que ocupan.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_que_de_cosas_puedo_hacer/multimedia/barra_estado_rhythmbox.jpg" class="media wikilink2" title="manual:9-_que_de_cosas_puedo_hacer:multimedia:barra_estado_rhythmbox.jpg"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_que_de_cosas_puedo_hacer/multimedia/barra_estado_rhythmbox.jpg" title="Barra de estado" alt="Barra de estado" class="media" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_que_de_cosas_puedo_hacer/multimedia/barra_estado_rhythmbox.jpg" class="media" title="manual:9-_que_de_cosas_puedo_hacer:multimedia:barra_estado_rhythmbox.jpg"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_que_de_cosas_puedo_hacer/multimedia/barra_estado_rhythmbox.jpg" title="Barra de estado" alt="Barra de estado" class="media" /></a>
 
 ------------------------------------------------------------------------
 

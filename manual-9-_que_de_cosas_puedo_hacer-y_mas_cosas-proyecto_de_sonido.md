@@ -1,12 +1,12 @@
-Proyecto de sonido
-==================
+<a href="" id="proyecto_de_sonido">Proyecto de sonido</a>
+=========================================================
 
 Se utiliza para grabar un CD normal de música o de audio, para que puedas escucharlo en tu ordenador o en una cadena de música.
 
 Tienes que hacer clic en el recuadro ***Proyecto de sonido*** de la primera ventana que te abre Brasero, pero si ya tienes el programa abierto tienes que hacer clic en la barra de menús en el menú **Proyecto→Proyecto Nuevo→Proyecto de sonido nuevo.**
 
-Entorno de trabajo del proyecto de sonido
------------------------------------------
+<a href="" id="entorno_de_trabajo_del_proyecto_de_sonido">Entorno de trabajo del proyecto de sonido</a>
+-------------------------------------------------------------------------------------------------------
 
 Dentro del entorno de trabajo del proyecto de sonido vamos a centrarnos en la barra de herramientas que tiene diferentes iconos según sea el tipo de proyecto. Los botones de esta barra corresponden a las tareas contenidas en el menú ***Editar*** de la barra de menús.
 
@@ -30,8 +30,8 @@ En el proyecto de sonido nos encontramos con los siguientes botones en la barra 
 
 -   Botón ***Partir***: se utiliza cuando queremos fragmentar un archivo de música o de audio en varios trozos o fragmentos.
 
-Añadir y grabar canciones o archivos
-------------------------------------
+<a href="" id="anadir_y_grabar_canciones_o_archivos">Añadir y grabar canciones o archivos</a>
+---------------------------------------------------------------------------------------------
 
 **1- Añadir canciones o archivos.**
 
@@ -57,8 +57,8 @@ A continuación se abre una ventana donde debes especificar la velocidad de grab
 
 **Explicación animada**
 
-Dividir una canción o un archivo en partes más pequeñas
--------------------------------------------------------
+<a href="" id="dividir_una_cancion_o_un_archivo_en_partes_mas_pequenas">Dividir una canción o un archivo en partes más pequeñas</a>
+-----------------------------------------------------------------------------------------------------------------------------------
 
 Quizá te hayas encontrado alguna vez con un CD de música que cuando lo introduces en tu ordenador o en tu equipo de música solo aparece una canción, es decir, el CD entero está grabado como una sola canción, lo cual no te permite poder seleccionar las canciones que quieres escuchar. Nuestro grabador Brasero incluye opciones para solucionar este tipo de inconvenientes entre otros, para ello, tienes que hacer clic en el botón ***Partir*** de la barra de herramientas donde podrás fragmentar o dividir tus archivos en partes más pequeñas. En la ventana que se te abre hay varias opciones que te explicamos a continuación:
 
@@ -78,7 +78,7 @@ Quizá te hayas encontrado alguna vez con un CD de música que cuando lo introdu
 
 -   Partir la pista para cada silencio: esta opción sería la idónea para solucionar los inconvenientes que te comentábamos en el ejemplo que te poníamos al comienzo de este apartado. Con esta opción el sistema busca los espacios en blanco o en silencio entre una canción y la siguiente y crea los cortes.
 
-En el lenguaje informático a los archivos de sonido referidos a canciones de música se les suele llamar ***Pistas***.
+&lt;WRAP round info&gt;En el lenguaje informático a los archivos de sonido referidos a canciones de música se les suele llamar ***Pistas***.&lt;/WRAP&gt;
 
 ------------------------------------------------------------------------
 

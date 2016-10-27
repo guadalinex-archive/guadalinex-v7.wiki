@@ -1,5 +1,5 @@
-Conexión de banda ancha móvil
-=============================
+<a href="" id="conexion_de_banda_ancha_movil">Conexión de banda ancha móvil</a>
+===============================================================================
 
 Este tipo de conexiones de banda ancha móvil es recientemente joven en comparación con otros tipos de conexión a Internet y surgió a raíz de las múltiples funcionalidades que van añadiendo los teléfonos móviles a su uso diario.
 
@@ -13,15 +13,15 @@ Para configurar este tipo de conexión en tu ordenador tienes que hacer clic con
 
 Automáticamente se abrirá un asistente que te guiará en pocos pasos en la configuración:
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/asistente_bienvenido_movil.jpg" class="media wikilink2" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:asistente_bienvenido_movil.jpg"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/asistente_bienvenido_movil.jpg" title="Inicio del asistente" alt="Inicio del asistente" class="media" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/asistente_bienvenido_movil.jpg" class="media" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:asistente_bienvenido_movil.jpg"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/asistente_bienvenido_movil.jpg" title="Inicio del asistente" alt="Inicio del asistente" class="media" /></a>
 
 En la segunda ventana del asistente debes elegir tu proveedor de telefonía, ya que la configuración de la conexión será diferente dependiendo del proveedor que se utilice.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/asistente_movil_proveedor.jpg" class="media wikilink2" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:asistente_movil_proveedor.jpg"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/asistente_movil_proveedor.jpg" title="Proveedor" alt="Proveedor" class="media" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/asistente_movil_proveedor.jpg" class="media" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:asistente_movil_proveedor.jpg"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/asistente_movil_proveedor.jpg" title="Proveedor" alt="Proveedor" class="media" /></a>
 
 Y la última ventana del asistente es un resumen de los datos que has seleccionado.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/asistente_movil_resumen.jpg" class="media wikilink2" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:asistente_movil_resumen.jpg"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/asistente_movil_resumen.jpg" title="Resumen de conexión" alt="Resumen de conexión" class="media" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/asistente_movil_resumen.jpg" class="media" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:asistente_movil_resumen.jpg"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/asistente_movil_resumen.jpg" title="Resumen de conexión" alt="Resumen de conexión" class="media" /></a>
 
 Así de rápido y fácil, ya deberías poder navegar por Internet.
 

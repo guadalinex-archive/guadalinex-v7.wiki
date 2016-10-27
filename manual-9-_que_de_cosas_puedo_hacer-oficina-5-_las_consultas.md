@@ -1,11 +1,11 @@
-5- Las consultas
-================
+<a href="" id="las_consultas">5- Las consultas</a>
+==================================================
 
 En nuestra base de datos las consultas constituyen un elemento muy importante y útil dentro del proceso, ya que son las preguntas que le hacemos al programa para recabar la información concreta que nos hace falta dentro de los datos contenidos en las tablas. Puede decirse que las consultas es una de las finalidades de una base de datos.
 
 El apartado de las consultas también cuenta con un asistente que te facilita las búsquedas. Para utilizarlo, puedes hacer clic en el ***Panel lateral***, en el botón de ***Consultas*** y selecciona la opción ***Usar el asistente para crear consulta***.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/abrir_consultas.jpg" class="media wikilink2" title="manual:abrir_consultas.jpg"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/abrir_consultas.jpg" title="Asistente para consultas" alt="Asistente para consultas" class="media" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/abrir_consultas.jpg" class="media" title="manual:abrir_consultas.jpg"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/abrir_consultas.jpg" title="Asistente para consultas" alt="Asistente para consultas" class="media" /></a>
 
 Este asistente de las consultas te guía a través de 8 pasos o ventanas, y según las opciones que vayas escogiendo puede que no utilices los 8 pasos, que algunos no te aparezcan activos.
 

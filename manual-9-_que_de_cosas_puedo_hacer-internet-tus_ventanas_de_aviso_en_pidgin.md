@@ -1,5 +1,5 @@
-Tus ventanas de aviso en Pidgin
-===============================
+<a href="" id="tus_ventanas_de_aviso_en_pidgin">Tus ventanas de aviso en Pidgin</a>
+===================================================================================
 
 En Pidgin también se realizan notificaciones a través de ventanas, pero mientras en aMSN estas ventanas están activadas por defecto y si no quieres utilizarlas tienes que desactivarlas, en Pidgin ocurre al contrario, el programa las tiene desactivadas y si quieres usarlas tendrás que activarlas para cada uno de tus contactos.
 
@@ -13,9 +13,9 @@ Y después, no olvides marcar la <a href="./manual-14-_glosario_de_terminos-de_l
 
 Debes tener en cuenta que cuantas más notificaciones tengas activadas para cada usuario, más ventanas de aviso se te van a ir abriendo, de manera, que puede que algún momento te resulte molesto tantas ventanas abriéndose y teniendo después que cerrarlas tú mismo. Por lo que te aconsejamos, que actives las opciones de aviso que consideres imprescindibles, para evitar tener toda tu pantalla llena de ventanas abiertas como estas:
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_que_de_cosas_puedo_hacer/internet/alvaro_conectado.jpg" class="media wikilink2" title="manual:9-_que_de_cosas_puedo_hacer:internet:alvaro_conectado.jpg"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_que_de_cosas_puedo_hacer/internet/alvaro_conectado.jpg" title="Ventana de aviso" alt="Ventana de aviso" class="media" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_que_de_cosas_puedo_hacer/internet/alvaro_conectado.jpg" class="media" title="manual:9-_que_de_cosas_puedo_hacer:internet:alvaro_conectado.jpg"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_que_de_cosas_puedo_hacer/internet/alvaro_conectado.jpg" title="Ventana de aviso" alt="Ventana de aviso" class="media" /></a>
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_que_de_cosas_puedo_hacer/internet/alvaro_escribir_algo.jpg" class="media wikilink2" title="manual:9-_que_de_cosas_puedo_hacer:internet:alvaro_escribir_algo.jpg"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_que_de_cosas_puedo_hacer/internet/alvaro_escribir_algo.jpg" title="Ventana de aviso" alt="Ventana de aviso" class="media" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_que_de_cosas_puedo_hacer/internet/alvaro_escribir_algo.jpg" class="media" title="manual:9-_que_de_cosas_puedo_hacer:internet:alvaro_escribir_algo.jpg"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_que_de_cosas_puedo_hacer/internet/alvaro_escribir_algo.jpg" title="Ventana de aviso" alt="Ventana de aviso" class="media" /></a>
 
 Todas estas notificaciones, van también acompañadas de sonidos o alarmas que se activan a la misma vez que esas ventanas. Para controlar esos sonidos y poder activar sólo aquellas acciones que tú quieres que suenen, haz clic dentro de la ventana ***Lista de amigos*** en el menú **Herramientas→Preferencias→Sonidos**, y en el apartado ***Eventos de sonido*** podrás elegir aquellas acciones que cuando se produzcan vayan acompañadas de un aviso de sonido, como por ejemplo, cuando se conecta un amigo, cuando se desconecta un contacto, cuando se envía un mensaje, etc…
 

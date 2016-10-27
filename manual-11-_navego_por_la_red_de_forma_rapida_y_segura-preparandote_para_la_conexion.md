@@ -1,5 +1,5 @@
-Preparándote para la conexión
-=============================
+<a href="" id="preparandote_para_la_conexion">Preparándote para la conexión</a>
+===============================================================================
 
 **Tarjetas de red y drivers.**
 
@@ -17,11 +17,11 @@ Este apaño del que te hablamos consiste en el driver NDIS, que es un driver que
 
 Para instalar este driver colócate con el ratón en el panel superior del escritorio y entra en el menú **Aplicaciones→Añadir y Quitar**.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_que_de_cosas_puedo_hacer/internet/entrar_anadir_y_quitar.jpg" class="media wikilink2" title="manual:10-_que_de_cosas_puedo_hacer:internet:entrar_anadir_y_quitar.jpg"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_que_de_cosas_puedo_hacer/internet/entrar_anadir_y_quitar.jpg" title="Añadir y quitar" alt="Añadir y quitar" class="media" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_que_de_cosas_puedo_hacer/internet/entrar_anadir_y_quitar.jpg" class="media" title="manual:10-_que_de_cosas_puedo_hacer:internet:entrar_anadir_y_quitar.jpg"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_que_de_cosas_puedo_hacer/internet/entrar_anadir_y_quitar.jpg" title="Añadir y quitar" alt="Añadir y quitar" class="media" /></a>
 
 En la parte superior derecha de la ventana, puedes ver un recuadro blanco para hacer búsquedas, teclea en su interior la palabra *ndis* en minúsculas. A continuación te aparece el driver que estabas buscando que se llama *Controladores para redes inalámbricas de Windows*. Solo tienes que marcar la casilla de verificación y después haces clic en el botón *Aplicar cambios*, situado en la parte inferior derecha de la ventana. Y con esto, ya tienes hecho tu apaño para que tu tarjeta de red funcione con Guadalinex.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_que_de_cosas_puedo_hacer/internet/ndis.jpg" class="media wikilink2" title="manual:10-_que_de_cosas_puedo_hacer:internet:ndis.jpg"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_que_de_cosas_puedo_hacer/internet/ndis.jpg" title="Instalar driver de Windows" alt="Instalar driver de Windows" class="media" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_que_de_cosas_puedo_hacer/internet/ndis.jpg" class="media" title="manual:10-_que_de_cosas_puedo_hacer:internet:ndis.jpg"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_que_de_cosas_puedo_hacer/internet/ndis.jpg" title="Instalar driver de Windows" alt="Instalar driver de Windows" class="media" /></a>
 
 ``` code
 Si tu ordenador es un modelo más antiguo y no tiene insertada la tarjeta de red de fábrica, no te preocupes, puedes comprar tarjetas de red que se conectan de forma externa a tu ordenador a través de los puertos USB.

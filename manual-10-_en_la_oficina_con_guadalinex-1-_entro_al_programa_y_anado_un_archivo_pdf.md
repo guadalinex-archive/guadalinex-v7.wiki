@@ -1,5 +1,5 @@
-Entro al programa y añado un archivo PDF
-========================================
+<a href="" id="entro_al_programa_y_anado_un_archivo_pdf">Entro al programa y añado un archivo PDF</a>
+=====================================================================================================
 
 Lo primero que debes hacer es entrar al programa y añadir un archivo PDF para poder modificarlo y trabajar con él.
 

@@ -1,5 +1,5 @@
-Grabador de CD o DVD del administrador de archivos Nautilus
-===========================================================
+<a href="" id="grabador_de_cd_o_dvd_del_administrador_de_archivos_nautilus">Grabador de CD o DVD del administrador de archivos Nautilus</a>
+===========================================================================================================================================
 
 Te hemos explicado como manejar nuestro grabador Brasero para grabar todo tipo de archivos, pero si te cuesta un poco manejarlo todavía y te gustaría conocer otras formas de grabar tus archivos en un CD, puedes utilizar la opción de grabador que te ofrece nuestro administrador de archivos Nautilus. Es tan sencillo que puede que ya no quieras utilizar otra cosa, pero sólo te lo recomendamos para grabar archivos de datos, para música, películas, imagen ISO,etc… te recomendamos Brasero, que ofrece mayor calidad y menos errores.
 

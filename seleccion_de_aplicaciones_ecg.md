@@ -1,4 +1,4 @@
-##### Introducción
+##### <a href="" id="introduccion">Introducción</a>
 
 La inclusión de aplicaciones en Guadalinex viene dada por los siguientes criterios:
 
@@ -12,7 +12,7 @@ La inclusión de aplicaciones en Guadalinex viene dada por los siguientes criter
 
 -   Traduccion al español
 
-##### Sugerencias y comentarios
+##### <a href="" id="sugerencias_y_comentarios">Sugerencias y comentarios</a>
 
 \* Los criterios para incluir de serie una aplicación deben ser:
 

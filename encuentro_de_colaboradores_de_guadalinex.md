@@ -1,10 +1,10 @@
-### Encuentro de Colaboradores de Guadalinex
+### <a href="" id="encuentro_de_colaboradores_de_guadalinex">Encuentro de Colaboradores de Guadalinex</a>
 
 Para decidir tanto aspectos técnicos como de diseño y usabilidad de Guadalinex, nos reuniremos durante un día entero y celebraremos sesiones de una hora por cada tema.
 
 En esta ocasión el encuentro será *virtual*. Así, podréis participar sin importar tu lugar de residencia, y evitando costosos desplazamientos.
 
-### ¿Cómo participar?
+### <a href="" id="como_participar">¿Cómo participar?</a>
 
 Desde ya:
 
@@ -20,7 +20,7 @@ El día del Encuentro:
 
 -   También estaremos en el <a href="http://www.guadalinex.org/participa/chat" class="urlextern" title="http://www.guadalinex.org/participa/chat">chat de Guadalinex</a> para recibir sugerencias de todo tipo, acorde a cada sesión. No olvides seguir el programa de sesiones:
 
-### Sesiones
+### <a href="" id="sesiones">Sesiones</a>
 
 Introduccion. ¿Por qué hacer otra Guadalinex?
 

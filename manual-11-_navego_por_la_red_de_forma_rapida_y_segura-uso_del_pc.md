@@ -1,12 +1,12 @@
-Uso del PC
-==========
+<a href="" id="uso_del_pc">Uso del PC</a>
+=========================================
 
 Empieza entrando en el primer apartado de este programa haciendo clic en la pestaña ***Uso del PC***. Aquí podrás especificar, en secciones de media hora y por días de la semana, las horas del día en las que quieres bloquear el ordenador para un usuario o las horas del día en las que quieres que el ordenador esté disponible para un usuario.
 
 Es importante que entiendas las dos opciones para que luego puedas especificárselo al programa de forma clara.
 
-Horas del día en las que quiero bloquear el ordenador
------------------------------------------------------
+<a href="" id="horas_del_dia_en_las_que_quiero_bloquear_el_ordenador">Horas del día en las que quiero bloquear el ordenador</a>
+-------------------------------------------------------------------------------------------------------------------------------
 
 Esta opción te permite bloquear el ordenador todas las horas del día, menos aquella franja horaria que tu especifiques para que el ordenador pueda ser usado por un usuario.
 
@@ -18,10 +18,10 @@ Luego debes especificar los rectángulos que quieres que aparezcan en verde, es 
 
 Una vez que termines, haz clic en el botón ***Aplicar***.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/horas_bloquear_uso_del_pc.gif" class="media wikilink2" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:horas_bloquear_uso_del_pc.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/horas_bloquear_uso_del_pc.gif" title="Bloquear ordenador" alt="Bloquear ordenador" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/horas_bloquear_uso_del_pc.gif" class="media" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:horas_bloquear_uso_del_pc.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/horas_bloquear_uso_del_pc.gif" title="Bloquear ordenador" alt="Bloquear ordenador" class="media" width="90" /></a>
 
-Horas del día en las que quiero que el ordenador esté disponible
-----------------------------------------------------------------
+<a href="" id="horas_del_dia_en_las_que_quiero_que_el_ordenador_este_disponible">Horas del día en las que quiero que el ordenador esté disponible</a>
+-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 Esta opción te permite que el ordenador esté disponible durante todo el día, menos menos aquella franja horaria que tu especifiques para bloquearlo y que no pueda ser usado por un usuario.
 
@@ -29,10 +29,10 @@ Tienes que seleccionar en el panel lateral al usuario concreto. Como encontrará
 
 Cuando hayas terminado haces clic en el botón ***Aplicar***.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/horas_pc_disponible.gif" class="media wikilink2" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:horas_pc_disponible.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/horas_pc_disponible.gif" title="Ordenador disponible" alt="Ordenador disponible" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/horas_pc_disponible.gif" class="media" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:horas_pc_disponible.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/horas_pc_disponible.gif" title="Ordenador disponible" alt="Ordenador disponible" class="media" width="90" /></a>
 
-Uso del equipo
---------------
+<a href="" id="uso_del_equipo">Uso del equipo</a>
+-------------------------------------------------
 
 ¿ Pero que pasa si quieres especificar dentro de las horas permitidas para usar el equipo un número de horas determinado?. Te ponemos un ejemplo para que lo entiendas mejor. Imagínate que has configurado el Nanny para que un usuario sólo pueda utilizar el ordenador los fines de semana. Pero además, el ordenador estará disponible para ese usuario sólo por las tardes de 16:00 a 21:00, y dentro de esa franja horaria sólo lo podrá utilizar durante un período de tiempo de tres horas a elegir por el propio usuario (no hace falta que sean tres horas seguidas, serían tres horas en su conjunto haciendo los descansos que quiera).
 
@@ -44,9 +44,9 @@ Y por último, para especificar el período de tres horas dentro del intervalo d
 
 Una vez que hayas terminado pulsa el botón ***Aplicar***.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/uso_del_equipo.gif" class="media wikilink2" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:uso_del_equipo.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/uso_del_equipo.gif" title="Uso del equipo" alt="Uso del equipo" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/uso_del_equipo.gif" class="media" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:uso_del_equipo.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/uso_del_equipo.gif" title="Uso del equipo" alt="Uso del equipo" class="media" width="90" /></a>
 
-Es muy importante que tengas en cuenta que las opciones de bloqueo o disponibilidad que configures en este apartado ***Uso del PC*** afectan al funcionamiento del resto de secciones del Nanny, es decir, ***Navegador web***, ***Cliente de correo*** y ***Mensajería instantánea***. Por ponerte un ejemplo, no podrás permitir que se use la mensajería instantánea un lunes entre las 17:30 y las 19:30 si has especificado en el apartado de ***Uso del PC*** un bloqueo del ordenador desde las 17:30 hasta las 19:30.
+&lt;WRAP round important&gt;Es muy importante que tengas en cuenta que las opciones de bloqueo o disponibilidad que configures en este apartado ***Uso del PC*** afectan al funcionamiento del resto de secciones del Nanny, es decir, ***Navegador web***, ***Cliente de correo*** y ***Mensajería instantánea***. Por ponerte un ejemplo, no podrás permitir que se use la mensajería instantánea un lunes entre las 17:30 y las 19:30 si has especificado en el apartado de ***Uso del PC*** un bloqueo del ordenador desde las 17:30 hasta las 19:30.&lt;/WRAP&gt;
 
 ------------------------------------------------------------------------
 

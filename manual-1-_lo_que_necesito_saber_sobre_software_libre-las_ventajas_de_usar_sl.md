@@ -1,5 +1,5 @@
-La ventajas de usar SL
-======================
+<a href="" id="la_ventajas_de_usar_sl">La ventajas de usar SL</a>
+=================================================================
 
 Entre las principales ventajas que supone el uso del Software Libre:
 

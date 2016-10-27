@@ -1,5 +1,5 @@
-1- Abrir el programa de bases de datos
-======================================
+<a href="" id="abrir_el_programa_de_bases_de_datos">1- Abrir el programa de bases de datos</a>
+==============================================================================================
 
 Como en apartados anteriores, lo primero que vamos a hacer es acceder al programa, así que pincha en el panel superior del escritorio en **Aplicaciones→Oficina→Gestor de bases de datos (OpenOffice.org base)**.
 

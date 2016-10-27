@@ -1,5 +1,5 @@
-9- Guardar y guardar en otros formatos
-======================================
+<a href="" id="guardar_y_guardar_en_otros_formatos">9- Guardar y guardar en otros formatos</a>
+==============================================================================================
 
 Ya has introducido los datos en las tablas, has realizado las operaciones matemáticas que necesitabas, y quizás, hasta has plasmado los resultados en algún tipo de gráfico estadístico. Pues bien, ahora sólo te queda guardar todo el trabajo realizado, aunque ya te lo contábamos en el apartado del procesador de textos, puedes guardar todo lo que has hecho en cualquier momento de la sesión de trabajo, y luego ir guardando paulatinamente todo lo que vayas añadiendo.
 
@@ -15,13 +15,13 @@ Ya te contamos en el apartado del procesador de textos, que Guadalinex te ofrece
 
 También puedes utilizar la opción de guardar el documento en PDF, accediendo a la barra de herramientas y haciendo clic en el botón en el que pone ***PDF***.
 
-No olvides que la extensión de los archivos generados en las hojas de cálculo es .ods para Guadalinex y .xls para Windows.
+&lt;WRAP round important&gt;No olvides que la extensión de los archivos generados en las hojas de cálculo es .ods para Guadalinex y .xls para Windows.&lt;/WRAP&gt;
 
 \*Lee también el apartado que dedicamos al <a href="http://forja.guadalinex.org/webs/guadalinexv7/doku.php?id=manual:9-_que_de_cosas_puedo_hacer:oficina:10-guardar_y_guardar_en_otros_formatos" class="urlextern" title="http://forja.guadalinex.org/webs/guadalinexv7/doku.php?id=manual:9-_que_de_cosas_puedo_hacer:oficina:10-guardar_y_guardar_en_otros_formatos">procesador de textos</a>, ya que explicamos acciones comunes de como guardar archivos.
 
 ------------------------------------------------------------------------
 
-**Anterior**: <a href="./manual-9-_que_de_cosas_puedo_hacer-oficina-9-_guardar_y_guardar_en_otros_formatos" class="wikilink1" title="manual:9-_que_de_cosas_puedo_hacer:oficina:9-_guardar_y_guardar_en_otros_formatos">9 - Guardar y guardar en otros formatos</a>
+**Anterior**: <span class="curid"><a href="./manual-9-_que_de_cosas_puedo_hacer-oficina-9-_guardar_y_guardar_en_otros_formatos" class="wikilink1" title="manual:9-_que_de_cosas_puedo_hacer:oficina:9-_guardar_y_guardar_en_otros_formatos">9 - Guardar y guardar en otros formatos</a></span>
 
 **Siguiente**: <a href="./manual-9-_que_de_cosas_puedo_hacer-oficina-como_hago_presentaciones_en_diapositivas" class="wikilink1" title="manual:9-_que_de_cosas_puedo_hacer:oficina:como_hago_presentaciones_en_diapositivas">¿Cómo hago presentaciones en diapositivas?</a>
 

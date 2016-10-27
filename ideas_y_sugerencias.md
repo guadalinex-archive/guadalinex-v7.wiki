@@ -1,5 +1,5 @@
-Instalador
-----------
+<a href="" id="instalador">Instalador</a>
+-----------------------------------------
 
 Facilitar aún más el particionado
 
@@ -9,15 +9,15 @@ Revisar si Ubuntu ONE se ofrece al usuario en la instalación
 
 Estudiar el instalador en USB <a href="http://www.linuxliveusb.com/" class="uri" class="urlextern" title="http://www.linuxliveusb.com/">http://www.linuxliveusb.com/</a>
 
-Actualizaciones
----------------
+<a href="" id="actualizaciones">Actualizaciones</a>
+---------------------------------------------------
 
 Cuando se instale un nuevo kernel esté seleccionado por defecto “versión responsable del paquete” y no “mantener versión actual”.
 
 Reparar bug de update-manager de Ubuntu para que no aparezca con la siguiente Ubuntu liberada.
 
-Aplicaciones
-------------
+<a href="" id="aplicaciones">Aplicaciones</a>
+---------------------------------------------
 
 Reconocimiento de voz
 
@@ -81,13 +81,13 @@ Ubuntu Tweak <a href="http://ubuntu-tweak.com/" class="uri" class="urlextern" ti
 
 Incluir los paquetes de traducción de fortune \[fortunes-es fortunes-es-off\] para el applet de Pez Wanda (gnome).
 
-Sistema de generación
----------------------
+<a href="" id="sistema_de_generacion">Sistema de generación</a>
+---------------------------------------------------------------
 
 Tests automaticos. Mago
 
-Suplementos
------------
+<a href="" id="suplementos">Suplementos</a>
+-------------------------------------------
 
 Incluir getapixel
 
@@ -95,8 +95,8 @@ En el instalador de suplementos no aparezca por defecto “Aplicaciones mantenid
 
 Incluir GCStar, un gestor de colecciones (libros, videos…)
 
-ArtWork
--------
+<a href="" id="artwork">ArtWork</a>
+-----------------------------------
 
 Comprobar la validez de los splash actuales.
 
@@ -106,17 +106,17 @@ Echar una mirada a sitios con temas novedosos:
 
 <a href="http://www.gubuntu.es/2008/10/14/tunear-ubuntu-como-cambiar-el-aspecto-de-tu-escritorio-en-5-minutos-usando-gnome-art-ng/" class="uri" class="urlextern" title="http://www.gubuntu.es/2008/10/14/tunear-ubuntu-como-cambiar-el-aspecto-de-tu-escritorio-en-5-minutos-usando-gnome-art-ng/">http://www.gubuntu.es/2008/10/14/tunear-ubuntu-como-cambiar-el-aspecto-de-tu-escritorio-en-5-minutos-usando-gnome-art-ng/</a>
 
-Medios
-------
+<a href="" id="medios">Medios</a>
+---------------------------------
 
 Estudiar la distribución por p2p del dvd ya que cuanto mas grande es una descarga más posibilidades hay de fallo cuando bajamos de una sola fuente
 
-Probar distribución Baltix \[<a href="http://baltix.akl.lt/english%5D" class="uri" class="urlextern" title="http://baltix.akl.lt/english]">http://baltix.akl.lt/english]</a>
+Probar distribución Baltix \[<a href="http://baltix.akl.lt/english" class="uri" class="urlextern" title="http://baltix.akl.lt/english">http://baltix.akl.lt/english</a>\]
 
 Estudiar la opción de kernels precompilados para sistemas de más de 4 GB de memoria RAM.
 
-NOTAS DESPUES DEL ECG
----------------------
+<a href="" id="notas_despues_del_ecg">NOTAS DESPUES DEL ECG</a>
+---------------------------------------------------------------
 
 <a href="http://www.laconsolablog.com/2008/11/06/tipografias-con-fontypython-simpleza-administrativa/" class="uri" class="urlextern" title="http://www.laconsolablog.com/2008/11/06/tipografias-con-fontypython-simpleza-administrativa/">http://www.laconsolablog.com/2008/11/06/tipografias-con-fontypython-simpleza-administrativa/</a>
 

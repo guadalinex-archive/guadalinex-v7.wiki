@@ -1,5 +1,5 @@
-Pidgin
-======
+<a href="" id="pidgin">Pidgin</a>
+=================================
 
 Pidgin es la segunda alternativa de <a href="./manual-14-_glosario_de_terminos-de_la_a_a_la_z#m" class="wikilink1" title="manual:14-_glosario_de_terminos:de_la_a_a_la_z">mensajería instantánea</a> que te proponemos en Guadalinex. A diferencia del aMSN, su principal ventaja es que te permite chatear con personas que tengan cuentas de correo que utilizan diferentes protocolos, es decir, no sólo puedes hablar con usuarios de cuentas de correo Hotmail, sino que soporta cualquier tipo de cuenta de correo electrónico, por lo que podrás tener a todos tus contactos agrupados bajo un mismo programa de mensajería instantánea independientemente del tipo de correo electrónico que usen. En esta ventaja radica el hecho de que cada vez su uso esté más extendido.
 

@@ -1,5 +1,5 @@
-Listas de reproducción de películas
-===================================
+<a href="" id="listas_de_reproduccion_de_peliculas">Listas de reproducción de películas</a>
+===========================================================================================
 
 Para poder acceder a tu lista de reproducción y elegir la película que quieres reproducir, tienes que hacer clic en el icono de la lista de reproducción situado en la barra de botones.
 

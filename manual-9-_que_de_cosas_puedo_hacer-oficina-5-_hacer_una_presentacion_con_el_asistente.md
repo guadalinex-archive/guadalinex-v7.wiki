@@ -1,5 +1,5 @@
-5- Hacer una presentación con el asistente
-==========================================
+<a href="" id="hacer_una_presentacion_con_el_asistente">5- Hacer una presentación con el asistente</a>
+======================================================================================================
 
 Como ya te hemos comentado antes el asistente de presentaciones se abre directamente cuando accedes al programa. A través de tres ventanas te va guiando para crear una presentación de manera rápida y fácil. A continuación vamos a explicarte las opciones disponibles a elegir en cada una de esas tres ventanas:
 
@@ -15,7 +15,7 @@ Como ya te hemos comentado antes el asistente de presentaciones se abre directam
 
 -   Abrir una presentación existente: opción que permite abrir una presentación que ya esté hecha anteriormente.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/asistente1.jpg" class="media wikilink2" title="manual:asistente1.jpg"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/asistente1.jpg" title="Asistente de presentaciones" alt="Asistente de presentaciones" class="media" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/asistente1.jpg" class="media" title="manual:asistente1.jpg"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/asistente1.jpg" title="Asistente de presentaciones" alt="Asistente de presentaciones" class="media" /></a>
 
 2ª ventana:
 
@@ -25,7 +25,7 @@ Como ya te hemos comentado antes el asistente de presentaciones se abre directam
 
 -   Medio de presentación: permite elegir entre varios formatos donde plasmar tu presentación, que pueden ser: formato original, a modo de transparencia, en papel, que salga en pantalla, o en diapositivas.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/asistente2.jpg" class="media wikilink2" title="manual:asistente2.jpg"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/asistente2.jpg" title="Asistente de presentaciones" alt="Asistente de presentaciones" class="media" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/asistente2.jpg" class="media" title="manual:asistente2.jpg"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/asistente2.jpg" title="Asistente de presentaciones" alt="Asistente de presentaciones" class="media" /></a>
 
 3ª ventana:
 
@@ -35,7 +35,7 @@ Como ya te hemos comentado antes el asistente de presentaciones se abre directam
 
 -   Tipo de presentación: se refiere concretamente al tiempo que quieres que esté la diapositiva fija antes del cambio a la siguiente y al tiempo que deseas que dure la pausa entre una diapositiva y otra. Si escoges la opción ***Predeterminado*** el programa especificará automáticamente estos datos por ti.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/asistente3.jpg" class="media wikilink2" title="manual:asistente3.jpg"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/asistente3.jpg" title="Asistente de presentaciones" alt="Asistente de presentaciones" class="media" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/asistente3.jpg" class="media" title="manual:asistente3.jpg"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/asistente3.jpg" title="Asistente de presentaciones" alt="Asistente de presentaciones" class="media" /></a>
 
 ------------------------------------------------------------------------
 

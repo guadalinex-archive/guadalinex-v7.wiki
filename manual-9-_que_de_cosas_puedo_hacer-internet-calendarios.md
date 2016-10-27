@@ -1,10 +1,10 @@
-Calendarios
-===========
+<a href="" id="calendarios">Calendarios</a>
+===========================================
 
 Sin duda esta es una de las secciones más innovadoras y prácticas de Evolution, ya que te permite gestionar una agenda personal de lo más completa, llena de citas, tareas, notas, y alertas.
 
-Entorno de trabajo del calendario
----------------------------------
+<a href="" id="entorno_de_trabajo_del_calendario">Entorno de trabajo del calendario</a>
+---------------------------------------------------------------------------------------
 
 Para entrar a este apartado, debes hacer clic en el botón ***Calendarios*** del panel lateral izquierdo de la ventana.
 
@@ -34,8 +34,8 @@ En la ventana que se abre puedes observar que en esta sección el entorno de tra
 
 **Explicación animada**
 
-Citas, tareas y notas
----------------------
+<a href="" id="citas_tareas_y_notas">Citas, tareas y notas</a>
+--------------------------------------------------------------
 
 Aunque las tareas y las notas tienen su propio apartado en el panel lateral de la izquierda de la ventana, te recomendamos que trabajes con tus citas, notas y tareas desde esta sección de calendarios, ya que te permite la posibilidad de ir organizandolas pudiendo mirar las fechas del calendario a la misma vez.
 
@@ -63,7 +63,7 @@ Tu tarea está creada y debería de aparecer en la parte derecha de tu ventana, 
 
 **Explicación animada**
 
-### Modificar y borrar citas y tareas
+### <a href="" id="modificar_y_borrar_citas_y_tareas">Modificar y borrar citas y tareas</a>
 
 Para modificar alguna cita o tarea, tienes que hacer clic con el botón derecho del ratón encima de la cita o tarea que quieres cambiar y escoger la opción ***Abrir*** del menú desplegable. A continuación, te encontrarás dentro de la misma ventana donde la creaste y con posibilidad de modificar esos datos.
 
@@ -73,7 +73,7 @@ En el caso de que quieras borrar citas o tareas, posiciónate con el ratón enci
 
 **Explicación animada**
 
-### Calendario del panel superior del escritorio
+### <a href="" id="calendario_del_panel_superior_del_escritorio">Calendario del panel superior del escritorio</a>
 
 Ahora que ya sabes registrar tus citas y tu tareas pendientes de realizar, quizá te preguntes si cada vez que quieres ver tu calendario con las citas y tareas incluidas, tienes que abrir el Evolution para poder consultar tu agenda.
 
@@ -81,7 +81,7 @@ Como te hemos comentado anteriormente, Evolution interactúa con el calendario d
 
 **Explicación animada**
 
-### Convertir en tarea
+### <a href="" id="convertir_en_tarea">Convertir en tarea</a>
 
 Todas las secciones del panel lateral izquierdo de la ventana principal de Evolution interactuan entre sí para facilitarte las tareas. Es posible que recibas, por ejemplo, un correo de tu jefe en el que te especifica una serie de tareas que debes realizar y entregar en una fecha determinada. Lo más lógico, es que registraras todo ese trabajo que tienes que realizar para tu jefe en la sección de ***Tareas***, pero Evolution te permite pasar directamente ese correo de tu jefe a la sección de ***tareas***.
 
@@ -89,8 +89,8 @@ Para ello, debes colocarte con el ratón encima del correo concreto, hacer clic 
 
 **Explicación animada**
 
-Alertas
--------
+<a href="" id="alertas">Alertas</a>
+-----------------------------------
 
 Aunque los calendarios en Evolution están pensados para que los utilices como agenda personal y apuntes todas tus citas y tareas pendientes para que no se te olviden, seguro que también te gustaría que el programa te avisara de alguna forma antes de una cita. Evolution incorpora un sistema de ***alertas*** que puede avisarte cuando tú quieras, y ese aviso lo realiza a través de ventanas emergentes en tu pantalla que puedes configurar a tu gusto.
 

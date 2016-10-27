@@ -1,5 +1,5 @@
-1- Abrir el programa de presentaciones
-======================================
+<a href="" id="abrir_el_programa_de_presentaciones">1- Abrir el programa de presentaciones</a>
+==============================================================================================
 
 Lo primero de todo es entrar en nuestro programa de presentaciones, para ello accede al menú **Aplicaciones→Oficina→Presentaciones (OpenOffice.org impress)**.
 

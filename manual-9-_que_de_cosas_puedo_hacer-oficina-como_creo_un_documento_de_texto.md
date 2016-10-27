@@ -1,5 +1,5 @@
-¿Cómo creo un documento de texto?
-=================================
+<a href="" id="como_creo_un_documento_de_texto">¿Cómo creo un documento de texto?</a>
+=====================================================================================
 
 Una de las tareas más habituales que realizamos a diario en nuestro ordenador es escribir un documento de texto. Guadalinex te ofrece un programa llamado ***OpenOffice Writer***, aunque de forma general, a este tipo de programas se les conoce como ***Procesador de textos***, y no es más que una hoja en blanco, con diferentes opciones, para poder escribir y poner ese texto a tu gusto.
 
@@ -27,17 +27,17 @@ Una de las tareas más habituales que realizamos a diario en nuestro ordenador e
 
 **—————————————————————————————————————————————————————————————————————————————————————**
 
-Para más información sobre el procesador de textos OpenOffice Writer:
+&lt;WRAP round info&gt;Para más información sobre el procesador de textos OpenOffice Writer:
 
 <a href="http://es.wikipedia.org/wiki/OpenOffice.org_Writer" class="uri" class="urlextern" title="http://es.wikipedia.org/wiki/OpenOffice.org_Writer">http://es.wikipedia.org/wiki/OpenOffice.org_Writer</a>
 
 <a href="http://www.openoffice.org/product/writer.html" class="uri" class="urlextern" title="http://www.openoffice.org/product/writer.html">http://www.openoffice.org/product/writer.html</a>
 
-<a href="http://www.guadalinex.org/mas-programas/descargas/documentos-de-guadalinex/fasciculos/5-Writer_y_Calc.pdf/view" class="uri" class="urlextern" title="http://www.guadalinex.org/mas-programas/descargas/documentos-de-guadalinex/fasciculos/5-Writer_y_Calc.pdf/view">http://www.guadalinex.org/mas-programas/descargas/documentos-de-guadalinex/fasciculos/5-Writer_y_Calc.pdf/view</a>
+<a href="http://www.guadalinex.org/mas-programas/descargas/documentos-de-guadalinex/fasciculos/5-Writer_y_Calc.pdf/view" class="uri" class="urlextern" title="http://www.guadalinex.org/mas-programas/descargas/documentos-de-guadalinex/fasciculos/5-Writer_y_Calc.pdf/view">http://www.guadalinex.org/mas-programas/descargas/documentos-de-guadalinex/fasciculos/5-Writer_y_Calc.pdf/view</a>&lt;/WRAP&gt;
 
 ------------------------------------------------------------------------
 
-**Anterior**: <a href="./manual-8-_como_se_quien_es_el_administrador_del_sistema_y_quienes_son_los_usuarios_-permisos" class="wikilink2" title="manual:8-_como_se_quien_es_el_administrador_del_sistema_y_quienes_son_los_usuarios:permisos">Permisos</a>
+**Anterior**: <a href="./manual-8-_como_se_quien_es_el_administrador_del_sistema_y_quienes_son_los_usuarios_-permisos" class="wikilink1" title="manual:8-_como_se_quien_es_el_administrador_del_sistema_y_quienes_son_los_usuarios_:permisos">Permisos</a>
 
 **Siguiente**: <a href="./manual-9-_que_de_cosas_puedo_hacer-oficina-1-abrir_el_procesador_de_textos" class="wikilink1" title="manual:9-_que_de_cosas_puedo_hacer:oficina:1-abrir_el_procesador_de_textos">1 - Abrir el procesador de textos</a>
 

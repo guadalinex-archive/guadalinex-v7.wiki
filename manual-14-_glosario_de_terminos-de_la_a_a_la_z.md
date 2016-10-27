@@ -1,5 +1,5 @@
-A
-=
+<a href="" id="a">A</a>
+=======================
 
 -   **Accesibilidad**: característica de los programas y sitios web que permiten su uso por personas con limitaciones físicas, psíquicas o sensoriales. Sirva como ejemplo las herramientas de accesibilidad para ciegos que leen en voz alta los menús, botones y textos, o que los presenten en Braile en un dispositivo especial.
 
@@ -95,8 +95,8 @@ Véase también Arranque.
 
 -   **Atajos del teclado**: véase Combinación de teclas.
 
-B
-=
+<a href="" id="b">B</a>
+=======================
 
 -   **Backup**: véase Copia de seguridad.
 
@@ -184,8 +184,8 @@ Véase también ADSL.
 
 -   **Brecha digital**: expresión que hace referencia a las diferencias que hay entre distintos grupos o colectivos según su posibilidad para acceder a las Tecnologías de la Información y la Comunicación, así como, en el caso de que tengan acceso, si pueden hacerlo de forma eficaz, debido a los distintos niveles de alfabetización digital y capacidad tecnológica.
 
-C
-=
+<a href="" id="c">C</a>
+=======================
 
 -   **Cambiar de usuario**: muestra la pantalla de inicio de sesión para que otro usuario introduzca su nombre de usuario y su contraseña y pueda acceder al sistema sin cerrar la sesión de trabajo del usuario anterior.
 
@@ -315,8 +315,8 @@ Véase también Terminal.
 
 -   **Cursor**: pequeña barra vertical que parpadea y que aparece en todos los programas en los que puedes escribir texto, indicando el lugar por donde vas a empezar a escribir.
 
-D
-=
+<a href="" id="d">D</a>
+=======================
 
 -   **Debian**: distribución fundada en 1993 por Ian Murdock. Está abierta a las contribuciones de desarrolladores y usuarios que deseen participar. No tiene fines comerciales y todas sus actividades son sin ánimo de lucro. Es un proyecto con una gran constitución, contrato social y conjunto de directrices que hacen de la distribución una de las más estables y fiables alcanzando altos estándares de calidad.
 
@@ -380,8 +380,8 @@ D
 
 -   **Duplicar**: acción de copiar un elemento dentro del mismo lugar.
 
-E
-=
+<a href="" id="e">E</a>
+=======================
 
 -   **Editor de particiones Gnome**: herramienta utilizada para gestionar todas las particiones del disco duro.
 
@@ -413,8 +413,8 @@ E
 
 -   **Ext3** (Third Extended Filesystem): tercer sistema de archivos utilizado en Linux.
 
-F
-=
+<a href="" id="f">F</a>
+=======================
 
 -   **FAT32** (File Allocation Table): sistema de archivos utilizado en Windows 98, ME y otras versiones.
 
@@ -492,8 +492,8 @@ Véase también Certificado digital.
 
 -   **Fundación de Software Libre**: Fundación creada en 1985 por Richard Stallman para promover y difundir el software libre. Uno de sus objetivos fundamentales es dar cobertura de todo tipo al Proyecto GNU y además, crear licencias de software libre para proteger este tipo de software y que siga siendo libre después de copiarlo, redistribuirlo, modificarlo, etc…
 
-G
-=
+<a href="" id="g">G</a>
+=======================
 
 -   **General Public License de GNU**: Véase Licencia Pública General de GNU.
 
@@ -553,8 +553,8 @@ G
 
 -   **GUI**: véase Command Line Interface.
 
-H
-=
+<a href="" id="h">H</a>
+=======================
 
 -   **Hardware**: conjunto de componentes que integran la parte física y tangible de un ordenador (componentes eléctricos, mecánicos, cables, periféricos, etc…).
 
@@ -582,8 +582,8 @@ H
 
 -   **HyperText Markup Language** (Lenguaje de Marcas de Hipertexto): véase HTML.
 
-I
-=
+<a href="" id="i">I</a>
+=======================
 
 -   **Imagen ISO**: es una copia exacta del contenido del CD o DVD de instalación, que además impide la pérdida de información o la modificación de la estructura original durante la descarga.
 
@@ -627,8 +627,8 @@ I
 
 -   **ISO**: véase Imagen ISO.
 
-K
-=
+<a href="" id="k">K</a>
+=======================
 
 -   **KDE** (K Desktop Environment o Entorno de Escritorio K): es un entorno de escritorio desarrollado en 1996 para sistemas Unix/Linux, y que permite a los usuarios adecuar el sistema a su gusto y necesidades.
 
@@ -640,8 +640,8 @@ K
 
 -   **Knoppix**: Distribución de GNU/Linux basada en Debian desarrollada por Klaus Knopper. Popularizó el concepto de CD live con el propósito de que los usuarios pudieran probar Debian sin tener que instalarlo en el disco duro, y así cambiar la imagen de este sistema operativo que hasta entonces se había creído sólo apto para expertos.
 
-L
-=
+<a href="" id="l">L</a>
+=======================
 
 -   **Lanzador**: son elementos que realizan una tarea específica cuando se abren. En muchas ocasiones están asociados a lo que se denomina *Acceso directo*, es decir, el lanzador está conectado a un programa o carpeta que no está en el escritorio, se encuentra en otra parte del sistema, y cuando se hace clic encima del lanzador se establece un enlace con el programa o carpeta y el lanzador lo abre.
 
@@ -713,8 +713,8 @@ L
 
 -   **Lliurex**: distribución promovida por la Consellería de Educación de la Comunidad Valenciana para impulsar el proceso de modernización tecnológico dentro del sistema educativo, buscando ofrecer a los alumnos una formación adaptada a la nueva sociedad de la información.
 
-M
-=
+<a href="" id="m">M</a>
+=======================
 
 -   **Mandriva Linux**: Distribución GNU/Linux que nace en Julio de 1998 tras la fusión de la distribución francesa Mandrake Linux y la brasileña Conectiva Linux. Está enfocada a usuarios principiantes que se están introduciendo en el mundo del software libre.
 
@@ -838,8 +838,8 @@ Véase también Multimedia.
 
 -   **Multiusuario** : Hace referencia al hecho de que varias personas puedan usar un mismo ordenador de forma independiente y sin que se entrecrucen las tareas realizadas por dichos usuarios.
 
-N
-=
+<a href="" id="n">N</a>
+=======================
 
 -   **Nautilus**:el administrador de archivos de Guadalinex, es la ventana que permite que puedas utilizar todos los elementos del tipo archivos, carpetas, programas,etc….
 
@@ -859,8 +859,8 @@ N
 
 -   **Núcleo o Kernel**: es el corazón de un sistema operativo, el software responsable de facilitar a los distintos programas acceso seguro al hardware, es decir, se encarga de gestionar los recursos. El núcleo también se encarga de decidir qué programa podrá hacer uso de un dispositivo de hardware y durante cuánto tiempo, ya que el acceso al hardware es limitado.
 
-O
-=
+<a href="" id="o">O</a>
+=======================
 
 -   **Open Source**: véase Software de Código Abierto.
 
@@ -872,8 +872,8 @@ O
 
 -   **OSI**: véase Open Source Initiative.
 
-P
-=
+<a href="" id="p">P</a>
+=======================
 
 -   **Paginador o selector**: representa una aplicación encargada de mostrar al usuario las diferentes áreas de trabajo disponibles así como las que está utilizando.
 
@@ -1059,8 +1059,8 @@ Véase también Memoria USB.
 
 -   **P2P**: véase Red peer-to-peer.
 
-R
-=
+<a href="" id="r">R</a>
+=======================
 
 -   **RAM**: véase Random Access Memory.
 
@@ -1104,8 +1104,8 @@ Véase también MP3.
 
 -   **Router**: aparato electrónico cuya misión es recibir la señal de la línea que se ha contratado con el proveedor. Se encarga de enviar y recibir los datos, y además reparte la señal de forma organizada, es decir, distribuye la parte que va para el teléfono y la parte que va para la conexión a Internet, para que así se puedan usar las dos cosas al mismo tiempo.
 
-S
-=
+<a href="" id="s">S</a>
+=======================
 
 -   **Salvapantallas**:es una imagen que aparece en tu pantalla cuando el equipo no se está usando durante un período de tiempo. Se empezó a usar para que no permaneciera la misma imagen durante mucho tiempo en pantalla y acabara dañando el monitor.
 
@@ -1201,8 +1201,8 @@ S
 
 -   **Synaptic**: véase Gestor de paquetes Synaptic.
 
-T
-=
+<a href="" id="t">T</a>
+=======================
 
 -   **Tarjeta de red**: elemento imprescindible para montar una red. Permite a diferentes aparatos conectados comunicarse entre sí, así como que varios equipos puedan compartir dispositivos ( disco duro, impresoras, CD-ROM, etc…). La tarjeta de red más utilizada es la de tipo Ethernet.
 
@@ -1214,8 +1214,8 @@ T
 
 -   **Tipografía**: hace referencia al tipo, tamaño y estilo de la letra. También se la denomina con el término *Fuente*.
 
-U
-=
+<a href="" id="u">U</a>
+=======================
 
 -   **Ubuntu**: Nace en Abril del 2004 como una distribución GNU/Linux basada en Debian y con un sistema operativo muy enfocado a ordenadores de escritorio. Su objetivo principal se centra en la facilidad de uso, la libertad de uso, los lanzamientos regulares cada seis meses y la facilidad de instalación. Es la distribución en la que está basada Guadalinex.
 
@@ -1235,8 +1235,8 @@ U
 
 -   **Usuario sin privilegios**: perfil de usuario que solo permite trabajar en el escritorio con privilegios muy restringidos.
 
-V
-=
+<a href="" id="v">V</a>
+=======================
 
 -   **Ventanas**: elementos a modo de hoja de papel que se abren dentro de un entorno visual o gráfico para establecer la comunicación entre el sistema y el usuario.
 
@@ -1256,8 +1256,8 @@ V
 
 -   **Vínculo**: véase hiperenlace.
 
-W
-=
+<a href="" id="w">W</a>
+=======================
 
 -   **Weblog**: véase Blog.
 
@@ -1269,8 +1269,8 @@ W
 
 -   **Wireless**: véase Conexión inalámbrica.
 
-X
-=
+<a href="" id="x">X</a>
+=======================
 
 -   **XML**: véase Extensible Markup Language.
 

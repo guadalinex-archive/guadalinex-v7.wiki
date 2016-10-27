@@ -1,5 +1,5 @@
-¿Cómo retoco mis fotos?.
-========================
+<a href="" id="como_retoco_mis_fotos">¿Cómo retoco mis fotos?.</a>
+==================================================================
 
 Gimp es una programa libre que te permite manipular y retocar tus fotos o imágenes. Se le considera un programa muy completo y potente dentro de los que realizan retoques fotográficos ya que aporta muchas funcionalidades, como poder crear botones y cabeceras para tus páginas web, animaciones, y además soporta numerosos formatos de archivos.
 
@@ -17,7 +17,7 @@ Para acceder a esta herramienta, colócate con el ratón en el panel superior de
 
 <!-- -->
 
--   <a href="./manual-9-_que_de_cosas_puedo_hacer-graficos-como_trabajar_con_capas" class="wikilink1" title="manual:9-_que_de_cosas_puedo_hacer:graficos:como_trabajar_con_capas">¿Cómo trabajar con capas</a>
+-   <a href="./manual-9-_que_de_cosas_puedo_hacer-graficos-como_trabajar_con_capas" class="wikilink1" title="manual:9-_que_de_cosas_puedo_hacer:graficos:como_trabajar_con_capas">¿Cómo trabajar con capas?.</a>
 
 <!-- -->
 

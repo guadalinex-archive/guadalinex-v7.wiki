@@ -1,5 +1,5 @@
-De Alpha a Beta
-===============
+<a href="" id="de_alpha_a_beta">De Alpha a Beta</a>
+===================================================
 
 \* ¿Dejamos ubuntu software Center o volvemos a *añadir o quitar*. En caso de dejar USC hacemos branding?
 

@@ -1,5 +1,5 @@
-Evaluación de Xzoom
--------------------
+<a href="" id="evaluacion_de_xzoom">Evaluación de Xzoom</a>
+-----------------------------------------------------------
 
 19/Marzo/2010
 

@@ -1,11 +1,11 @@
-Muchos archivos o ficheros
-==========================
+<a href="" id="muchos_archivos_o_ficheros">Muchos archivos o ficheros</a>
+=========================================================================
 
 Los archivos o ficheros deben ser creados y guardados por un programa específico, por ejemplo, el <a href="./manual-14-_glosario_de_terminos-de_la_a_a_la_z#p" class="wikilink1" title="manual:14-_glosario_de_terminos:de_la_a_a_la_z">procesador de textos</a> genera y almacena archivos de texto.
 
 A cada archivo debes darle un nombre específico y único que lo diferencie de los demás, como si fuera el DNI de una persona, ya que el sistema no te va a permitir que haya dos archivos con el mismo nombre en el mismo lugar de almacenamiento.
 
-De hecho, debes tener cuidado, porque si insistes en crear un archivo con el mismo nombre de otro que ya existe puede que el sistema sustituya el segundo que has creado por el primero, perdiendo así información.
+&lt;WRAP round important&gt;De hecho, debes tener cuidado, porque si insistes en crear un archivo con el mismo nombre de otro que ya existe puede que el sistema sustituya el segundo que has creado por el primero, perdiendo así información.&lt;/WRAP&gt;
 
 A la hora de nombrar los archivos, ten en cuenta que en Guadalinex se distingue entre mayúsculas y minúsculas, por lo que dos archivos que se llamen *Facturas* y *facturas* el sistema los interpreta como dos archivos distintos.
 

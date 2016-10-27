@@ -1,9 +1,9 @@
-1- Abro el programa de presentaciones
-=====================================
+<a href="" id="abro_el_programa_de_presentaciones">1- Abro el programa de presentaciones</a>
+============================================================================================
 
 Lo primero de todo es entrar en nuestro programa de presentaciones, para ello accede al menú **Aplicaciones→Oficina→Presentaciones (OpenOffice.org impress)**.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/abrir_impress.gif" class="media wikilink2" title="manual:10-_en_la_oficina_con_guadalinex:abrir_impress.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/abrir_impress.gif" title="Abrir Impress" alt="Abrir Impress" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/abrir_impress.gif" class="media" title="manual:10-_en_la_oficina_con_guadalinex:abrir_impress.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/abrir_impress.gif" title="Abrir Impress" alt="Abrir Impress" class="media" width="90" /></a>
 
 ------------------------------------------------------------------------
 

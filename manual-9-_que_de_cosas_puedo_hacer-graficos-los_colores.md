@@ -1,5 +1,5 @@
-Los colores
-===========
+<a href="" id="los_colores">Los colores</a>
+===========================================
 
 El menú ***Colores*** de la barra de menús ofrece muchas posibilidades de jugar con los retoques de tus fotos.
 

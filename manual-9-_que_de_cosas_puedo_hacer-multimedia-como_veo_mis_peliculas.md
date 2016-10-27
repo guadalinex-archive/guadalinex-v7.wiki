@@ -1,5 +1,5 @@
-¿Cómo veo mis películas?.
-=========================
+<a href="" id="como_veo_mis_peliculas">¿Cómo veo mis películas?.</a>
+====================================================================
 
 En Guadalinex V.7 además de ofrecerte programas de ocio para poder clasificar y manejar tu música y tus fotos, también te ofrecemos la posibilidad de poder ver tus películas sin necesidad de utilizar un reproductor de DVD tradicional conectado a tu televisor, puedes visualizarlas en tu ordenador.
 
@@ -23,15 +23,15 @@ Para entrar a nuestro reproductor de vídeo VLC, debes hacer clic en el panel su
 
 **————————————————————————————**
 
-Para más información sobre el reproductor multimedia VLC:
+&lt;WRAP round info&gt;Para más información sobre el reproductor multimedia VLC:
 
 <a href="http://es.wikipedia.org/wiki/VLC_media_player" class="uri" class="urlextern" title="http://es.wikipedia.org/wiki/VLC_media_player">http://es.wikipedia.org/wiki/VLC_media_player</a>
 
-<a href="http://www.videolan.org/vlc/" class="uri" class="urlextern" title="http://www.videolan.org/vlc/">http://www.videolan.org/vlc/</a>
+<a href="http://www.videolan.org/vlc/" class="uri" class="urlextern" title="http://www.videolan.org/vlc/">http://www.videolan.org/vlc/</a>&lt;/WRAP&gt;
 
 ------------------------------------------------------------------------
 
-**Anterior**: <a href="./manual-9-_que_de_cosas_puedo_hacer-multimedia-como_veo_mis_peliculas" class="wikilink1" title="manual:9-_que_de_cosas_puedo_hacer:multimedia:como_veo_mis_peliculas">¿Cómo veo mis películas?</a>
+**Anterior**: <span class="curid"><a href="./manual-9-_que_de_cosas_puedo_hacer-multimedia-como_veo_mis_peliculas" class="wikilink1" title="manual:9-_que_de_cosas_puedo_hacer:multimedia:como_veo_mis_peliculas">¿Cómo veo mis películas?</a></span>
 
 **Siguiente**: <a href="./manual-9-_que_de_cosas_puedo_hacer-multimedia-insertar_dvd" class="wikilink1" title="manual:9-_que_de_cosas_puedo_hacer:multimedia:insertar_dvd">Insertar DVD</a>
 

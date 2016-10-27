@@ -1,5 +1,5 @@
-Evaluación de Gnome-mag
------------------------
+<a href="" id="evaluacion_de_gnome-mag">Evaluación de Gnome-mag</a>
+-------------------------------------------------------------------
 
 06/Abril/2010
 

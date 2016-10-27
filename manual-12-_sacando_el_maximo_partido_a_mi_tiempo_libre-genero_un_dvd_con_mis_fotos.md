@@ -1,5 +1,5 @@
-Genero un DVD con mis fotos
-===========================
+<a href="" id="genero_un_dvd_con_mis_fotos">Genero un DVD con mis fotos</a>
+===========================================================================
 
 En este punto ya debes de haber añadido las fotos al programa, las has pasado al formato de diapositivas o presentaciones, has especificado las características de las diapositivas (duración, transición, texto, sonido…), y ya está todo listo para generar tu DVD con tu colección de fotos dentro.
 

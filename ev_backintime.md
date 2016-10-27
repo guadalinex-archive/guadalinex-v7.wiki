@@ -1,10 +1,10 @@
-### Back In Time
+### <a href="" id="back_in_time">Back In Time</a>
 
 Versión: Backintime-gnome 0.9.26-3
 
 Orígen: repositorios Ubuntu Idioma: Español
 
-#### Descripción de la aplicación
+#### <a href="" id="descripcion_de_la_aplicacion">Descripción de la aplicación</a>
 
 Es la aplicación incluida en Guadalinex V6 con la cual sólo cambia el aspecto de la interfaz gráfica en los botones (ya no tienen texto). Por lo demás no hay mas cambios. **Características:**
 
@@ -12,9 +12,9 @@ Es la aplicación incluida en Guadalinex V6 con la cual sólo cambia el aspecto 
 
 -   
 
-#### Ventajas VS Inconvenientes
+#### <a href="" id="ventajas_vs_inconvenientes">Ventajas VS Inconvenientes</a>
 
-##### Ventajas
+##### <a href="" id="ventajas">Ventajas</a>
 
 -   *Gran rapidez para realizar las copias*
 
@@ -26,7 +26,7 @@ Es la aplicación incluida en Guadalinex V6 con la cual sólo cambia el aspecto 
 
 -   Usa rsync para ir aumentando la copia
 
-##### Inconvenientes
+##### <a href="" id="inconvenientes">Inconvenientes</a>
 
 -   *Gran dificultad para restaurar copias*
 

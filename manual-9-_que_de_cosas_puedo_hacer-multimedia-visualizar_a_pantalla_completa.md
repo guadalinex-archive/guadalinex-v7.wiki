@@ -1,5 +1,5 @@
-Visualizar a pantalla completa
-==============================
+<a href="" id="visualizar_a_pantalla_completa">Visualizar a pantalla completa</a>
+=================================================================================
 
 La ventana de reproducción de tu película te ofrece la imagen a tamaño un poco pequeño. Sin duda alguna la mejor manera de visualizar tus películas es en modo de pantalla completa. Para elegir esta opción te proponemos tres formas posibles:
 

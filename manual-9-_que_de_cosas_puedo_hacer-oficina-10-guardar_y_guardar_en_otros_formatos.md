@@ -1,5 +1,5 @@
-10-Guardar y guardar en otros formatos
-======================================
+<a href="" id="guardar_y_guardar_en_otros_formatos">10-Guardar y guardar en otros formatos</a>
+==============================================================================================
 
 Ya has escrito tu documento, le has dado formato como te hemos enseñado, cambiando el tipo de letra, el tamaño, el estilo, alineando el texto, modificando también los párrafos, e insertando tus imágenes y los enlaces correspondientes, ahora sólo te queda guardarlo para no perder todo el trabajo hecho. Aunque, en realidad, puedes guardar tu documento en el momento que prefieras de tu sesión de trabajo, y después, ir guardando todo lo que vas añadiendo.
 

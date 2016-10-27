@@ -1,9 +1,9 @@
-8- Elaboro datos estadísticos con diagramas
-===========================================
+<a href="" id="elaboro_datos_estadisticos_con_diagramas">8- Elaboro datos estadísticos con diagramas</a>
+========================================================================================================
 
 En tu hoja de cálculo, los diagramas hacen referencia a los gráficos estadísticos que se utilizan para representar los datos contenidos en las celdas de tu tabla. El programa te ofrece varios tipos de gráficos a elegir, de columnas, barras, líneas, círculo, etc…
 
-Lo primero que tienes que hacer es seleccionar aquellas celdas cuyos datos quieres que se reflejen en el gráfico, y después, haces clic en el botón del asistente de gráficos que está situado en la barra de herramientas, ese que tiene un dibujo a modo de gráfico circular, el de los quesitos <a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/boton_graficos.jpg" class="media wikilink2" title="manual:boton_graficos.jpg"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/boton_graficos.jpg" class="media" /></a>. La ventaja de que uses un asistente es que él te irá guiando en el proceso, tú sólo tienes que ir marcando las opciones que se acerquen más al tipo de gráfico que deseas crear, y además, el asistente te va mostrando una visión previa de como quedaría el gráfico con las opciones que vas seleccionando. Estas opciones se corresponden con:
+Lo primero que tienes que hacer es seleccionar aquellas celdas cuyos datos quieres que se reflejen en el gráfico, y después, haces clic en el botón del asistente de gráficos que está situado en la barra de herramientas, ese que tiene un dibujo a modo de gráfico circular, el de los quesitos <a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/boton_graficos.jpg" class="media" title="manual:boton_graficos.jpg"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/boton_graficos.jpg" class="media" /></a>. La ventaja de que uses un asistente es que él te irá guiando en el proceso, tú sólo tienes que ir marcando las opciones que se acerquen más al tipo de gráfico que deseas crear, y además, el asistente te va mostrando una visión previa de como quedaría el gráfico con las opciones que vas seleccionando. Estas opciones se corresponden con:
 
 -   **Tipo de gráfico**: de columnas, barras, líneas, círculos, etc…
 
@@ -19,7 +19,7 @@ Lo primero que tienes que hacer es seleccionar aquellas celdas cuyos datos quier
 
 -   **Elementos de gráficos**: permite poner un título y subtítulo al gráfico, elegir en qué lugar quieres que aparezcan las leyendas, si quieres que aparezcan las cuadrículas de la tabla.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/diagrama.gif" class="media wikilink2" title="manual:10-_en_la_oficina_con_guadalinex:diagrama.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/diagrama.gif" title="Diagrama" alt="Diagrama" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/diagrama.gif" class="media" title="manual:10-_en_la_oficina_con_guadalinex:diagrama.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/diagrama.gif" title="Diagrama" alt="Diagrama" class="media" width="90" /></a>
 
 ------------------------------------------------------------------------
 

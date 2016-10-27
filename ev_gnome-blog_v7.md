@@ -1,5 +1,5 @@
-Evaluación de Gnome-blog
-------------------------
+<a href="" id="evaluacion_de_gnome-blog">Evaluación de Gnome-blog</a>
+---------------------------------------------------------------------
 
 23/Marzo/2010
 

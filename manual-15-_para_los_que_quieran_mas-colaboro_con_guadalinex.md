@@ -1,5 +1,5 @@
-Colaboro con Guadalinex
-=======================
+<a href="" id="colaboro_con_guadalinex">Colaboro con Guadalinex</a>
+===================================================================
 
 En el entorno de Guadalinex colaboran muchos grupos o colectivos de diversa índole. Desde organismos, instituciones, entidades, empresas públicas y privadas, la Junta de Andalucía, pasando por desarrolladores de Debian, Ubuntu, GNU/lINUX, y por supuesto, vosotros, los usuarios de a pie, los que con vuestras sugerencias y aportaciones de todo tipo en nuestro foro habéis hecho que la comunidad de Guadalinex tenga sentido.
 
@@ -25,7 +25,7 @@ Puedes aportar experiencia y conocimiento en campos como:
 
 -   **Mirrors**: Si tienes una buena infraestructura técnica como para ser mirror contacta con nosotros y estaremos encantados de añadirte a nuestra lista de sitios de descarga.
 
-Para más información sobre cómo colaborar con Guadalinex: <a href="http://www.guadalinex.org/guadapedia/index.php/Colaboraciones" class="uri" class="urlextern" title="http://www.guadalinex.org/guadapedia/index.php/Colaboraciones">http://www.guadalinex.org/guadapedia/index.php/Colaboraciones</a>
+&lt;WRAP round info&gt;Para más información sobre cómo colaborar con Guadalinex: <a href="http://www.guadalinex.org/guadapedia/index.php/Colaboraciones" class="uri" class="urlextern" title="http://www.guadalinex.org/guadapedia/index.php/Colaboraciones">http://www.guadalinex.org/guadapedia/index.php/Colaboraciones</a>&lt;/WRAP&gt;
 
 ------------------------------------------------------------------------
 

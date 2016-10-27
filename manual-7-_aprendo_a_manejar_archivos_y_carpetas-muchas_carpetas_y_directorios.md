@@ -1,5 +1,5 @@
-Muchas carpetas y directorios
-=============================
+<a href="" id="muchas_carpetas_y_directorios">Muchas carpetas y directorios</a>
+===============================================================================
 
 Guadalinex, como la mayoría de los sistemas operativos, organiza su sistema de archivos en una estructura de árbol. El directorio raíz, que se representa con el símbolo de la barra inclinada / , es el directorio padre, el primer directorio del sistema, ese directorio del que cuelgan otros archivos, directorios o subdirectorios, de los cuales colgarán otros archivos o directorios, y así sucesivamente simulando un árbol donde el directorio raíz es el tronco y los demás directorios componen las ramas.
 
@@ -9,7 +9,7 @@ Después del directorio raíz, el siguiente en la jerarquía podría ser el dire
 
 Puedes visualizar tus carpetas en la ***Barra de lugar*** de Nautilus en forma de botones pero también en modo de ruta que especifica las carpetas que has ido abriendo hasta llegar a la actual en la que te encuentras. Esa ruta se representa con el nombre de las carpetas o directorios separados por una barra inclinada /, en realidad, te informa del camino que has seguido dentro del árbol para llegar hasta ahí. Si quieres ver la ruta que has seguido a través de los diferentes directorios y carpetas para llegar al elemento que tienes abierto puedes verla dentro de la ventana de Nautilus, haciendo clic en el menú **Ir→Lugar**.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/7-_aprendo_a_manejar_archivos_y_carpetas/ruta_de_directorios.gif" class="media wikilink2" title="manual:7-_aprendo_a_manejar_archivos_y_carpetas:ruta_de_directorios.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/7-_aprendo_a_manejar_archivos_y_carpetas/ruta_de_directorios.gif" title="Ruta de directorios" alt="Ruta de directorios" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/7-_aprendo_a_manejar_archivos_y_carpetas/ruta_de_directorios.gif" class="media" title="manual:7-_aprendo_a_manejar_archivos_y_carpetas:ruta_de_directorios.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/7-_aprendo_a_manejar_archivos_y_carpetas/ruta_de_directorios.gif" title="Ruta de directorios" alt="Ruta de directorios" class="media" width="90" /></a>
 
 A modo de ejemplo, si estas trabajando dentro de una carpeta que se llama *Facturas* y que está colocada en tu carpeta personal, la ruta de acceso que visualiza tu ordenador para llegar hasta ahí sería : /home/usuario del sistema/facturas.
 

@@ -1,15 +1,15 @@
-Evaluación de aplicaciones para redes sociales y blogs
-------------------------------------------------------
+<a href="" id="evaluacion_de_aplicaciones_para_redes_sociales_y_blogs">Evaluación de aplicaciones para redes sociales y blogs</a>
+---------------------------------------------------------------------------------------------------------------------------------
 
 23/Marzo/2010
 
-### APLICACIONES EVALUADAS
+### <a href="" id="aplicaciones_evaluadas">APLICACIONES EVALUADAS</a>
 
 <a href="./ev_gnome-blog_v7" class="wikilink1" title="ev_gnome-blog_v7">gnome-blog</a>
 
 <a href="./ev_gwibber_v7" class="wikilink1" title="ev_gwibber_v7">gwibber</a>
 
-### CONCLUSIONES
+### <a href="" id="conclusiones">CONCLUSIONES</a>
 
 -   Las aplicaciones realizan funciones diferentes.
 

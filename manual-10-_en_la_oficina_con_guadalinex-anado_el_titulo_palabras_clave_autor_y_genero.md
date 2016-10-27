@@ -1,5 +1,5 @@
-Añado el título, palabras clave, autor y género
-===============================================
+<a href="" id="anado_el_titulo_palabras_clave_autor_y_genero">Añado el título, palabras clave, autor y género</a>
+=================================================================================================================
 
 Este apartado te permite aplicar a tu documento etiquetas para clasificarlo e identificar mejor su contenido. Es muy práctico cuando se tienen almacenados una gran cantidad de archivos en formato PDF, ya que evita que tengas que andar abriendo páginas del PDF para buscar esta información.
 
@@ -7,7 +7,7 @@ Para etiquetar tu documento tienes que hacer clic en el tercer icono de la barra
 
 Una vez que termines de rellenar todas las etiquetas haz clic en el botón ***Cerrar*** y tus datos quedarán guardados.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/etiquetas_documento.gif" class="media wikilink2" title="manual:10-_en_la_oficina_con_guadalinex:etiquetas_documento.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/etiquetas_documento.gif" title="Etiquetar documento" alt="Etiquetar documento" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/etiquetas_documento.gif" class="media" title="manual:10-_en_la_oficina_con_guadalinex:etiquetas_documento.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/etiquetas_documento.gif" title="Etiquetar documento" alt="Etiquetar documento" class="media" width="90" /></a>
 
 ------------------------------------------------------------------------
 

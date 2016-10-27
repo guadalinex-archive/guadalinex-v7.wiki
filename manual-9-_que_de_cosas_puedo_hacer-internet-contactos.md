@@ -1,8 +1,8 @@
-Contactos
-=========
+<a href="" id="contactos">Contactos</a>
+=======================================
 
-Añadir contactos
-----------------
+<a href="" id="anadir_contactos">Añadir contactos</a>
+-----------------------------------------------------
 
 Te aconsejamos que vayas añadiendo tus contactos cuanto antes para poder acceder a todas las tareas y acciones que te permite realizar Evolution con tu lista de contactos.
 
@@ -30,8 +30,8 @@ Para modificar una categoría creada por ti, marca la casilla de verificación d
 
 **-Notas**: espacio para anotar cualquier información.
 
-Modificar y borrar contactos
-----------------------------
+<a href="" id="modificar_y_borrar_contactos">Modificar y borrar contactos</a>
+-----------------------------------------------------------------------------
 
 Entra en este apartado de ***Contactos***, y si lo que quieres es modificar datos de ese contacto, haz doble clic encima del contacto y accederás a las pestañas que contienen toda la información pudiendo realizar los cambios que quieras.
 

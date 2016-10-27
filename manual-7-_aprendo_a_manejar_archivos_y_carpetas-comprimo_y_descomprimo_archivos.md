@@ -1,5 +1,5 @@
-Comprimo y descomprimo archivos
-===============================
+<a href="" id="comprimo_y_descomprimo_archivos">Comprimo y descomprimo archivos</a>
+===================================================================================
 
 Antes de hablarte de cómo se lleva a cabo la comprensión y descompresión de archivos, nos gustaría aclararte la diferencia que hay entre ***Archivos comprimidos*** y ***Archivos empaquetados***, ya que no es lo mismo y además hay programas que hacen una cosa, u otra, o las dos.
 

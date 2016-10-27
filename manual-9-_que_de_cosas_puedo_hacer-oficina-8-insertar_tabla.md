@@ -1,5 +1,5 @@
-Insertar tabla
-==============
+<a href="" id="insertar_tabla">Insertar tabla</a>
+=================================================
 
 A veces te dispones a crear un documento, carta, informe, escrito, etc… y el contenido o los datos que vas a reflejar en el mismo estarían mejor estructurados en un formato de tabla que te permita ordenar y clasificar toda esa información de forma más detallada.
 

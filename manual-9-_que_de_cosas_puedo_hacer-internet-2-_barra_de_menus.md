@@ -1,5 +1,5 @@
-2- Barra de menús
-=================
+<a href="" id="barra_de_menus">2- Barra de menús</a>
+====================================================
 
 Espacio situado debajo de la barra de título. Contiene una serie de opciones a elegir por el usuario para realizar determinadas tareas en el entorno de las páginas web que visites. Estas opciones se recogen a modo de 7 menús desplegables que vamos a resumirte a continuación:
 
@@ -27,7 +27,7 @@ Espacio situado debajo de la barra de título. Contiene una serie de opciones a 
 
 -   Marcadores: antes de nada, por si no sabes lo que son los marcadores te contaremos que este menú ofrece la posibilidad de guardar y gestionar aquellas páginas web que consultes más a menudo, de esta forma, no tienes que andar copiando y pegando la dirección de la página una y otra vez cada vez que quieres consultarla, con los marcadores accedes directamente.
 
-Si escuchas hablar del menú ***Favoritos*** es lo mismo que lo que nosotros en Guadalinex llamamos ***Marcadores*** y también hace alusión a las páginas web que visitas con más frecuencia.
+&lt;WRAP round important&gt;Si escuchas hablar del menú ***Favoritos*** es lo mismo que lo que nosotros en Guadalinex llamamos ***Marcadores*** y también hace alusión a las páginas web que visitas con más frecuencia.&lt;/WRAP&gt;
 
 Para guardar una dirección de una página web en marcadores y tenerla a mano siempre que quieras, empieza a navegar, y cuando encuentres algún sitio web que te interese especialmente ve a la barra de menús y haz clic en **Marcadores→Añadir esta página a marcadores** y una vez que has guardado la dirección de la página ya sólo tienes que acceder al menú ***Marcadores*** cada vez que quieras consultarla.
 

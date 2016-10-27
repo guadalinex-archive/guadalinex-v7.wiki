@@ -1,5 +1,5 @@
-Proyecto de vídeo
-=================
+<a href="" id="proyecto_de_video">Proyecto de vídeo</a>
+=======================================================
 
 Esta opción se usa para que puedas crear DVDs de vídeo, por ejemplo, para pasar las películas que te has bajado de Internet a un disco de DVD.
 

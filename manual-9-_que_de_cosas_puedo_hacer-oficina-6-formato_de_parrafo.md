@@ -1,5 +1,5 @@
-6-Formato de párrafo
-====================
+<a href="" id="formato_de_parrafo">6-Formato de párrafo</a>
+===========================================================
 
 Para que puedas modificar cualquier cosa que no te guste de los párrafos de tu texto, solo tienes que acceder al menú ***Formato*** de la barra de menús y seguir haciendo clic en la opción ***Párrafo***.
 

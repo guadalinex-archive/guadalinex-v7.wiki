@@ -1,4 +1,4 @@
-### Pruebas que debe pasar la actualización.
+### <a href="" id="pruebas_que_debe_pasar_la_actualizacion">Pruebas que debe pasar la actualización.</a>
 
 Comprobar:
 

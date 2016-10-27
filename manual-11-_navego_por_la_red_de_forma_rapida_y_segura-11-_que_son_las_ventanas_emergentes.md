@@ -1,5 +1,5 @@
-11- ¿Qué son las ventanas emergentes?
-=====================================
+<a href="" id="que_son_las_ventanas_emergentes">11- ¿Qué son las ventanas emergentes?</a>
+=========================================================================================
 
 Seguro que muchas veces has estado navegando por Internet tranquilamente y de repente y sin hacer clic en ningún sitio ha surgido una ventana encima de la de tu navegador, que suele incluir algún mensaje publicitario y que tienes que terminar cerrando porque no te deja ver lo que estabas haciendo. Pues estas ventanitas tan molestas que se abren solas es lo que llaman ***Ventanas emergentes***.
 
@@ -9,9 +9,9 @@ Para ello accede a la barra de menús y haces clic en **Editar→Preferencias→
 
 También puedes hacer excepciones y especificar aquella dirección web en la que se permite abrir ventanas emergentes cuando están bloqueadas.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/ventanas_emergentes.gif" class="media wikilink2" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:ventanas_emergentes.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/ventanas_emergentes.gif" title="Ventanas emergentes" alt="Ventanas emergentes" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/ventanas_emergentes.gif" class="media" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:ventanas_emergentes.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/ventanas_emergentes.gif" title="Ventanas emergentes" alt="Ventanas emergentes" class="media" width="90" /></a>
 
-También puedes encontrarte las ventanas emergentes bajo el nombre en inglés de ***Pop-ups***.
+&lt;WRAP round info&gt;También puedes encontrarte las ventanas emergentes bajo el nombre en inglés de ***Pop-ups***.&lt;/WRAP&gt;
 
 —
 

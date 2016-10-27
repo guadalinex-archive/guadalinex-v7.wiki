@@ -1,5 +1,5 @@
-Abro un programa automáticamente con el inicio de sesión
-========================================================
+<a href="" id="abro_un_programa_automaticamente_con_el_inicio_de_sesion">Abro un programa automáticamente con el inicio de sesión</a>
+=====================================================================================================================================
 
 Normalmente hay programas o aplicaciones que usas a diario y que además los mantienes abiertos mientras dura tu sesión (<a href="./manual-14-_glosario_de_terminos-de_la_a_a_la_z#n" class="wikilink1" title="manual:14-_glosario_de_terminos:de_la_a_a_la_z">navegador Firefox</a>, correo electrónico, <a href="./manual-14-_glosario_de_terminos-de_la_a_a_la_z#m" class="wikilink1" title="manual:14-_glosario_de_terminos:de_la_a_a_la_z">mensajería instantánea</a>, Evolution, etc…). Cada vez que enciendes tu ordenador debes entrar uno por uno en dichos programas, por eso vamos a enseñarte una opción para que cuando arranque tu equipo dichos programas o aplicaciones se abran automáticamente sin que tengas que abrirlos manualmente en cada sesión. Como ves, es una opción muy práctica que te ahorra tiempo y que además evita despistes y olvidos.
 
@@ -19,7 +19,7 @@ Pero si no sabes cual es ese <a href="./manual-14-_glosario_de_terminos-de_la_a_
 
 -   Para finalizar, haz clic en el botón ***Añadir*** de la ventana ***Añadir programa al inicio***.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/aplicacion_al_inicio.gif" class="media wikilink2" title="manual:5-_personalizo_el_sistema_a_mi_gusto:aplicacion_al_inicio.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/aplicacion_al_inicio.gif" title="Aplicación al inicio" alt="Aplicación al inicio" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/aplicacion_al_inicio.gif" class="media" title="manual:5-_personalizo_el_sistema_a_mi_gusto:aplicacion_al_inicio.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/aplicacion_al_inicio.gif" title="Aplicación al inicio" alt="Aplicación al inicio" class="media" width="90" /></a>
 
 ------------------------------------------------------------------------
 

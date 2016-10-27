@@ -1,9 +1,9 @@
-9- Barra de desplazamiento
-==========================
+<a href="" id="barra_de_desplazamiento">9- Barra de desplazamiento</a>
+======================================================================
 
 Suele ser una barra vertical, colocada en el lateral derecho. Se utiliza para visualizar todos los contenidos de la página que no podemos ver en pantalla.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/barra_desplazamiento_firefox.gif" class="media wikilink2" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:barra_desplazamiento_firefox.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/barra_desplazamiento_firefox.gif" title="Barra de desplazamiento" alt="Barra de desplazamiento" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/barra_desplazamiento_firefox.gif" class="media" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:barra_desplazamiento_firefox.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/barra_desplazamiento_firefox.gif" title="Barra de desplazamiento" alt="Barra de desplazamiento" class="media" width="90" /></a>
 
 ------------------------------------------------------------------------
 

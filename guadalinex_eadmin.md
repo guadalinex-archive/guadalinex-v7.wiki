@@ -1,4 +1,4 @@
-##### Cambios llevado a cabo en Guadalinex-eadmin
+##### <a href="" id="cambios_llevado_a_cabo_en_guadalinex-eadmin">Cambios llevado a cabo en Guadalinex-eadmin</a>
 
 Para la versión GV7, se ha tenido que especificar las versiones de ciertos paquetes del cual depende, estos paquetes son:
 

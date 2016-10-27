@@ -1,5 +1,5 @@
-¿Cómo y dónde surgió Guadalinex?
-================================
+<a href="" id="como_y_donde_surgio_guadalinex">¿Cómo y dónde surgió Guadalinex?</a>
+===================================================================================
 
 El primer antecedente relacionado con la andadura de Andalucía dentro del Software Libre y el posterior nacimiento de Guadalinex tuvo lugar en el año 2001, fecha en la que se funda la ***Asociación para la Difusión y el Avance del Software Libre de Andalucía (ADALA)***.
 
@@ -35,11 +35,11 @@ Con el tiempo las soluciones técnicas adoptadas por los dos proyectos comenzaro
 
 **————————————————————————————-**
 
-Para más información sobre los orígenes de Guadalinex:
+&lt;WRAP round info&gt;Para más información sobre los orígenes de Guadalinex:
 
 <a href="http://www.guadalinex.org/que-es-guadalinex" class="uri" class="urlextern" title="http://www.guadalinex.org/que-es-guadalinex">http://www.guadalinex.org/que-es-guadalinex</a>
 
-<a href="http://es.wikipedia.org/wiki/Brecha_digital" class="uri" class="urlextern" title="http://es.wikipedia.org/wiki/Brecha_digital">http://es.wikipedia.org/wiki/Brecha_digital</a>
+<a href="http://es.wikipedia.org/wiki/Brecha_digital" class="uri" class="urlextern" title="http://es.wikipedia.org/wiki/Brecha_digital">http://es.wikipedia.org/wiki/Brecha_digital</a>&lt;/WRAP&gt;
 
 ------------------------------------------------------------------------
 

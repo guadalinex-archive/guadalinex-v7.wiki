@@ -1,5 +1,5 @@
-aMSN
-====
+<a href="" id="amsn">aMSN</a>
+=============================
 
 Este programa de mensajería instantánea es una copia en versión libre del MSN Messenger de Microsoft. Te permite hablar sólo con aquellas personas que utilizan ese tipo de comunicación, es decir, aquellas que tienen una cuenta de correo electrónico en Hotmail. Con los conocidos que no tengan este tipo de cuenta de correo no podrás hablar por aMSN.
 

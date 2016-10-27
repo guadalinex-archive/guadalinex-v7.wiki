@@ -1,4 +1,4 @@
-##### Introducción
+##### <a href="" id="introduccion">Introducción</a>
 
 El medio de distribución habitual hasta el año pasado ha sido el CD. Con Guadalinex V6 y tras comprobar que el sistema base y todas las aplicaciones usuales ocupaban alrededor de 1Gb optamos por usar el DVD como medio principal para la distribución.
 
@@ -6,7 +6,7 @@ Dado que la capacidad del DVD es muy superior al gigabyte requerido se aprovech�
 
 Por otra parte, intentamos llegar al máximo número de usuarios, por lo que el soporte debe ser asequible, esto es, que podamos fabricarlos en masa y que sea de uso mayoritario, que la mayor parte de los usuarios acepte ese medio de instalación.
 
-##### Sugerencias y comentarios
+##### <a href="" id="sugerencias_y_comentarios">Sugerencias y comentarios</a>
 
 -   Distribuir por Torrent
 
@@ -46,9 +46,9 @@ Por otra parte, intentamos llegar al máximo número de usuarios, por lo que el 
 
 -   Actualización desde la versión anterior:
 
--   La actualización se desarrolla tras la salida de la versión definitiva. No se debería retrasar mucho y habría que avisar (junto con la noticia de versión final) de esa posibilidad.
+    -   La actualización se desarrolla tras la salida de la versión definitiva. No se debería retrasar mucho y habría que avisar (junto con la noticia de versión final) de esa posibilidad.
 
-##### Conclusiones
+##### <a href="" id="conclusiones">Conclusiones</a>
 
 \[1\] Cifras actuales de descarga de las distintas versiones:
 

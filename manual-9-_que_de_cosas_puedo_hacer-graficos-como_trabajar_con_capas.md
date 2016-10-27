@@ -1,5 +1,5 @@
-¿Cómo trabajar con capas?
-=========================
+<a href="" id="como_trabajar_con_capas">¿Cómo trabajar con capas?</a>
+=====================================================================
 
 Una de las ventajas de trabajar con programas de retoque fotográfico es tener disponible la opción de trabajar con capas, que te ofrece infinidad de posibilidades y de resultados para tus fotos.
 

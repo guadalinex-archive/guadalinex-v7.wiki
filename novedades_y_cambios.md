@@ -1,5 +1,5 @@
-Nuestras mejoras y novedades.
-=============================
+<a href="" id="nuestras_mejoras_y_novedades">Nuestras mejoras y novedades.</a>
+==============================================================================
 
 En este aparatado incluimos a modo de resumen las mejoras y novedades de la V7 que consideramos pueden ser de más interés para ti.
 

@@ -1,5 +1,5 @@
-11-Imprimo mi documento
-=======================
+<a href="" id="imprimo_mi_documento">11-Imprimo mi documento</a>
+================================================================
 
 Ya está listo tu documento y si necesitas tenerlo en formato papel tendrás que imprimirlo. Accede al menú ***Archivo*** de la barra de menús y elige la opción ***Imprimir***.
 

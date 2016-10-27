@@ -1,5 +1,5 @@
-1- Abrir el programa de hojas de cálculo
-========================================
+<a href="" id="abrir_el_programa_de_hojas_de_calculo">1- Abrir el programa de hojas de cálculo</a>
+==================================================================================================
 
 Vamos a empezar abriendo tu hoja de cálculo para poder ir introduciendo datos en las tablas, para ello accede al menú del panel superior del escritorio **Aplicaciones→Oficina→Hojas de cálculo (OpenOffice.org calc)**.
 

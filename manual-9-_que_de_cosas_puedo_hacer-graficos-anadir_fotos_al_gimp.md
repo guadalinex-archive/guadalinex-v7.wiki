@@ -1,5 +1,5 @@
-Añadir fotos al Gimp
-====================
+<a href="" id="anadir_fotos_al_gimp">Añadir fotos al Gimp</a>
+=============================================================
 
 Lo primero que necesitas para empezar a manejar Gimp es añadir fotos que te permitan aprender a manipularlas, rectificarlas y retocarlas.
 

@@ -1,8 +1,8 @@
-Una vuelta por Guadalinex V7
-============================
+<a href="" id="una_vuelta_por_guadalinex_v7">Una vuelta por Guadalinex V7</a>
+=============================================================================
 
-Texto para ser leido y grabado:
--------------------------------
+<a href="" id="texto_para_ser_leido_y_grabado">Texto para ser leido y grabado:</a>
+----------------------------------------------------------------------------------
 
 Hola !
 
@@ -44,7 +44,9 @@ Como has visto, el escritorio de Guadalinex contiene un buen montón de cosas ú
 
 Gracias por llegar hasta aquí. Solo nos falta invitarte a participar en la comunidad de usuarios de Guadalinex. Abre tu navegador de Internet, y visita <a href="http://www.guadalinex.org" class="urlextern" title="http://www.guadalinex.org">www.guadalinex.org</a>. ¡Nos vemos allí!
 
-Grabación editada
------------------
+<a href="" id="grabacion_editada">Grabación editada</a>
+-------------------------------------------------------
+
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/una_vuelta_por_guadalinex.ogg" class="media mediafile mf_" title="una_vuelta_por_guadalinex.ogg">una_vuelta_por_guadalinex.ogg</a>
 
 

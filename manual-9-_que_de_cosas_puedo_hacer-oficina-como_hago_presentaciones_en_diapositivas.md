@@ -1,5 +1,5 @@
-¿Cómo hago presentaciones en diapositivas?
-==========================================
+<a href="" id="como_hago_presentaciones_en_diapositivas">¿Cómo hago presentaciones en diapositivas?</a>
+=======================================================================================================
 
 OpenOffice Impress es como llamamos en Guadalinex a un programa que se utiliza para hacer presentaciones. Permite introducir texto o imágenes a modo de diapositivas, para que te hagas una idea, es como escribir en el procesador de textos pero en un formato más bonito, más elaborado.
 
@@ -17,13 +17,13 @@ OpenOffice Impress es como llamamos en Guadalinex a un programa que se utiliza p
 
 **———————————————————————————————————————————————————————**
 
-Para más información sobre el programa de presentaciones OpenOffice Impress:
+&lt;WRAP round info&gt;Para más información sobre el programa de presentaciones OpenOffice Impress:
 
 <a href="http://www.guadalinex.org/mas-programas/descargas/documentos-de-guadalinex/fasciculos/6-Impress_y_Draw.pdf/view" class="uri" class="urlextern" title="http://www.guadalinex.org/mas-programas/descargas/documentos-de-guadalinex/fasciculos/6-Impress_y_Draw.pdf/view">http://www.guadalinex.org/mas-programas/descargas/documentos-de-guadalinex/fasciculos/6-Impress_y_Draw.pdf/view</a>
 
 <a href="http://www.openoffice.org/product/impress.html" class="uri" class="urlextern" title="http://www.openoffice.org/product/impress.html">http://www.openoffice.org/product/impress.html</a>
 
-<a href="http://es.wikipedia.org/wiki/OpenOffice.org_Impress" class="uri" class="urlextern" title="http://es.wikipedia.org/wiki/OpenOffice.org_Impress">http://es.wikipedia.org/wiki/OpenOffice.org_Impress</a>
+<a href="http://es.wikipedia.org/wiki/OpenOffice.org_Impress" class="uri" class="urlextern" title="http://es.wikipedia.org/wiki/OpenOffice.org_Impress">http://es.wikipedia.org/wiki/OpenOffice.org_Impress</a>&lt;/WRAP&gt;
 
 ------------------------------------------------------------------------
 

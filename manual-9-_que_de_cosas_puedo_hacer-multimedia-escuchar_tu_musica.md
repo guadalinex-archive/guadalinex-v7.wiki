@@ -1,5 +1,5 @@
-Escuchar tu música
-==================
+<a href="" id="escuchar_tu_musica">Escuchar tu música</a>
+=========================================================
 
 Una vez que ya has importado tus canciones a nuestro reproductor suponemos que querrás escucharlas cuanto antes. Esta es la parte más fácil.
 

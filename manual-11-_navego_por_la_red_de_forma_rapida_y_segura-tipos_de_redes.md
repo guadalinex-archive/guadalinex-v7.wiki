@@ -1,5 +1,5 @@
-Tipos de redes
-==============
+<a href="" id="tipos_de_redes">Tipos de redes</a>
+=================================================
 
 Partiendo de la base de que ya tenemos nuestra <a href="./manual-14-_glosario_de_terminos-de_la_a_a_la_z#t" class="wikilink1" title="manual:14-_glosario_de_terminos:de_la_a_a_la_z">tarjeta de red</a>, los <a href="./manual-14-_glosario_de_terminos-de_la_a_a_la_z#d" class="wikilink1" title="manual:14-_glosario_de_terminos:de_la_a_a_la_z">drivers</a> instalados para hacerla funcionar correctamente y nuestro contrato de <a href="./manual-14-_glosario_de_terminos-de_la_a_a_la_z#a" class="wikilink1" title="manual:14-_glosario_de_terminos:de_la_a_a_la_z">ADSL</a> con la compañía telefónica o con otro proveedor diferente, vamos a pasar a explicarte los diferentes tipos de conexiones que puedes tener.
 

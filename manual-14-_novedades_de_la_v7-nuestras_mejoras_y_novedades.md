@@ -1,5 +1,5 @@
-Nuestras mejoras y novedades
-============================
+<a href="" id="nuestras_mejoras_y_novedades">Nuestras mejoras y novedades</a>
+=============================================================================
 
 En este apartado incluimos a modo de resumen las mejoras y novedades de la versión 7 respecto a ediciones anteriores de Guadalinex.
 
@@ -93,7 +93,7 @@ Si te preguntas qué ha pasado con algunos programas que te solías utilizar y q
 
 ------------------------------------------------------------------------
 
-**Anterior**: <a href="./manual-13-y_mas_cosas_que_necesito_hacer-como_funcionan_las_tecnologias_basadas_en_bluetooth" class="wikilink2" title="manual:13-y_mas_cosas_que_necesito_hacer:como_funcionan_las_tecnologias_basadas_en_bluetooth">13- Y más cosas que necesito hacer... &gt;&gt; ¿Cómo funcionan las tecnologías basadas en Bluetooth?</a>
+**Anterior**: <a href="./manual-13-y_mas_cosas_que_necesito_hacer-como_funcionan_las_tecnologias_basadas_en_bluetooth" class="wikilink1" title="manual:13-y_mas_cosas_que_necesito_hacer...:como_funcionan_las_tecnologias_basadas_en_bluetooth">13- Y más cosas que necesito hacer... &gt;&gt; ¿Cómo funcionan las tecnologías basadas en Bluetooth?</a>
 
 **Siguiente**: <a href="./manual-15-_para_los_que_quieran_mas-colaboro_con_guadalinex" class="wikilink1" title="manual:15-_para_los_que_quieran_mas:colaboro_con_guadalinex">15- Para los que quieran más &gt;&gt; Colaboro con Guadalinex</a>
 

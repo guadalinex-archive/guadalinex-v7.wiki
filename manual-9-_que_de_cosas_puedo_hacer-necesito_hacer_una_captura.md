@@ -1,5 +1,5 @@
-Necesito hacer una captura
-==========================
+<a href="" id="necesito_hacer_una_captura">Necesito hacer una captura</a>
+=========================================================================
 
 En más de una ocasión te habrás encontrado explicándole a un amigo, a un informático o incluso tratando de describir a los técnicos de soporte de nuestra web el problema que ha surgido en tu equipo, lo que te aparece en la pantalla, el mensaje de error que se adjunta, etc… y has pensado que tu problema técnico sería mucho más fácil de explicar si hicieras una foto de tu pantalla.
 
@@ -15,17 +15,17 @@ Hay varias formas de hacer una captura de pantalla, te explicamos dos procesos p
 
 -   También puedes acceder directamente al programa de capturas haciendo clic en el menú ***Aplicaciones→Accesorios→Capturar pantalla (gnome-screenshot)***.
 
-Captura de pantalla a través de la tecla Impr Pant
---------------------------------------------------
+<a href="" id="captura_de_pantalla_a_traves_de_la_tecla_impr_pant">Captura de pantalla a través de la tecla Impr Pant</a>
+-------------------------------------------------------------------------------------------------------------------------
 
 Una vez que tengas en pantalla aquello que quieres capturar a modo de foto, sólo tienes que pulsar la tecla ***Impr Pant***.
 
 De forma automática aparece en tu pantalla una ventana con la imagen de la captura que acabas de tomar y la posibilidad de dar nombre a esa captura y guardarla en tu ordenador en la carpeta o lugar que prefieras.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_que_de_cosas_puedo_hacer/captura_con_impr_pant.gif" class="media wikilink2" title="manual:9-_que_de_cosas_puedo_hacer:captura_con_impr_pant.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_que_de_cosas_puedo_hacer/captura_con_impr_pant.gif" title="Captura conImpr Pant" alt="Captura conImpr Pant" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_que_de_cosas_puedo_hacer/captura_con_impr_pant.gif" class="media" title="manual:9-_que_de_cosas_puedo_hacer:captura_con_impr_pant.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_que_de_cosas_puedo_hacer/captura_con_impr_pant.gif" title="Captura conImpr Pant" alt="Captura conImpr Pant" class="media" width="90" /></a>
 
-Captura de pantalla a través del menú Aplicaciones
---------------------------------------------------
+<a href="" id="captura_de_pantalla_a_traves_del_menu_aplicaciones">Captura de pantalla a través del menú Aplicaciones</a>
+-------------------------------------------------------------------------------------------------------------------------
 
 Una vez que hayas accedido al programa de capturas a través del menú **Aplicaciones→Accesorios→Capturar pantalla (gnome-screenshot)**, se abrirá una ventana con varias opciones de tipos de capturas:
 
@@ -43,7 +43,7 @@ En la opción ***Capturar tras un retardo de*** puedes controlar el tiempo que q
 
 En el apartado de ***Efectos*** puedes activar o desactivar la opción de que el puntero aparezca en tus capturas. Y además, cuando hagas capturas de la ventana actual puedes incluir o no el borde de la misma, incluso aplicarle algún tipo de efecto como sombra o bordes.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_que_de_cosas_puedo_hacer/captura_menu_aplicaciones.gif" class="media wikilink2" title="manual:9-_que_de_cosas_puedo_hacer:captura_menu_aplicaciones.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_que_de_cosas_puedo_hacer/captura_menu_aplicaciones.gif" title="Captura con programa" alt="Captura con programa" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_que_de_cosas_puedo_hacer/captura_menu_aplicaciones.gif" class="media" title="manual:9-_que_de_cosas_puedo_hacer:captura_menu_aplicaciones.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_que_de_cosas_puedo_hacer/captura_menu_aplicaciones.gif" title="Captura con programa" alt="Captura con programa" class="media" width="90" /></a>
 
 ------------------------------------------------------------------------
 

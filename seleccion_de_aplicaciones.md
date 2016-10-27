@@ -1,7 +1,7 @@
-Selección de aplicaciones (en progreso)
----------------------------------------
+<a href="" id="seleccion_de_aplicaciones_en_progreso">Selección de aplicaciones (en progreso)</a>
+-------------------------------------------------------------------------------------------------
 
-### SELECCION DE APLICACIONES
+### <a href="" id="seleccion_de_aplicaciones">SELECCION DE APLICACIONES</a>
 
 Debate sobre las aplicaciones a incluir de serie en el DVD/CD de Guadalinex V7
 
@@ -23,7 +23,7 @@ Debate ECG: <a href="http://forja.guadalinex.org/webs/guadalinexv7/doku.php?id=s
 
 Aplicaciones en V6 <a href="http://forja.guadalinex.org/webs/guadalinexv6/doku.php?id=lista_de_aplicaciones_en_menu" class="uri" class="urlextern" title="http://forja.guadalinex.org/webs/guadalinexv6/doku.php?id=lista_de_aplicaciones_en_menu">http://forja.guadalinex.org/webs/guadalinexv6/doku.php?id=lista_de_aplicaciones_en_menu</a>
 
-### Accesibilidad
+### <a href="" id="accesibilidad">Accesibilidad</a>
 
 -   dasher OK
 
@@ -35,7 +35,7 @@ Aplicaciones en V6 <a href="http://forja.guadalinex.org/webs/guadalinexv6/doku.p
 
 -   Lupa (xzoom o <a href="http://rephorm.com/code/elicit/" class="urlextern" title="http://rephorm.com/code/elicit/">elicit</a>) INCLUIR DE SERIE. USAR ORCA
 
-### Accesorios
+### <a href="" id="accesorios">Accesorios</a>
 
 -   (Administrar) Trabajos de impresión
 
@@ -69,7 +69,7 @@ Aplicaciones en V6 <a href="http://forja.guadalinex.org/webs/guadalinexv6/doku.p
 
 -   FontyPython <a href="http://www.laconsolablog.com/2008/11/06/tipografias-con-fontypython-simpleza-administrativa/" class="uri" class="urlextern" title="http://www.laconsolablog.com/2008/11/06/tipografias-con-fontypython-simpleza-administrativa/">http://www.laconsolablog.com/2008/11/06/tipografias-con-fontypython-simpleza-administrativa/</a> → SUPLEMENTO
 
-### Gráficos
+### <a href="" id="graficos">Gráficos</a>
 
 -   OOo draw
 
@@ -95,7 +95,7 @@ Aplicaciones en V6 <a href="http://forja.guadalinex.org/webs/guadalinexv6/doku.p
 
 -   EffectTVWonder → SUPLEMENTO
 
-### Internet
+### <a href="" id="internet">Internet</a>
 
 -   Firestarter → cambio a menú “Sistema”
 
@@ -121,7 +121,7 @@ Aplicaciones en V6 <a href="http://forja.guadalinex.org/webs/guadalinexv6/doku.p
 
 -   Blogs (Gnome Blog <a href="http://projects.gnome.org/gnome-blog/" class="uri" class="urlextern" title="http://projects.gnome.org/gnome-blog/">http://projects.gnome.org/gnome-blog/</a>
 
-### Juegos (calidad antes que cantidad)
+### <a href="" id="juegos_calidad_antes_que_cantidad">Juegos (calidad antes que cantidad)</a>
 
 -   glchess o ajedrez → SUPLEMENTO
 
@@ -149,7 +149,7 @@ Aplicaciones en V6 <a href="http://forja.guadalinex.org/webs/guadalinexv6/doku.p
 
 -   El resto de juegos que ha sido suprimido de la distro base, pasará al SUPLEMENTO
 
-### Oficina
+### <a href="" id="oficina">Oficina</a>
 
 -   evolution
 
@@ -175,7 +175,7 @@ Aplicaciones en V6 <a href="http://forja.guadalinex.org/webs/guadalinexv6/doku.p
 
 -   Manipulador de PDFs (PdfMod) <a href="http://live.gnome.org/PdfMod" class="uri" class="urlextern" title="http://live.gnome.org/PdfMod">http://live.gnome.org/PdfMod</a>
 
-### Sonido y vídeo
+### <a href="" id="sonido_y_video">Sonido y vídeo</a>
 
 -   audacity no (pitivi lo sustituye)
 
@@ -195,11 +195,11 @@ Aplicaciones en V6 <a href="http://forja.guadalinex.org/webs/guadalinexv6/doku.p
 
 -   me-tv OK (comprobar que si es necesario y se incluye el paquete dvb-apps)
 
-### Aplicaciones Windows
+### <a href="" id="aplicaciones_windows">Aplicaciones Windows</a>
 
 -   wine
 
-### Miscelánea (otros temas pendientes)
+### <a href="" id="miscelanea_otros_temas_pendientes">Miscelánea (otros temas pendientes)</a>
 
 -   blueman OK
 
@@ -219,7 +219,7 @@ Aplicaciones en V6 <a href="http://forja.guadalinex.org/webs/guadalinexv6/doku.p
 
 -   Eliminar Ibus (incluido en lucid) Ok
 
-### Sistema
+### <a href="" id="sistema">Sistema</a>
 
 -   Tipos de Usuario (Sabayon) (para seleccionar y editar perfiles de accesibilidad)
 
@@ -243,7 +243,7 @@ Aplicaciones en V6 <a href="http://forja.guadalinex.org/webs/guadalinexv6/doku.p
 
     -   Manual de Usuario
 
-### Evaluaciones
+### <a href="" id="evaluaciones">Evaluaciones</a>
 
 Usa esta <a href="./plantilla_evaluacion_aplicaciones" class="wikilink1" title="plantilla_evaluacion_aplicaciones">plantilla</a> para las evaluaciones
 
@@ -307,7 +307,7 @@ Usa esta <a href="./plantilla_evaluacion_aplicaciones" class="wikilink1" title="
 
 <a href="./eliminacion_gfxboot" class="wikilink1" title="eliminacion_gfxboot">Nuevo inicio del live sin gfxboot</a>
 
-### Aspectos por comprobar
+### <a href="" id="aspectos_por_comprobar">Aspectos por comprobar</a>
 
 <a href="./queda_por_decidir" class="wikilink1" title="queda_por_decidir">queda por decidir</a>
 

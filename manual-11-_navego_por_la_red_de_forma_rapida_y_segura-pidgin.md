@@ -1,11 +1,11 @@
-Pidgin
-======
+<a href="" id="pidgin">Pidgin</a>
+=================================
 
 Pidgin es la segunda alternativa de mensajería instantánea que te proponemos en Guadalinex. A diferencia del aMSN, su principal ventaja es que te permite chatear con personas que tengan cuentas de correo que utilizan diferentes protocolos, es decir, no sólo puedes hablar con usuarios de cuentas de correo Hotmail, sino que soporta cualquier tipo de cuenta de correo electrónico, por lo que podrás tener a todos tus contactos agrupados bajo un mismo programa de mensajería instantánea independientemente del tipo de correo electrónico que usen. En esta ventaja radica el hecho de que cada vez su uso esté más extendido.
 
 Para entrar en el programa debes colocarte con tu ratón en el panel superior del escritorio y hacer clic en el menú **Aplicaciones→Internet→Mensajería Instantánea (Pidgin).**
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/entrar_pidgin.gif" class="media wikilink2" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:entrar_pidgin.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/entrar_pidgin.gif" title="Entrar a Pidgin" alt="Entrar a Pidgin" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/entrar_pidgin.gif" class="media" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:entrar_pidgin.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/entrar_pidgin.gif" title="Entrar a Pidgin" alt="Entrar a Pidgin" class="media" width="90" /></a>
 
 -   <a href="./manual-11-_navego_por_la_red_de_forma_rapida_y_segura-anado_mis_cuentas_de_correo_electronico" class="wikilink1" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:anado_mis_cuentas_de_correo_electronico">Añado mis cuentas de correo electrónico.</a>
 

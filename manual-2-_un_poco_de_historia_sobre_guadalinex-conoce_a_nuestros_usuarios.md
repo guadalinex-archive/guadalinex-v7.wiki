@@ -1,5 +1,5 @@
-Conoce a nuestros usuarios
-==========================
+<a href="" id="conoce_a_nuestros_usuarios">Conoce a nuestros usuarios</a>
+=========================================================================
 
 En la actualidad el proyecto Guadalinex se gestiona desde la <a href="http://www.juntadeandalucia.es" class="urlextern" title="http://www.juntadeandalucia.es">Consejería de Economía, Innovación y Ciencia</a> (CEIC), que toma las decisiones estratégicas que afectan al desarrollo de la distribución Guadalinex. Además, se dedica a establecer las relaciones de cooperación con otras Consejerías de la Junta de Andalucía e instituciones andaluzas.
 
@@ -31,7 +31,7 @@ Entre estos ámbitos vamos a mencionar:
 
 **—————————————————————————————————————————————————**
 
-Para más información sobre Quién usa Guadalinex:
+&lt;WRAP round info&gt;Para más información sobre Quién usa Guadalinex:
 
 <a href="http://www.guadalinfo.net" class="uri" class="urlextern" title="http://www.guadalinfo.net">http://www.guadalinfo.net</a>
 
@@ -43,12 +43,12 @@ Para más información sobre Quién usa Guadalinex:
 
 <a href="http://www.guadalinexedu.org/" class="uri" class="urlextern" title="http://www.guadalinexedu.org/">http://www.guadalinexedu.org/</a>
 
-<a href="http://averroes.ced.junta-andalucia.es/guadalinex" class="uri" class="urlextern" title="http://averroes.ced.junta-andalucia.es/guadalinex">http://averroes.ced.junta-andalucia.es/guadalinex</a>
+<a href="http://averroes.ced.junta-andalucia.es/guadalinex" class="uri" class="urlextern" title="http://averroes.ced.junta-andalucia.es/guadalinex">http://averroes.ced.junta-andalucia.es/guadalinex</a>&lt;/WRAP&gt;
 
 ------------------------------------------------------------------------
 
 **Anterior**: <a href="./manual-2-_un_poco_de_historia_sobre_guadalinex-como_y_donde_surgio_guadalinex" class="wikilink1" title="manual:2-_un_poco_de_historia_sobre_guadalinex:como_y_donde_surgio_guadalinex">¿Cómo y dónde surgió Guadalinex?</a>
 
-**Siguiente**: <a href="./manual-3-_por_donde_empiezo_-como_consigo_guadalinex_v7" class="wikilink2" title="manual:3-_por_donde_empiezo:como_consigo_guadalinex_v7">3- ¿Por dónde empiezo?.¿Cómo consigo Guadalinex V7?</a>
+**Siguiente**: <a href="./manual-3-_por_donde_empiezo_-como_consigo_guadalinex_v7" class="wikilink1" title="manual:3-_por_donde_empiezo_:como_consigo_guadalinex_v7">3- ¿Por dónde empiezo?.¿Cómo consigo Guadalinex V7?</a>
 
 

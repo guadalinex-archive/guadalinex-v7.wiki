@@ -1,5 +1,5 @@
-Evaluación de Gnome-dictionary
-------------------------------
+<a href="" id="evaluacion_de_gnome-dictionary">Evaluación de Gnome-dictionary</a>
+---------------------------------------------------------------------------------
 
 25/Marzo/2010
 

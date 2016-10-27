@@ -1,4 +1,4 @@
-#### Avant-Windows-Navegator
+#### <a href="" id="avant-windows-navegator">Avant-Windows-Navegator</a>
 
 **Versión:** avant-window-navigator (versión 0.4.0~rc1-0ubuntu1)
 
@@ -8,7 +8,7 @@ awn-applets-c-core (versión 0.3.9~bzr1944-0ubuntu1) awn-applets-python-core (ve
 
 **Descarga:** Repositorios Oficiales Ubuntu Lucid Lynx
 
-##### Descripción y Características
+##### <a href="" id="descripcion_y_caracteristicas">Descripción y Características</a>
 
 Las características este dock en 3D son:
 
@@ -24,7 +24,7 @@ Las características este dock en 3D son:
 
 -   La posición de ésta en la pantalla es editable (desplazamiento, altura, longitud, etc)
 
-##### Ventajas VS Inconvenientes
+##### <a href="" id="ventajas_vs_inconvenientes">Ventajas VS Inconvenientes</a>
 
 **Ventajas:**
 

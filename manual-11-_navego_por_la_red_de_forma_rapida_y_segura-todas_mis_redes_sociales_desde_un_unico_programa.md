@@ -1,7 +1,7 @@
-Todas mis redes sociales desde un único programa
-================================================
+<a href="" id="todas_mis_redes_sociales_desde_un_unico_programa">Todas mis redes sociales desde un único programa</a>
+=====================================================================================================================
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/gwibber.png" class="media wikilink2" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:gwibber.png"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/gwibber.png" title="Gwibber" alt="Gwibber" class="mediaright" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/gwibber.png" class="media" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:gwibber.png"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/gwibber.png" title="Gwibber" alt="Gwibber" class="mediaright" /></a>
 
 Nuestros hábitos para comunicarnos por la red han ido cambiando con los años, y actualmente las redes sociales se han convertido en un fenómeno social que está revolucionando la forma de comunicarte e interactuar dentro de tu vida social.
 
@@ -21,7 +21,7 @@ En este apartado del manual vamos a explicarte la configuración y el manejo de 
 
 <a href="./manual-11-_navego_por_la_red_de_forma_rapida_y_segura-publico_comentarios_o_mensajes" class="wikilink1" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:publico_comentarios_o_mensajes">Publico comentarios o mensajes.</a>
 
-<a href="./manual-11-_navego_por_la_red_de_forma_rapida_y_segura-para_que_sirven_los_canales" class="wikilink1" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:para_que_sirven_los_canales">¿Para qué sirven los canales</a>
+<a href="./manual-11-_navego_por_la_red_de_forma_rapida_y_segura-para_que_sirven_los_canales" class="wikilink1" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:para_que_sirven_los_canales">¿Para qué sirven los canales?.</a>
 
 ------------------------------------------------------------------------
 

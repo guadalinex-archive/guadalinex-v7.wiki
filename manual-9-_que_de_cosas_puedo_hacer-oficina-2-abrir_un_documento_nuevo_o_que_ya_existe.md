@@ -1,5 +1,5 @@
-2-Abrir un documento nuevo o que ya existe
-==========================================
+<a href="" id="abrir_un_documento_nuevo_o_que_ya_existe">2-Abrir un documento nuevo o que ya existe</a>
+=======================================================================================================
 
 Una vez que has entrado en el procesador de textos y estás frente a tu página en blanco, puedes empezar a escribir, pero si quieres empezar otro documento nuevo por cualquier motivo tienes que hacer clic en el menú ***Archivo***, situado en primer lugar de la barra de menús, (después te explicaremos qué es este lío de tantas barras y para qué sirve cada una), y seguir haciendo clic en las opciones de la siguiente forma **Archivo→Nuevo→Documento de texto**.
 

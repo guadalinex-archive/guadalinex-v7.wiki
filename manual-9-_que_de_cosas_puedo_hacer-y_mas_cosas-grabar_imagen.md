@@ -1,5 +1,5 @@
-Grabar imagen
-=============
+<a href="" id="grabar_imagen">Grabar imagen</a>
+===============================================
 
 Esta opción no se refiere a una imagen como puede ser una fotografía o un dibujo, se refiere a los archivos de tipo imagen de disco. Estos archivos se llaman archivos *ISO* y su extensión es .iso
 

@@ -1,11 +1,7 @@
-Creative Commons.
-=================
+<a href="" id="creative_commons">Creative Commons.</a>
+======================================================
 
-Anteriormente, te hemos hablado de la Licencia de Documentación Libre de GNU, sin embargo, entre las licencias de contenido la más conocida hoy en día es la **Creative Commons o CC.**
-
-Eran licencias de copyright liberadas en 2002 por Creative Commons, una organización no gubernamental sin ánimo de lucro fundada en 2001 por Lawrence Lessig, profesor de derecho de la Universidad de Stanford.
-
-Este tipo de licencias combinan diferentes criterios:
+Anteriormente, te hemos hablado de la Licencia de Documentación Libre de GNU, sin embargo, entre las licencias de contenido la más conocida hoy en día es la **Creative Commons o CC.** Eran licencias de copyright liberadas en 2002 por Creative Commons, una organización no gubernamental sin ánimo de lucro fundada en 2001 por Lawrence Lessig, profesor de derecho de la Universidad de Stanford. Este tipo de licencias combinan diferentes criterios:
 
 -   Obliga a citar las fuentes de esos contenidos. El autor debe figurar en los créditos.
 

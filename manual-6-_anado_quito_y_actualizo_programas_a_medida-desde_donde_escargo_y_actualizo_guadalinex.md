@@ -1,5 +1,5 @@
-¿Desde dónde descargo y actualizo Guadalinex?
-=============================================
+<a href="" id="desde_donde_descargo_y_actualizo_guadalinex">¿Desde dónde descargo y actualizo Guadalinex?</a>
+=============================================================================================================
 
 Una vez que Guadalinex V.7 está en tus manos, puede ocurrir que tengas instalada anteriormente en tu ordenador la V.6, si este es tu caso, lo más sencillo y rápido para ti no es instalar desde el principio la V.7 sino actualizar tu sistema y sustituir la V.6 por la V.7.
 

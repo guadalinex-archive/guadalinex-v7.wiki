@@ -1,5 +1,5 @@
-¿Cómo navego por Internet?
-==========================
+<a href="" id="como_navego_por_internet">¿Cómo navego por Internet?</a>
+=======================================================================
 
 Si ya has contratado tu conexión de Internet con un proveedor y has configurado correctamente el ordenador para activar dicha conexión, lo único que te queda es saber cómo entrar en Internet para empezar a navegar.
 
@@ -35,13 +35,13 @@ Una vez que el navegador se ha abierto en tu pantalla, vamos a explicarte las di
 
 **—————————————————————————–**
 
-Para más información sobre el navegador web Firefox:
+&lt;WRAP round info&gt;Para más información sobre el navegador web Firefox:
 
 <a href="http://www.mozilla-europe.org/es/firefox/" class="uri" class="urlextern" title="http://www.mozilla-europe.org/es/firefox/">http://www.mozilla-europe.org/es/firefox/</a>
 
 <a href="http://es.wikipedia.org/wiki/Bon_Echo" class="uri" class="urlextern" title="http://es.wikipedia.org/wiki/Bon_Echo">http://es.wikipedia.org/wiki/Bon_Echo</a>
 
-<a href="http://www.mozilla.org/" class="uri" class="urlextern" title="http://www.mozilla.org/">http://www.mozilla.org/</a>
+<a href="http://www.mozilla.org/" class="uri" class="urlextern" title="http://www.mozilla.org/">http://www.mozilla.org/</a>&lt;/WRAP&gt;
 
 ------------------------------------------------------------------------
 

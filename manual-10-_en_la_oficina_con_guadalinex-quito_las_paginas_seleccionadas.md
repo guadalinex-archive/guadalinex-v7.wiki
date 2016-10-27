@@ -1,5 +1,5 @@
-Quita las páginas seleccionadas
-===============================
+<a href="" id="quita_las_paginas_seleccionadas">Quita las páginas seleccionadas</a>
+===================================================================================
 
 Al igual que puedes extraer del documento las páginas que has seleccionado, también puedes quitar o eliminar aquellas páginas que desees.
 
@@ -7,7 +7,7 @@ En primer lugar debes seleccionar aquellas páginas que quieres quitar.
 
 Una vez que estén seleccionadas haz clic en el icono de símbolo de la resta y verás como las páginas desaparecen.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/quitar_paginas_seleccionadas.gif" class="media wikilink2" title="manual:10-_en_la_oficina_con_guadalinex:quitar_paginas_seleccionadas.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/quitar_paginas_seleccionadas.gif" title="Quitar paáginas" alt="Quitar paáginas" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/quitar_paginas_seleccionadas.gif" class="media" title="manual:10-_en_la_oficina_con_guadalinex:quitar_paginas_seleccionadas.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/quitar_paginas_seleccionadas.gif" title="Quitar paáginas" alt="Quitar paáginas" class="media" width="90" /></a>
 
 ------------------------------------------------------------------------
 

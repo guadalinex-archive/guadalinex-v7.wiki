@@ -1,5 +1,5 @@
-Vistazo general
-===============
+<a href="" id="vistazo_general">Vistazo general</a>
+===================================================
 
 El fin último del sistema de generación es producir los entregables de la distribución. Formalmente se compone de diversas unidades software que, conectadas entre ellas conforman un marco de trabajo integrado para facilitar sus labores al equipo de desarrollo.
 
@@ -13,7 +13,7 @@ En el proceso de construcción de una distribución se toma como unidad de desar
 
 -   Un sistema de integración continua: capaz de detectar eventos en subversion e iniciar la construcción del paquete
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/gensysv7.png" class="media wikilink2" title="gensysv7.png"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/gensysv7.png" class="media" width="604" height="329" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/gensysv7.png" class="media" title="gensysv7.png"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/gensysv7.png" class="media" width="604" height="329" /></a>
 
 Con esto el desarrollador se preocupara sólo de organizar cambios en la distribución, mediante paquetes, ya que el sistema de generación se preocupará de:
 

@@ -1,5 +1,5 @@
-Añadir, modificar y borrar una cuenta
-=====================================
+<a href="" id="anadir_modificar_y_borrar_una_cuenta">Añadir, modificar y borrar una cuenta</a>
+==============================================================================================
 
 Si ya has añadido la primera de tus cuentas y quieres seguir añadiendo más en ese momento, desde dentro de Evolution puedes acceder de nuevo al asistente en la barra de menús haciendo clic en **Editar→Preferencias.**
 

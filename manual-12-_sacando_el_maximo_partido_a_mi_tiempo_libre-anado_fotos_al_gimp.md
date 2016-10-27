@@ -1,5 +1,5 @@
-Añado fotos al Gimp
-===================
+<a href="" id="anado_fotos_al_gimp">Añado fotos al Gimp</a>
+===========================================================
 
 Lo primero que necesitas para empezar a manejar Gimp es añadir fotos que te permitan aprender a manipularlas, rectificarlas y retocarlas.
 
@@ -9,7 +9,7 @@ Te aparecerá la ventana del administrador de archivos Nautilus donde debes resc
 
 Una vez que la hayas añadido, ya la verás colocada en la parte central de la ventana que tiene la barra de menús.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/anadir_foto_gimp.gif" class="media wikilink2" title="manual:12-_sacando_el_maximo_partido_a_mi_tiempo_libre:anadir_foto_gimp.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/anadir_foto_gimp.gif" title="Añadir foto" alt="Añadir foto" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/anadir_foto_gimp.gif" class="media" title="manual:12-_sacando_el_maximo_partido_a_mi_tiempo_libre:anadir_foto_gimp.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/anadir_foto_gimp.gif" title="Añadir foto" alt="Añadir foto" class="media" width="90" /></a>
 
 ------------------------------------------------------------------------
 

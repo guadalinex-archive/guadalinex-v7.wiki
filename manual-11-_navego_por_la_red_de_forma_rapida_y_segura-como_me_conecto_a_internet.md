@@ -1,5 +1,5 @@
-¿Cómo me conecto a Internet?
-============================
+<a href="" id="como_me_conecto_a_internet">¿Cómo me conecto a Internet?</a>
+===========================================================================
 
 Guadalinex, al igual que el resto de distribuciones basadas en <a href="./manual-14-_glosario_de_terminos-de_la_a_a_la_z#g" class="wikilink1" title="manual:14-_glosario_de_terminos:de_la_a_a_la_z">GNU/Linux</a>, está preparado a todos los niveles para vivir conectado a la red. No en vano, es un sistema operativo que se alimenta constantemente de Internet, ya que todas sus actualizaciones las hace conectando con la red y bajándose todos esos paquetes de actualización en el momento que tu le pidas que lo haga. Esta es una de las grandes ventajas que ofrece, que siempre podrás estar actualizado y a la última en los todos los nuevos programas y versiones en los que va trabajando la comunidad de Software Libre.
 

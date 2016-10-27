@@ -1,5 +1,5 @@
-Evaluación de Meiga
--------------------
+<a href="" id="evaluacion_de_meiga">Evaluación de Meiga</a>
+-----------------------------------------------------------
 
 25/Marzo/2010
 
@@ -17,9 +17,9 @@ Evaluación de Meiga
 
 -   **Ventajas de la inclusión por defecto en GV7:**
 
--   La ventaja principal es que los usuarios podrán compartir ficheros desde GV7 a cualquier otro equipo con cualquier SO con gran facilidad.
+    -   La ventaja principal es que los usuarios podrán compartir ficheros desde GV7 a cualquier otro equipo con cualquier SO con gran facilidad.
 
--   Permite copiar/pegar la URL a compartir, evita fallos para compartir.
+    -   Permite copiar/pegar la URL a compartir, evita fallos para compartir.
 
 <!-- -->
 

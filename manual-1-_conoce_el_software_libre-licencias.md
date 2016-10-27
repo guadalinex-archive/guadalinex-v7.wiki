@@ -1,5 +1,5 @@
-Licencias
-=========
+<a href="" id="licencias">Licencias</a>
+=======================================
 
 Mucho se ha hablado y se ha escrito sobre las licencias de software, ya que es un tema complicado, controvertido y lleno de sutilezas legales, que hacen que su comprensión a veces sea difícil y lenta.
 
@@ -15,21 +15,21 @@ El ***Derecho de autor*** se basa en una idea sobre la identidad personal que re
 
 En contraposición a los derechos de autor y al copyright, surge en el entorno del software libre el ***Copyleft***, licencia libre que significaba una forma de especificar que cualquier persona que redistribuya el software, con o sin cambios, no puede restringir a nadie la libertad de copiarlo, redistribuirlo o cambiarlo. De esta manera, el ***Copyleft*** garantiza las libertades de los usuarios.
 
-Para más información sobre el Copyleft:
+&lt;WRAP round help&gt;Para más información sobre el Copyleft:
 
 <a href="http://www.gnu.org/copyleft/copyleft.es.html" class="uri" class="urlextern" title="http://www.gnu.org/copyleft/copyleft.es.html">http://www.gnu.org/copyleft/copyleft.es.html</a>
 
 <a href="http://fundacioncopyleft.org/" class="uri" class="urlextern" title="http://fundacioncopyleft.org/">http://fundacioncopyleft.org/</a>
 
-<a href="http://es.wikipedia.org/wiki/Copyleft" class="uri" class="urlextern" title="http://es.wikipedia.org/wiki/Copyleft">http://es.wikipedia.org/wiki/Copyleft</a>
+<a href="http://es.wikipedia.org/wiki/Copyleft" class="uri" class="urlextern" title="http://es.wikipedia.org/wiki/Copyleft">http://es.wikipedia.org/wiki/Copyleft</a>&lt;/WRAP&gt;
 
-Para más información sobre el Copyright y los derechos de autor:
+&lt;WRAP round help&gt;Para más información sobre el Copyright y los derechos de autor:
 
 <a href="http://es.wikipedia.org/wiki/Copyright" class="uri" class="urlextern" title="http://es.wikipedia.org/wiki/Copyright">http://es.wikipedia.org/wiki/Copyright</a>
 
 <a href="http://es.wikipedia.org/wiki/SGAE" class="uri" class="urlextern" title="http://es.wikipedia.org/wiki/SGAE">http://es.wikipedia.org/wiki/SGAE</a>
 
-<a href="http://www.sgae.es/" class="uri" class="urlextern" title="http://www.sgae.es/">http://www.sgae.es/</a>
+<a href="http://www.sgae.es/" class="uri" class="urlextern" title="http://www.sgae.es/">http://www.sgae.es/</a>&lt;/WRAP&gt;
 
 Mientras que los desarrolladores de software privativo emplean el copyright para limitar y coartar la libertad de los usuarios, los desarrolladores de software libre utilizan este copyright para garantizar la libertad de los usuarios respecto al uso del producto, sólo tendrás que citar o reconocer quien ha sido el autor original de ese software.
 
@@ -41,6 +41,6 @@ Estas licencias forman grupos según sean promovidas y aprobadas por:
 
 -   <a href="./manual-1-_conoce_el_software_libre-open_source_initiative_osi" class="wikilink1" title="manual:1-_conoce_el_software_libre:open_source_initiative_osi">Open Source Initiative (OSI).</a>
 
-Aparte de los programas, software o aplicaciones, también los contenidos, textos o documentos reciben este tipo de licencias.Una de las más utilizadas es la <a href="./manual:1-_conoce_el_software_libre:creative_commons" class="wikilink2" title="manual:1-_conoce_el_software_libre:creative_commons">Creative Commons.</a>
+&lt;WRAP round info&gt;Aparte de los programas, software o aplicaciones, también los contenidos, textos o documentos reciben este tipo de licencias.Una de las más utilizadas es la <a href="./manual:1-_conoce_el_software_libre:creative_commons" class="wikilink2" title="manual:1-_conoce_el_software_libre:creative_commons">Creative Commons.</a>&lt;/WRAP&gt;
 
 

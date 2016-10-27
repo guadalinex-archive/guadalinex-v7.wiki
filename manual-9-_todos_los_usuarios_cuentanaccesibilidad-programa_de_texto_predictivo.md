@@ -1,5 +1,5 @@
-Programa de texto predictivo
-============================
+<a href="" id="programa_de_texto_predictivo">Programa de texto predictivo</a>
+=============================================================================
 
 Dasher es un programa que permite escribir 39 palabras por minuto a personas que no pueden acceder a un teclado. Su funcionamiento se basa en un ratón o mando que se articula con la cabeza, e incluso se puede controlar con la mirada o con la respiración.
 
@@ -7,9 +7,9 @@ El programa consiste en llevar de derecha a izquierda las letras que componen el
 
 Para entrar en el programa haz un clic en el panel superior del escritorio en el menú **Aplicaciones→Accesibilidad→Entrada de texto predictivo (Dasher).**
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_todos_los_usuarios_cuentan.accesibilidad/entrar_a_dasher.gif" class="media wikilink2" title="manual:9-_todos_los_usuarios_cuentan.accesibilidad:entrar_a_dasher.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_todos_los_usuarios_cuentan.accesibilidad/entrar_a_dasher.gif" title="Entrar a Dasher" alt="Entrar a Dasher" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_todos_los_usuarios_cuentan.accesibilidad/entrar_a_dasher.gif" class="media" title="manual:9-_todos_los_usuarios_cuentan.accesibilidad:entrar_a_dasher.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_todos_los_usuarios_cuentan.accesibilidad/entrar_a_dasher.gif" title="Entrar a Dasher" alt="Entrar a Dasher" class="media" width="90" /></a>
 
-\*Para más información sobre Dasher: <a href="http://www.dasher.org.uk/" class="uri" class="urlextern" title="http://www.dasher.org.uk/">http://www.dasher.org.uk/</a>
+&lt;WRAP round info&gt;\*Para más información sobre Dasher: <a href="http://www.dasher.org.uk/" class="uri" class="urlextern" title="http://www.dasher.org.uk/">http://www.dasher.org.uk/</a>&lt;/WRAP&gt;
 
 ------------------------------------------------------------------------
 

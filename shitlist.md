@@ -62,7 +62,7 @@
 
 -   ~~grub2 background~~
 
--   ~~dangerous (está en el dir “junk” de guadalinex-members“~~
+-   ~~dangerous (está en el dir “junk” de guadalinex-members”~~
 
 -   ~~make live user 'usuario' have a passwd (if possible)~~ No es posible por que sudo
 

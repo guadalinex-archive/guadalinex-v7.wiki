@@ -1,5 +1,5 @@
-Software libre para windows
-===========================
+<a href="" id="software_libre_para_windows">Software libre para windows</a>
+===========================================================================
 
 En esta sección se indican las aplicaciones libres para windows incluidas en el suplemento de Guadalinex.
 
@@ -9,8 +9,8 @@ Las versiones si corresponden a la última disponible en la página del proyecto
 
 **Espacio requerido** 919MB
 
-Multimedia
-----------
+<a href="" id="multimedia">Multimedia</a>
+-----------------------------------------
 
 ***Espacio requerido***: 140 MB
 
@@ -64,8 +64,8 @@ Multimedia
 
 -   ~~DVDFlick~~ <a href="http://www.dvdflick.net" class="uri" class="urlextern" title="http://www.dvdflick.net">http://www.dvdflick.net</a> DVD Flick es una herramienta para la autoría de DVDs de vídeo.
 
-Educativos
-----------
+<a href="" id="educativos">Educativos</a>
+-----------------------------------------
 
 ***Espacio requerido***: 167 MB
 
@@ -95,8 +95,8 @@ Educativos
 
 -   Childsplay
 
-Gráficos
---------
+<a href="" id="graficos">Gráficos</a>
+-------------------------------------
 
 ***Espacio requerido***: 222 MB
 
@@ -110,8 +110,8 @@ Gráficos
 
 -   **Inkscape** ver. 0.47 - 37 MB <a href="http://www.inkscape.org/?lang=es" class="uri" class="urlextern" title="http://www.inkscape.org/?lang=es">http://www.inkscape.org/?lang=es</a> es un editor de gráficos vectoriales de cádigo abierto, con capacidades similares a Illustrator, Freehand, CorelDraw o Xara X, usando el estándar de la W3C.
 
-Internet
---------
+<a href="" id="internet">Internet</a>
+-------------------------------------
 
 ***Espacio requerido***: 83 MB
 
@@ -153,8 +153,8 @@ Internet
 
 -   ~~Qutecom~~ ver. 2.2 - 15.2 MB <a href="http://www.qutecom.org/" class="uri" class="urlextern" title="http://www.qutecom.org/">http://www.qutecom.org/</a> (antes llamado WengoPhone) es un programa para comunicaciones VoIP via SIP desarrollado por la comunidad deQuteCom.
 
-Juegos
-------
+<a href="" id="juegos">Juegos</a>
+---------------------------------
 
 ***Espacio requerido***: 1020 MB
 
@@ -192,8 +192,8 @@ Juegos
 
 ~~\* **Yo Frankie** ver. 1.1 - 120.5 MB <a href="http://www.yofrankie.org/" class="uri" class="urlextern" title="http://www.yofrankie.org/">http://www.yofrankie.org/</a> juego de plataformas desarrollado por el Instituto Blender, basado en 'Frankie', un personaje de la película de “Big Buck Bunny” realizada Blender. Esto implica una calidad gráfica espectacular.~~
 
-Oficina
--------
+<a href="" id="oficina">Oficina</a>
+-----------------------------------
 
 ***Espacio requerido***: 221 MB
 
@@ -215,8 +215,8 @@ Oficina
 
 -   PDFCreator
 
-Sistema
--------
+<a href="" id="sistema">Sistema</a>
+-----------------------------------
 
 ***Espacio requerido***: 63 MB
 

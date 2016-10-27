@@ -1,5 +1,5 @@
-Extras no incluidos
-===================
+<a href="" id="extras_no_incluidos">Extras no incluidos</a>
+===========================================================
 
 A veces, hay programas que nos gusta incluirte en Guadalinex porque se usan con frecuencia, y son imprescindibles para que realices en tu ordenador muchas de las tareas que necesitas hacer a diario. El hecho de que ciertos programas no se incluyan en nuestro disco de instalación es porque no están basados en software libre, por ello los ponemos a tu disposición una vez que ya has instalado Guadalinex.
 

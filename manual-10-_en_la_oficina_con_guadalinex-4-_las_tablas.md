@@ -1,5 +1,5 @@
-4- Las tablas
-=============
+<a href="" id="las_tablas">4- Las tablas</a>
+============================================
 
 Antes de empezar a explicarte cómo se crean las tablas en el programa vamos a dejarte claros una serie de conceptos para que comprendas mejor el funcionamiento y la estructura interna de esas tablas.
 
@@ -11,8 +11,8 @@ Y los campos a su vez contienen valores, que pueden ser numéricos o sólo de te
 
 Una vez que tengamos creada nuestra tabla, cada vez que introduzcamos datos en todos los campos que componen una fila de la tabla estaremos creando un nuevo *registro*.
 
-Crear una tabla
----------------
+<a href="" id="crear_una_tabla">Crear una tabla</a>
+---------------------------------------------------
 
 En el ***Panel lateral de la Base de datos*** que aparece a la izquierda de la ventana debes hacer clic en el primer botón que es el de las tablas.
 
@@ -36,7 +36,7 @@ Luego encontrarás dos recuadros, uno de ***Campos disponibles*** y otro de ***C
 
 Cuando hayas terminado de seleccionar todos los campos necesarios tienes que hacer clic en la pestaña de ***Siguiente***, en la parte inferior de la ventana.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/seleccionar_campos.gif" class="media wikilink2" title="manual:10-_en_la_oficina_con_guadalinex:seleccionar_campos.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/seleccionar_campos.gif" title="Seleccionar campos" alt="Seleccionar campos" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/seleccionar_campos.gif" class="media" title="manual:10-_en_la_oficina_con_guadalinex:seleccionar_campos.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/seleccionar_campos.gif" title="Seleccionar campos" alt="Seleccionar campos" class="media" width="90" /></a>
 
 **-2ª ventana: Establecer tipos y formatos**.
 
@@ -52,7 +52,7 @@ Este apartado recoge información específica sobre cada uno de los campos que h
 
 Haz clic en la pestaña ***Siguiente***.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/tipos_y_formatos.gif" class="media wikilink2" title="manual:10-_en_la_oficina_con_guadalinex:tipos_y_formatos.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/tipos_y_formatos.gif" title="Tipos y formatos" alt="Tipos y formatos" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/tipos_y_formatos.gif" class="media" title="manual:10-_en_la_oficina_con_guadalinex:tipos_y_formatos.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/tipos_y_formatos.gif" title="Tipos y formatos" alt="Tipos y formatos" class="media" width="90" /></a>
 
 **-3ª ventana: Establecer clave principal**.
 
@@ -64,7 +64,7 @@ Lo más fácil es que elijas en esta ventana del asistente la opción ***Agregar
 
 Haz clic en la pestaña ***Siguiente***.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/clave_principal.gif" class="media wikilink2" title="manual:10-_en_la_oficina_con_guadalinex:clave_principal.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/clave_principal.gif" title="Clave principal" alt="Clave principal" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/clave_principal.gif" class="media" title="manual:10-_en_la_oficina_con_guadalinex:clave_principal.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/clave_principal.gif" title="Clave principal" alt="Clave principal" class="media" width="90" /></a>
 
 **-4º ventana: Crear tabla**.
 
@@ -72,23 +72,23 @@ Tienes que darle un nombre a tu tabla, te aconsejamos que sea representativo de 
 
 También tienes la posibilidad de elegir lo que quieres hacer a continuación: Insertar datos inmediatamente, modificar el diseño de la tabla o crear un formulario basado en la tabla.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/crear_tabla_asistente.gif" class="media wikilink2" title="manual:10-_en_la_oficina_con_guadalinex:crear_tabla_asistente.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/crear_tabla_asistente.gif" title="Crear tabla" alt="Crear tabla" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/crear_tabla_asistente.gif" class="media" title="manual:10-_en_la_oficina_con_guadalinex:crear_tabla_asistente.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/crear_tabla_asistente.gif" title="Crear tabla" alt="Crear tabla" class="media" width="90" /></a>
 
-Añadir registros
-----------------
+<a href="" id="anadir_registros">Añadir registros</a>
+-----------------------------------------------------
 
 Para añadir registros haz doble clic encima de la tabla, te aparecerán las columnas con los campos y las filas para que vayas introduciendo datos.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/insertar_datos_tabla.gif" class="media wikilink2" title="manual:10-_en_la_oficina_con_guadalinex:insertar_datos_tabla.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/insertar_datos_tabla.gif" title="Añadir registros" alt="Añadir registros" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/insertar_datos_tabla.gif" class="media" title="manual:10-_en_la_oficina_con_guadalinex:insertar_datos_tabla.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/insertar_datos_tabla.gif" title="Añadir registros" alt="Añadir registros" class="media" width="90" /></a>
 
-Relaciones entre tablas
------------------------
+<a href="" id="relaciones_entre_tablas">Relaciones entre tablas</a>
+-------------------------------------------------------------------
 
 Para establecer relaciones entre los atributos de dos o más tablas accede en la barra de menús a **Herramientas→Relaciones**. Ve haciendo clic en aquellas tablas que quieras relacionar y luego haz clic en la pestaña ***Añadir***.
 
 Una vez que tengas las tablas añadidas y visualices todos los campos tienes que posicionarte con el ratón en el campo de la primera tabla que quieras relacionar, hacer clic y sin soltar el ratón arrastrar hasta el campo de la segunda tabla con el que quieras relacionarlo, y entonces soltar el ratón. Verás que se ha quedado dibujada una linea recta negra de unión entre los dos campos, y que además informa del tipo de relación que se ha establecido.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/relaciones_entre_tablas.gif" class="media wikilink2" title="manual:10-_en_la_oficina_con_guadalinex:relaciones_entre_tablas.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/relaciones_entre_tablas.gif" title="Relaciones entre tablas" alt="Relaciones entre tablas" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/relaciones_entre_tablas.gif" class="media" title="manual:10-_en_la_oficina_con_guadalinex:relaciones_entre_tablas.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/relaciones_entre_tablas.gif" title="Relaciones entre tablas" alt="Relaciones entre tablas" class="media" width="90" /></a>
 
 **Recuerda**:
 
@@ -104,7 +104,7 @@ Una vez que tengas las tablas añadidas y visualices todos los campos tienes que
 
 Para eliminar relaciones que ya no nos interesen o que queramos modificar, debes situarte con el ratón encima de la línea recta negra que marca la relación, pulsar el botón derecho del ratón, y seleccionar la opción ***Eliminar***.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/eliminar_relaciones_tablas.gif" class="media wikilink2" title="manual:10-_en_la_oficina_con_guadalinex:eliminar_relaciones_tablas.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/eliminar_relaciones_tablas.gif" title="Eliminar relaciones" alt="Eliminar relaciones" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/eliminar_relaciones_tablas.gif" class="media" title="manual:10-_en_la_oficina_con_guadalinex:eliminar_relaciones_tablas.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/eliminar_relaciones_tablas.gif" title="Eliminar relaciones" alt="Eliminar relaciones" class="media" width="90" /></a>
 
 ------------------------------------------------------------------------
 

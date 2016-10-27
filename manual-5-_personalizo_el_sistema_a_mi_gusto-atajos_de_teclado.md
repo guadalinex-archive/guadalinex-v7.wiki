@@ -1,5 +1,5 @@
-Atajos de teclado
-=================
+<a href="" id="atajos_de_teclado">Atajos de teclado</a>
+=======================================================
 
 La forma en la que cada usuario maneja su ordenador y le dice al sistema operativo las cosas que quiere hacer varía según las personas, sus conocimientos técnicos o sus costumbres adquiridas.
 
@@ -11,7 +11,7 @@ En realidad, supone una opción a veces más rápida y práctica, ya que tardas 
 
 A continuación te mostraremos, a modo de ejemplo, algunos ***Atajos*** que puedes usar en Guadalinex, sólo si tú quieres, ya sabes que siempre podrás utilizar el ratón para hacer lo mismo.
 
-#### Moverse por el escritorio
+#### <a href="" id="moverse_por_el_escritorio">Moverse por el escritorio</a>
 
 -   Salir o <a href="./manual-14-_glosario_de_terminos-de_la_a_a_la_z#c" class="wikilink1" title="manual:14-_glosario_de_terminos:de_la_a_a_la_z">cerrar sesión</a> : Ctrl+Alt+Supr
 
@@ -27,7 +27,7 @@ A continuación te mostraremos, a modo de ejemplo, algunos ***Atajos*** que pued
 
 -   Capturar una ventana : Alt+Impr Pant
 
-#### Manejar ventanas
+#### <a href="" id="manejar_ventanas">Manejar ventanas</a>
 
 -   Activar el menú de una ventana : Alt+Espacio
 
@@ -61,7 +61,7 @@ A continuación te mostraremos, a modo de ejemplo, algunos ***Atajos*** que pued
 
 -   Mover la ventana un área de trabajo hacia abajo : Mayús+Ctrl+Alt+Flecha Abajo
 
-#### Realizar acciones
+#### <a href="" id="realizar_acciones">Realizar acciones</a>
 
 -   Eliminar de forma permanente archivos o carpetas sin que pasen antes por la papelera: Mayúscula+Suprimir.
 
@@ -81,7 +81,7 @@ A continuación te mostraremos, a modo de ejemplo, algunos ***Atajos*** que pued
 
 -   Seleccionar páginas completas de forma rápida: Mayúscula+Av Pág o Re Pág
 
-#### Administrador de archivos Nautilus
+#### <a href="" id="administrador_de_archivos_nautilus">Administrador de archivos Nautilus</a>
 
 -   Crear una nueva carpeta: Shift+Ctrl+N
 

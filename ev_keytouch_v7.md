@@ -1,6 +1,6 @@
-#### KeyTouch (2.4.1-9)
+#### <a href="" id="keytouch_2.4.1-9">KeyTouch (2.4.1-9)</a>
 
-##### Descripción de la aplicación
+##### <a href="" id="descripcion_de_la_aplicacion">Descripción de la aplicación</a>
 
 **keytouch-editor 1:3.2.0~beta-1**
 
@@ -10,7 +10,7 @@ Aplicación que permite mapear las teclas extras que traen algunos teclados tant
 
 Para realizar las pruebas se ha utilizado un teclado incluido en la lista que viene por defecto (Microsoft MultiMedia Keyboard 1.0A) el cual reconocía algunas teclas pero no todas funcionaban.
 
-##### Enumeración de las ventajas e inconvenientes encontradas en la inclusión por defecto en GV7
+##### <a href="" id="enumeracion_de_las_ventajas_e_inconvenientes_encontradas_en_la_inclusion_por_defecto_en_gv7">Enumeración de las ventajas e inconvenientes encontradas en la inclusión por defecto en GV7</a>
 
 =Ventajas=
 
@@ -32,7 +32,7 @@ Para realizar las pruebas se ha utilizado un teclado incluido en la lista que vi
 
 -   En el teclado probado con la configuración disponible en la lista, una tecla estaba mal mapeada y no se puede editar esa tecla sin tener que crear una nueva configuración.
 
-##### ¿incluirla por defecto en Guadalinex V7?
+##### <a href="" id="incluirla_por_defecto_en_guadalinex_v7">¿incluirla por defecto en Guadalinex V7?</a>
 
 El principal inconveniente para incluir esta aplicación es que es una aplicación es que es un tanto tediosa a la hora de usarla, debido a su editor y su corta lista de teclados creados. Un usuario tendría que definir su propio teclado con el riesgo de machacar las funciones de algunas teclas predefinidas en el sistema. A todo esto hay que sumarle que no es una aplicación general de uso para todos los usuarios. *Por lo tanto no recomiendo la inclusión por defecto en Guadalinex V7 pero si en los suplementos.*
 

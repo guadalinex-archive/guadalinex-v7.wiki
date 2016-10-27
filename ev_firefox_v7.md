@@ -1,5 +1,5 @@
-Evaluación de Firefox 3.6
--------------------------
+<a href="" id="evaluacion_de_firefox_3.6">Evaluación de Firefox 3.6</a>
+-----------------------------------------------------------------------
 
 25/Marzo/2010
 
@@ -9,21 +9,21 @@ Evaluación de Firefox 3.6
 
 -   **Addons de interés:**
 
-    -   **DragDropUpload** 1.9.36 \[<a href="https://addons.mozilla.org/es-ES/firefox/addon/2190%5D" class="uri" class="urlextern" title="https://addons.mozilla.org/es-ES/firefox/addon/2190]">https://addons.mozilla.org/es-ES/firefox/addon/2190]</a> permite arrastrar desde nautilus ficheros para adjuntar en una web.
+    -   **DragDropUpload** 1.9.36 \[<a href="https://addons.mozilla.org/es-ES/firefox/addon/2190" class="uri" class="urlextern" title="https://addons.mozilla.org/es-ES/firefox/addon/2190">https://addons.mozilla.org/es-ES/firefox/addon/2190</a>\] permite arrastrar desde nautilus ficheros para adjuntar en una web.
 
-    -   **gTranslate** 0.7 \[<a href="https://addons.mozilla.org/es-ES/firefox/addon/918%5D" class="uri" class="urlextern" title="https://addons.mozilla.org/es-ES/firefox/addon/918]">https://addons.mozilla.org/es-ES/firefox/addon/918]</a> traduce el texto seleccionado a otro idioma, prueba a detectar el idioma inicial.
+    -   **gTranslate** 0.7 \[<a href="https://addons.mozilla.org/es-ES/firefox/addon/918" class="uri" class="urlextern" title="https://addons.mozilla.org/es-ES/firefox/addon/918">https://addons.mozilla.org/es-ES/firefox/addon/918</a>\] traduce el texto seleccionado a otro idioma, prueba a detectar el idioma inicial.
 
-    -   DownloadStatusBar 0.9.6.8 \[<a href="https://addons.mozilla.org/es-ES/firefox/addon/26%5D" class="uri" class="urlextern" title="https://addons.mozilla.org/es-ES/firefox/addon/26]">https://addons.mozilla.org/es-ES/firefox/addon/26]</a> sustituye la barra de estado con el progreso de las descargas pendientes.
+    -   DownloadStatusBar 0.9.6.8 \[<a href="https://addons.mozilla.org/es-ES/firefox/addon/26" class="uri" class="urlextern" title="https://addons.mozilla.org/es-ES/firefox/addon/26">https://addons.mozilla.org/es-ES/firefox/addon/26</a>\] sustituye la barra de estado con el progreso de las descargas pendientes.
 
-    -   Facebook Toolbar 1.4.2\[<a href="https://addons.mozilla.org/es-ES/firefox/addon/3794%5D" class="uri" class="urlextern" title="https://addons.mozilla.org/es-ES/firefox/addon/3794]">https://addons.mozilla.org/es-ES/firefox/addon/3794]</a> herramienta para el manejo de la red social facebook.
+    -   Facebook Toolbar 1.4.2\[<a href="https://addons.mozilla.org/es-ES/firefox/addon/3794" class="uri" class="urlextern" title="https://addons.mozilla.org/es-ES/firefox/addon/3794">https://addons.mozilla.org/es-ES/firefox/addon/3794</a>\] herramienta para el manejo de la red social facebook.
 
-    -   TwitterBar 2.9.3\[<a href="https://addons.mozilla.org/es-ES/firefox/addon/4664%5D" class="uri" class="urlextern" title="https://addons.mozilla.org/es-ES/firefox/addon/4664]">https://addons.mozilla.org/es-ES/firefox/addon/4664]</a> herramienta para el manejo de la red social twitter.
+    -   TwitterBar 2.9.3\[<a href="https://addons.mozilla.org/es-ES/firefox/addon/4664" class="uri" class="urlextern" title="https://addons.mozilla.org/es-ES/firefox/addon/4664">https://addons.mozilla.org/es-ES/firefox/addon/4664</a>\] herramienta para el manejo de la red social twitter.
 
-    -   VideoDownloadHelper 4.7.2 \[<a href="https://addons.mozilla.org/es-ES/firefox/addon/3006%5D" class="uri" class="urlextern" title="https://addons.mozilla.org/es-ES/firefox/addon/3006]">https://addons.mozilla.org/es-ES/firefox/addon/3006]</a> descarga audio/videos incrustrados en una página web, detecta calidad y formatos de los ficheros.
+    -   VideoDownloadHelper 4.7.2 \[<a href="https://addons.mozilla.org/es-ES/firefox/addon/3006" class="uri" class="urlextern" title="https://addons.mozilla.org/es-ES/firefox/addon/3006">https://addons.mozilla.org/es-ES/firefox/addon/3006</a>\] descarga audio/videos incrustrados en una página web, detecta calidad y formatos de los ficheros.
 
-    -   YouTube to MP3 1.0.6\[<a href="https://addons.mozilla.org/es-ES/firefox/addon/11047%5D" class="uri" class="urlextern" title="https://addons.mozilla.org/es-ES/firefox/addon/11047]">https://addons.mozilla.org/es-ES/firefox/addon/11047]</a> descarga el audio de un video de youtube en mp3 en el pc.
+    -   YouTube to MP3 1.0.6\[<a href="https://addons.mozilla.org/es-ES/firefox/addon/11047" class="uri" class="urlextern" title="https://addons.mozilla.org/es-ES/firefox/addon/11047">https://addons.mozilla.org/es-ES/firefox/addon/11047</a>\] descarga el audio de un video de youtube en mp3 en el pc.
 
-    -   ReloadEvery 3.6.3\[<a href="https://addons.mozilla.org/es-ES/firefox/addon/115%5D" class="uri" class="urlextern" title="https://addons.mozilla.org/es-ES/firefox/addon/115]">https://addons.mozilla.org/es-ES/firefox/addon/115]</a> permite recarga automática de una pestaña en el tiempo que indique el usuario.
+    -   ReloadEvery 3.6.3\[<a href="https://addons.mozilla.org/es-ES/firefox/addon/115" class="uri" class="urlextern" title="https://addons.mozilla.org/es-ES/firefox/addon/115">https://addons.mozilla.org/es-ES/firefox/addon/115</a>\] permite recarga automática de una pestaña en el tiempo que indique el usuario.
 
 ------------------------------------------------------------------------
 

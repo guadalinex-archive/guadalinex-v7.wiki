@@ -1,5 +1,5 @@
-4- Las tablas
-=============
+<a href="" id="las_tablas">4- Las tablas</a>
+============================================
 
 Antes de empezar a explicarte cómo se crean las tablas en el programa vamos a dejarte claros una serie de conceptos para que comprendas mejor el funcionamiento y la estructura interna de esas tablas.
 
@@ -11,8 +11,8 @@ Y los campos a su vez contienen valores, que pueden ser numéricos o sólo de te
 
 Una vez que tengamos creada nuestra tabla, cada vez que introduzcamos datos en todos los campos que componen una fila de la tabla estaremos creando un nuevo *registro*.
 
-Crear una tabla
----------------
+<a href="" id="crear_una_tabla">Crear una tabla</a>
+---------------------------------------------------
 
 En el ***Panel lateral de la Base de datos*** que aparece a la izquierda de la ventana debes hacer clic en el primer botón que es el de las tablas.
 
@@ -74,15 +74,15 @@ También tienes la posibilidad de elegir lo que quieres hacer a continuación: I
 
 **Explicación Animada**
 
-Añadir registros
-----------------
+<a href="" id="anadir_registros">Añadir registros</a>
+-----------------------------------------------------
 
 Para añadir registros haz doble clic encima de la tabla, te aparecerán las columnas con los campos y las filas para que vayas introduciendo datos.
 
 **Explicación Animada**
 
-Relaciones entre tablas
------------------------
+<a href="" id="relaciones_entre_tablas">Relaciones entre tablas</a>
+-------------------------------------------------------------------
 
 Para establecer relaciones entre los atributos de dos o más tablas accede en la barra de menús a **Herramientas→Relaciones**. Ve haciendo clic en aquellas tablas que quieras relacionar y luego haz clic en la pestaña ***Añadir***.
 

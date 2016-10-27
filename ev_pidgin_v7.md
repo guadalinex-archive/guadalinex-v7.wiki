@@ -1,5 +1,5 @@
-Evaluación de pidgin
---------------------
+<a href="" id="evaluacion_de_pidgin">Evaluación de pidgin</a>
+-------------------------------------------------------------
 
 24/Marzo/2010
 

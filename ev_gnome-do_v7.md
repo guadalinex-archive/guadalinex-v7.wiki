@@ -1,6 +1,6 @@
-#### Gnome-do
+#### <a href="" id="gnome-do">Gnome-do</a>
 
-##### Descripción y características
+##### <a href="" id="descripcion_y_caracteristicas">Descripción y características</a>
 
 **Versión:** gnome-do 0.8.3.1+dfsg-1
 
@@ -24,7 +24,7 @@
 
 -   Autocompletar texto buscado
 
-##### Ventaja VS Inconvenientes
+##### <a href="" id="ventaja_vs_inconvenientes">Ventaja VS Inconvenientes</a>
 
 **Ventajas:**
 

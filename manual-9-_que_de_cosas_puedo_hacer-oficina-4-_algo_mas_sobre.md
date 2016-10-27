@@ -1,8 +1,8 @@
-4- Algo más sobre...
-====================
+<a href="" id="algo_mas_sobre">4- Algo más sobre...</a>
+=======================================================
 
-Panel de tareas
----------------
+<a href="" id="panel_de_tareas">Panel de tareas</a>
+---------------------------------------------------
 
 -   Páginas maestras: aquellas ya creadas por el programa de forma predeterminada y cuyo diseño puedes aprovechar para meter tus datos sin tener que diseñar otro modelo nuevo de diapositiva.
 
@@ -24,8 +24,8 @@ Panel de tareas
 
 **Explicación Animada**
 
-Area de visualización
----------------------
+<a href="" id="area_de_visualizacion">Area de visualización</a>
+---------------------------------------------------------------
 
 -   Normal: presenta en el área de visualización la diapositiva de forma ampliada que tengas seleccionada en el cuadro de diapositivas.
 

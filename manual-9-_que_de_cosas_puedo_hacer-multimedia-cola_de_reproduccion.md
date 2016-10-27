@@ -1,5 +1,5 @@
-Cola de reproducción
-====================
+<a href="" id="cola_de_reproduccion">Cola de reproducción</a>
+=============================================================
 
 La cola de reproducción puedes utilizarla para almacenar de forma temporal en el programa aquellas canciones que quieres que reproduzca y en el orden que deseas que lo haga en ese momento.
 

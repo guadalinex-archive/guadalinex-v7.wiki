@@ -1,8 +1,8 @@
-##### Introducción
+##### <a href="" id="introduccion">Introducción</a>
 
 Dar a conocer la inciativa es parte de nuestro trabajo. Debemos valorar de qué forma o qué metodos vamos a seguir para mostrar al mundo Guadalinex.
 
-##### Sugerencias y comentarios
+##### <a href="" id="sugerencias_y_comentarios">Sugerencias y comentarios</a>
 
 \* Recuperando la página de Guadalinex en facebook además de otras redes sociales. Mantener estas páginas o grupos con noticias relativas a Guadalinex, recetas,… (darle vida). Quizás también en Twitter.(+1) \* Se podría crear una sección con píldoras informativas cortas y precisas y que no necesiten supervisión para ser publicadas. \* Impulsar el uso de GenteGuada entre la comunidad. Hacer un maratón????? (gymkana?) Incluirlo de serie. \* Planeta revisado con posts de blogs afines. \* Publicar noticias relativas al Software libre en general en la web de Guadalinex, no sólo noticias sobre Guadalinex.(en otra sección y se pueda escoger) \* Un Newsletter mensual con recetas, noticias, programas recomendados…(← Estilo a lo que tiene Ubuntu semanalmente no?) ¿Un blog no-oficial de Guadalinex del equipo? Más que nada para poder publicar novedades más rápidamente.
 

@@ -1,9 +1,9 @@
-Evaluación de aplicaciones de sonido
-------------------------------------
+<a href="" id="evaluacion_de_aplicaciones_de_sonido">Evaluación de aplicaciones de sonido</a>
+---------------------------------------------------------------------------------------------
 
 31/Marzo/2010
 
-### APLICACIONES EVALUADAS
+### <a href="" id="aplicaciones_evaluadas">APLICACIONES EVALUADAS</a>
 
 <a href="./ev_audacity_v7" class="wikilink1" title="ev_audacity_v7">Audacity</a>
 
@@ -13,7 +13,7 @@ Evaluación de aplicaciones de sonido
 
 <a href="./ev_vlc_v7" class="wikilink1" title="ev_vlc_v7">VLC</a>
 
-### CONCLUSIONES
+### <a href="" id="conclusiones">CONCLUSIONES</a>
 
 -   Cada aplicación tiene unas funcionalidades que ofrecen un abanico de posibilidades completo para la edición, reproducción y grabación de ficheros de audio al usuario.
 

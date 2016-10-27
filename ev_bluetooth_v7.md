@@ -1,15 +1,15 @@
-Evaluación de gestores de Bluetooth
------------------------------------
+<a href="" id="evaluacion_de_gestores_de_bluetooth">Evaluación de gestores de Bluetooth</a>
+-------------------------------------------------------------------------------------------
 
 09/Abril/2010
 
-### APLICACIONES EVALUADAS
+### <a href="" id="aplicaciones_evaluadas">APLICACIONES EVALUADAS</a>
 
 <a href="./ev_gnome-bluetooth_v7" class="wikilink1" title="ev_gnome-bluetooth_v7">Gnome-bluetooth</a>
 
 <a href="./ev_blueman_v7" class="wikilink1" title="ev_blueman_v7">Blueman</a>
 
-### CONCLUSIONES
+### <a href="" id="conclusiones">CONCLUSIONES</a>
 
 -   Blueman es un gestor más completo con más funcionalidades además de ser más intuitivo y más completo, con mucha más información
 

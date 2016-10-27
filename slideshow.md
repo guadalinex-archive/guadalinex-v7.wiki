@@ -1,5 +1,5 @@
-Presentación (SlideShow) durante la Instalación
------------------------------------------------
+<a href="" id="presentacion_slideshow_durante_la_instalacion">Presentación (SlideShow) durante la Instalación</a>
+-----------------------------------------------------------------------------------------------------------------
 
 Ubuntu incluye una nueva presentación (slideshow) durante la instalación (como tenía nuestra antigua Guadalinex V3). Posiblemente tengamos que adaptarlo.
 
@@ -31,9 +31,9 @@ Indice de páginas para el slideshow de instalación
 
 11. Ayuda
 
-### Contenido
+### <a href="" id="contenido">Contenido</a>
 
-#### Bienvenid@s
+#### <a href="" id="bienvenid_s">Bienvenid@s</a>
 
 -   Gracias por elegir Guadalinex
 
@@ -43,7 +43,7 @@ Indice de páginas para el slideshow de instalación
 
 -   Acompáñenos en esta presentación mientras el disco termina de instalarse
 
-#### Multimedia
+#### <a href="" id="multimedia">Multimedia</a>
 
 -   Escuche su música favorita y emisoras de radio online
 
@@ -51,7 +51,7 @@ Indice de páginas para el slideshow de instalación
 
 -   Crear sus propios CDs de audio, o DVDs con sus videos personales es muy fácil
 
-#### Internet
+#### <a href="" id="internet">Internet</a>
 
 -   Navegue por Internet sin miedo a virus y otros programas maliciosos
 
@@ -59,7 +59,7 @@ Indice de páginas para el slideshow de instalación
 
 -   Correo, chat, P2P, mensajería instantánea… ¡todo viene de serie!
 
-#### Control parental
+#### <a href="" id="control_parental">Control parental</a>
 
 -   *Nanny* es el programa de control para los m&aacute;s peque&ntilde;os
 
@@ -67,7 +67,7 @@ Indice de páginas para el slideshow de instalación
 
 -   Las páginas web inapropiadas serán bloqueadas automáticamente
 
-#### Juegos
+#### <a href="" id="juegos">Juegos</a>
 
 -   Disfrute buscando minas y con el popular *Sudoku*
 
@@ -75,7 +75,7 @@ Indice de páginas para el slideshow de instalación
 
 -   Juegos para aprender mientras estimula su cerebro
 
-#### Ofimática
+#### <a href="" id="ofimatica">Ofimática</a>
 
 -   Procesador de textos, Hoja de Cálculo, Presentaciones, Bases de Datos…
 
@@ -83,7 +83,7 @@ Indice de páginas para el slideshow de instalación
 
 -   O si lo prefiere, continúe con sus archivos como hasta ahora: ¡OpenOffice es compatible!
 
-#### Usabilidad
+#### <a href="" id="usabilidad">Usabilidad</a>
 
 -   Nos esforzamos para que Guadalinex sea cada vez más sencillo
 
@@ -91,7 +91,7 @@ Indice de páginas para el slideshow de instalación
 
 -   La nueva barra de iconos animada hará su trabajo más ágil
 
-#### Accesibilidad
+#### <a href="" id="accesibilidad">Accesibilidad</a>
 
 -   Todos los usuarios cuentan.
 
@@ -99,7 +99,7 @@ Indice de páginas para el slideshow de instalación
 
 -   Las voces en español le leerán la pantalla si lo desea
 
-#### Ayuda y Soporte Técnico
+#### <a href="" id="ayuda_y_soporte_tecnico">Ayuda y Soporte Técnico</a>
 
 -   Guadalinex está respaldado por la Junta de Andalucía
 
@@ -107,7 +107,7 @@ Indice de páginas para el slideshow de instalación
 
 -   Entre en nuestra web y cuéntenos su problema
 
-#### La Comunidad
+#### <a href="" id="la_comunidad">La Comunidad</a>
 
 -   Ahora forma parte de una gran comunidad
 
@@ -117,16 +117,16 @@ Indice de páginas para el slideshow de instalación
 
 -   Le esperamos en WWW.GUADALINEX.ORG
 
-### Beta
+### <a href="" id="beta">Beta</a>
 
 Archivo con la presentación en html/javascript:
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/slideshow-21may2010.tar.gz" class="media mediafile mf_gz wikilink2" title="slideshow-21may2010.tar.gz">slideshow-21may2010.tar.gz</a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/slideshow-21may2010.tar.gz" class="media mediafile mf_gz" title="slideshow-21may2010.tar.gz">slideshow-21may2010.tar.gz</a>
 
-### rc1
+### <a href="" id="rc1">rc1</a>
 
 Archivo con la presentación actualizada:
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/slideshow-final-10jun2010.tar.gz" class="media mediafile mf_gz wikilink2" title="slideshow-final-10jun2010.tar.gz">slideshow-final-10jun2010.tar.gz</a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/slideshow-final-10jun2010.tar.gz" class="media mediafile mf_gz" title="slideshow-final-10jun2010.tar.gz">slideshow-final-10jun2010.tar.gz</a>
 
 

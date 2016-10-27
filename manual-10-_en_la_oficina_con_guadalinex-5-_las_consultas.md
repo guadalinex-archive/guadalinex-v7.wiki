@@ -1,5 +1,5 @@
-5- Las consultas
-================
+<a href="" id="las_consultas">5- Las consultas</a>
+==================================================
 
 En nuestra base de datos las consultas constituyen un elemento muy importante y útil dentro del proceso, ya que son las preguntas que le hacemos al programa para recabar la información concreta que nos hace falta dentro de los datos contenidos en las tablas. Puede decirse que las consultas es una de las finalidades de una base de datos.
 
@@ -11,13 +11,13 @@ Este asistente de las consultas te guía a través de 8 pasos o ventanas, y seg�
 
 Tienes que seleccionar los campos de aquellas tablas sobre los que te interese realizar una consulta. La forma de seleccionarlos es igual a como te enseñamos en las tablas, haciendo doble clic sobre el campo en cuestión, y de esta manera, el campo pasa del cuadro de los ***Campos disponibles*** al cuadro de los ***Campos de la consulta***.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/campos_consultas.gif" class="media wikilink2" title="manual:10-_en_la_oficina_con_guadalinex:campos_consultas.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/campos_consultas.gif" title="Seleccionar campos" alt="Seleccionar campos" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/campos_consultas.gif" class="media" title="manual:10-_en_la_oficina_con_guadalinex:campos_consultas.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/campos_consultas.gif" title="Seleccionar campos" alt="Seleccionar campos" class="media" width="90" /></a>
 
 **-2ª ventana: Orden de clasificación**.
 
 Hace referencia al orden en el que quieres que aparezcan los campos en los resultados de la consulta. Los puedes ordenar también de manera ascendente o descendente.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/orden_campos_consultas.gif" class="media wikilink2" title="manual:10-_en_la_oficina_con_guadalinex:orden_campos_consultas.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/orden_campos_consultas.gif" title="Orden de clasificación" alt="Orden de clasificación" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/orden_campos_consultas.gif" class="media" title="manual:10-_en_la_oficina_con_guadalinex:orden_campos_consultas.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/orden_campos_consultas.gif" title="Orden de clasificación" alt="Orden de clasificación" class="media" width="90" /></a>
 
 **-3ª ventana: Condiciones de búsqueda**.
 
@@ -33,7 +33,7 @@ Tienes que especificar en esta ventana el campo elegido, la condición y el valo
 
 Traducido a un lenguaje en el que nos entendamos todos, esto quiere decir, que el programa va a realizar una búsqueda para ofrecerte como resultado todos aquellos registros en los que el nombre del empleado sea Manuel, es decir, va a recopilar a todos los empleados que se llamen Manuel en esa empresa.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/condiciones_busqueda_consulta.gif" class="media wikilink2" title="manual:10-_en_la_oficina_con_guadalinex:condiciones_busqueda_consulta.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/condiciones_busqueda_consulta.gif" title="Condiciones de búsqueda" alt="Condiciones de búsqueda" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/condiciones_busqueda_consulta.gif" class="media" title="manual:10-_en_la_oficina_con_guadalinex:condiciones_busqueda_consulta.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/condiciones_busqueda_consulta.gif" title="Condiciones de búsqueda" alt="Condiciones de búsqueda" class="media" width="90" /></a>
 
 **-4ª ventana: Detalle o resumen**.
 
@@ -45,7 +45,7 @@ Hace referencia al modo en el que prefieres obtener los resultados, que puede se
 
 -   Consulta resumida: muestra sólo los resultados de las funciones que nosotros hayamos agregado, por ejemplo, que te muestre sólo la suma de los resultados, el promedio, el máximo, o el mínimo.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/tipo_consulta_detallada.gif" class="media wikilink2" title="manual:10-_en_la_oficina_con_guadalinex:tipo_consulta_detallada.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/tipo_consulta_detallada.gif" title="Detalle" alt="Detalle" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/tipo_consulta_detallada.gif" class="media" title="manual:10-_en_la_oficina_con_guadalinex:tipo_consulta_detallada.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/tipo_consulta_detallada.gif" title="Detalle" alt="Detalle" class="media" width="90" /></a>
 
 **-5ª y 6ª ventana: Agrupación y condiciones de agrupación**.
 
@@ -55,13 +55,13 @@ En el caso de que en el paso anterior utilizaras la opción de consulta resumida
 
 En esta ventana puedes ponerle otro nombre más corto o diferente a los campos de las tablas sobre las que has realizado la consulta.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/alias_campos.gif" class="media wikilink2" title="manual:10-_en_la_oficina_con_guadalinex:alias_campos.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/alias_campos.gif" title="Alias" alt="Alias" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/alias_campos.gif" class="media" title="manual:10-_en_la_oficina_con_guadalinex:alias_campos.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/alias_campos.gif" title="Alias" alt="Alias" class="media" width="90" /></a>
 
 **-8ª ventana: Información general**.
 
 Resumen de todas las opciones que hemos elegido en nuestra consulta y también debes escribir el nombre que quieres darle a esa consulta para diferenciarla de las demás que realices.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/resultado_consulta.gif" class="media wikilink2" title="manual:10-_en_la_oficina_con_guadalinex:resultado_consulta.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/resultado_consulta.gif" title="Información general" alt="Información general" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/resultado_consulta.gif" class="media" title="manual:10-_en_la_oficina_con_guadalinex:resultado_consulta.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/resultado_consulta.gif" title="Información general" alt="Información general" class="media" width="90" /></a>
 
 ------------------------------------------------------------------------
 

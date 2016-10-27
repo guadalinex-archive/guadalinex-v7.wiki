@@ -1,10 +1,10 @@
-Documentación de Desarrollo de Guadalinex V7
-============================================
+<a href="" id="documentacion_de_desarrollo_de_guadalinex_v7">Documentación de Desarrollo de Guadalinex V7</a>
+=============================================================================================================
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/dottedlynxfront.png" class="media wikilink2" title="dottedlynxfront.png"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/dottedlynxfront.png" class="mediaright" width="300" /></a>En estas páginas detallaremos el proceso de desarrollo de Guadalinex V7 (codename Lince).
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/dottedlynxfront.png" class="media" title="dottedlynxfront.png"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/dottedlynxfront.png" class="mediaright" width="300" /></a>En estas páginas detallaremos el proceso de desarrollo de Guadalinex V7 (codename Lince).
 
-Roadmap
--------
+<a href="" id="roadmap">Roadmap</a>
+-----------------------------------
 
 -   Publicación de Guadalinex V7: **U + 30** (*U* = la fecha en que se libere Ubuntu 10.4 *Lucid Lynx*)
 
@@ -32,15 +32,15 @@ Roadmap
 
 -   <a href="./version_cd" class="wikilink1" title="version_cd">Versión CD</a>
 
-Calidad
--------
+<a href="" id="calidad">Calidad</a>
+-----------------------------------
 
 -   Definición del <a href="./test_de_calidad" class="wikilink1" title="test_de_calidad">test de calidad</a>
 
 -   Definición del <a href="./test_de_calidad_para_la_actualizacion" class="wikilink1" title="test_de_calidad_para_la_actualizacion">test de calidad para la actualizacion</a> de V6 a V7
 
-Tareas
-------
+<a href="" id="tareas">Tareas</a>
+---------------------------------
 
 -   <a href="./disenos_artwork" class="wikilink1" title="disenos_artwork">Diseños/Artwork</a>
 

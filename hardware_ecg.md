@@ -1,10 +1,10 @@
-##### Introducción
+##### <a href="" id="introduccion">Introducción</a>
 
 Guadalinex es una distribución destinada al público en general. Sabemos que la compatibilidad total es un objetivo dificilmente alcanzable, aunque poco a poco gracias a la mayor popularidad de sistemas basados en linux se va mejorando.
 
 Además con la popularidad que están alcanzando dispositivos como los ultraportátiles y móviles de última generación, su compatibilidad con guadalinex se antoja fundamental.
 
-##### Sugerencias y comentarios
+##### <a href="" id="sugerencias_y_comentarios">Sugerencias y comentarios</a>
 
 -   Versión para Netbook con ajustes de interfaz, tipo de letra, webcam, escritura en disco, wifi…
 

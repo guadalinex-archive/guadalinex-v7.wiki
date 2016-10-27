@@ -1,8 +1,8 @@
-Añado a mis contactos
-=====================
+<a href="" id="anado_a_mis_contactos">Añado a mis contactos</a>
+===============================================================
 
-Añadir contactos
-----------------
+<a href="" id="anadir_contactos">Añadir contactos</a>
+-----------------------------------------------------
 
 Te aconsejamos que vayas añadiendo tus contactos cuanto antes para poder acceder a todas las tareas y acciones que te permite realizar Evolution con tu lista de contactos.
 
@@ -16,11 +16,11 @@ Te recomendamos que cuando estés añadiendo un contacto por primera vez tambié
 
 Como ves, el programa ya te da una serie de categorías ya creadas por defecto para que selecciones la que más te convenga, sólo tienes que marcar la casilla de verificación de la categoría elegida. Pero puede ocurrir que ninguna de esas categorías sea de tu gusto y quieras crear las tuyas propias. En ese caso, haces clic en el botón ***Nuevo*** y tecleas el nombre de tu propia categoría.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/anadir_contacto_evolution.gif" class="media wikilink2" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:anadir_contacto_evolution.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/anadir_contacto_evolution.gif" title="Añadir contacto" alt="Añadir contacto" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/anadir_contacto_evolution.gif" class="media" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:anadir_contacto_evolution.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/anadir_contacto_evolution.gif" title="Añadir contacto" alt="Añadir contacto" class="media" width="90" /></a>
 
 Para modificar una categoría creada por ti, marca la casilla de verificación de la misma, y haz clic en el botón ***Editar*** de esa misma ventana. Repite el mismo proceso si lo que necesitas es borrarla, pero haciendo clic esta vez en el botón *Eliminar*.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/editar_o_eliminar_categoria_evolution.gif" class="media wikilink2" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:editar_o_eliminar_categoria_evolution.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/editar_o_eliminar_categoria_evolution.gif" title="Editar o eliminar categoría" alt="Editar o eliminar categoría" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/editar_o_eliminar_categoria_evolution.gif" class="media" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:editar_o_eliminar_categoria_evolution.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/editar_o_eliminar_categoria_evolution.gif" title="Editar o eliminar categoría" alt="Editar o eliminar categoría" class="media" width="90" /></a>
 
 **-Información personal**: datos personales sobre ese contacto (direcciones web, información laboral, fecha de su cumpleaños o aniversario, etc…).
 
@@ -28,14 +28,14 @@ Para modificar una categoría creada por ti, marca la casilla de verificación d
 
 **-Notas**: espacio para anotar cualquier información.
 
-Modificar y borrar contactos
-----------------------------
+<a href="" id="modificar_y_borrar_contactos">Modificar y borrar contactos</a>
+-----------------------------------------------------------------------------
 
 Entra en este apartado de ***Contactos***, y si lo que quieres es modificar datos de ese contacto, haz doble clic encima del contacto y accederás a las pestañas que contienen toda la información pudiendo realizar los cambios que quieras.
 
 Pero si lo que pretendes es borrar definitivamente a ese contacto de tu lista, lo seleccionas en negro y haces clic en el botón ***Borrar*** de la barra de iconos. También puedes hacer clic con el botón derecho del ratón encima del contacto y escoger la opción ***Borrar*** del menú desplegable.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/editar_o_eliminar_contacto_evolution.gif" class="media wikilink2" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:editar_o_eliminar_contacto_evolution.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/editar_o_eliminar_contacto_evolution.gif" title="Editar o eliminar contactos" alt="Editar o eliminar contactos" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/editar_o_eliminar_contacto_evolution.gif" class="media" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:editar_o_eliminar_contacto_evolution.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/editar_o_eliminar_contacto_evolution.gif" title="Editar o eliminar contactos" alt="Editar o eliminar contactos" class="media" width="90" /></a>
 
 ------------------------------------------------------------------------
 

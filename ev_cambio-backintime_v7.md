@@ -1,6 +1,6 @@
 Para evaluar el cambio de la aplicación para Backup de Guadalinex V6 (BackInTime) haremos la pruebas con un equipo con Ubuntu Lucid Lynk Beta1, el cual tiene el siguiente sistema de ficheros:
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/gparted-backups.png" class="media wikilink2" title="gparted-backups.png"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/gparted-backups.png" class="mediacenter" width="500" height="400" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/gparted-backups.png" class="media" title="gparted-backups.png"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/gparted-backups.png" class="mediacenter" width="500" height="400" /></a>
 
 Nota: El directorio /home ha sido rellanado con imágenes iso, videos, documentos, etc.
 
@@ -34,7 +34,7 @@ Para la evaluación se van a seguir los siguientes criterios:
 
 -   Directorios de destino/origen a la hora de guardar/realizar backup's
 
-### Conclusión
+### <a href="" id="conclusion">Conclusión</a>
 
 Teniendo en cuenta los criterios anteriores y sobre todo el proceso de restauración los dos candidatos son:
 
@@ -46,17 +46,15 @@ Entre estos dos los puntos fuertes de cada uno son:
 
 -   SimpleBackup
 
-Facilidad de uso
-
 ``` code
+  Facilidad de uso 
   Mas posibilidades para programar (horas, minutos, etc..)
 ```
 
 -   Back In Time
 
-Fiabilidad a la hora de restaurar
-
 ``` code
+  Fiabilidad a la hora de restaurar 
   Rapidez a la hora de hacer / restaurar el backup
 ```
 

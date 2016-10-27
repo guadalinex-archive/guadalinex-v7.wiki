@@ -1,6 +1,6 @@
-#### Gthumb (versión 2.11.2.1-2)
+#### <a href="" id="gthumb_version_2.11.2.1-2">Gthumb (versión 2.11.2.1-2)</a>
 
-##### Descripción de la aplicación
+##### <a href="" id="descripcion_de_la_aplicacion">Descripción de la aplicación</a>
 
 **Lugar de descarga:** Respositorios Oficiales de Ubuntu Lucid
 
@@ -18,7 +18,7 @@ Sencillo visualizardor y editor de imágenes el cual tiene las siguientes caract
 
 -   Se le pueden añadir extensiones descargadas (no de manera sencilla)
 
-##### Enumeración de las ventajas e inconvenientes encontradas en la inclusión por defecto en GV7
+##### <a href="" id="enumeracion_de_las_ventajas_e_inconvenientes_encontradas_en_la_inclusion_por_defecto_en_gv7">Enumeración de las ventajas e inconvenientes encontradas en la inclusión por defecto en GV7</a>
 
 =Ventajas=
 

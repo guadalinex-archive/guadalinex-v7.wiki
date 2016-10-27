@@ -1,5 +1,5 @@
-2- Abrir una presentación nueva o que ya existe
-===============================================
+<a href="" id="abrir_una_presentacion_nueva_o_que_ya_existe">2- Abrir una presentación nueva o que ya existe</a>
+================================================================================================================
 
 Una vez que hemos entrado en el programa observarás que se abre automáticamente un asistente que te ayudará paso a paso en el proceso de creación de una presentación.
 

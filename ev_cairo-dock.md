@@ -1,4 +1,4 @@
-#### Cairo Dock
+#### <a href="" id="cairo_dock">Cairo Dock</a>
 
 **Versión:** cairo-dock (versión 2.1.3-6-0ubuntu1)
 
@@ -8,7 +8,7 @@ cairo-dock-core (versión 2.1.3-6-0ubuntu1) cairo-dock-data (versión 2.1.3-6-0u
 
 **Descarga:** Repositorios Oficiales Ubuntu Lucid Lynx
 
-##### Descripción y Características
+##### <a href="" id="descripcion_y_caracteristicas">Descripción y Características</a>
 
 Las características este dock que se puede ejecutaren dos modos, con OpenGL o sin éste. En el equipo de pruebas el modo con OpenGL no funcionaba de manera correcta ya que éste modo incluye efectos visuales extras en los iconos, como animaciones y diferentes efectos (todos ellos configurables). Las características a continuación descritas son del modo de funcionamiento sin OpenGL. Estas son:
 
@@ -22,7 +22,7 @@ Las características este dock que se puede ejecutaren dos modos, con OpenGL o s
 
 -   Permite instalar nuevos temas, así como previsualizarlos.
 
-##### Ventajas VS Inconvenientes
+##### <a href="" id="ventajas_vs_inconvenientes">Ventajas VS Inconvenientes</a>
 
 **Ventajas:**
 

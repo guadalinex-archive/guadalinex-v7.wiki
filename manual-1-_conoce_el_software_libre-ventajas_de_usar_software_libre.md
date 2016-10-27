@@ -1,5 +1,5 @@
-Ventajas de usar Software Libre
-===============================
+<a href="" id="ventajas_de_usar_software_libre">Ventajas de usar Software Libre</a>
+===================================================================================
 
 Entre las principales ventajas que supone el uso del Software Libre:
 

@@ -1,10 +1,10 @@
-### Educativos
+### <a href="" id="educativos">Educativos</a>
 
 **Espacio necesario para aplicaciones educativas seleccionadas: 96 MB**
 
 Selección: **childsplay, gtick, klavaro, mathwar, openuniverse, rasmol, tuxmath, tuxpaint, tuxtype**
 
-#### atlas3
+#### <a href="" id="atlas3">atlas3</a>
 
 | Tamaño paquetes | Espacio instalado en disco |
 |-----------------|----------------------------|
@@ -14,7 +14,7 @@ Selección: **childsplay, gtick, klavaro, mathwar, openuniverse, rasmol, tuxmath
 |--------------|
 |              |
 
-#### gcompris
+#### <a href="" id="gcompris">gcompris</a>
 
 50 actividades educativas pensadas para niños de 2 a 10 años.
 
@@ -40,7 +40,7 @@ Paquete a incluir para estar traducido → ***gcompris-sound-es***
 | python-gtkglext1            |
 | python-opengl               |
 
-#### gtick
+#### <a href="" id="gtick">gtick</a>
 
 **Incluir**
 
@@ -54,7 +54,7 @@ Metrónomo, aplicación para indicar el tiempo/compás de la música.
 |------------------|
 | gtick oss-compat |
 
-#### gperiodic
+#### <a href="" id="gperiodic">gperiodic</a>
 
 Tabla periódica de los elementos \[inglés\]
 
@@ -66,7 +66,7 @@ Tabla periódica de los elementos \[inglés\]
 |--------------|
 | NO TIENE     |
 
-#### keduca
+#### <a href="" id="keduca">keduca</a>
 
 Aplicación para generar exámenes. No aparece en repositorios
 
@@ -78,7 +78,7 @@ Aplicación para generar exámenes. No aparece en repositorios
 |--------------|
 |              |
 
-#### childsplay
+#### <a href="" id="childsplay">childsplay</a>
 
 **INCLUIR**
 
@@ -96,7 +96,7 @@ Conjunto de juegos educativos para los niños
 | ttf-dejavu                    |
 | ttf-dejavu-extra              |
 
-#### kgeography
+#### <a href="" id="kgeography">kgeography</a>
 
 ayuda de aprendizaje geográfico para KDE 4
 
@@ -193,7 +193,7 @@ ayuda de aprendizaje geográfico para KDE 4
 | libtaskmanager4                  |
 | libweather-ion4                  |
 
-#### kig
+#### <a href="" id="kig">kig</a>
 
 Herramienta de geometría interactiva para KDE 4
 
@@ -205,7 +205,7 @@ Herramienta de geometría interactiva para KDE 4
 |---------------------------|
 | KDE, ver paquete anterior |
 
-#### klatin
+#### <a href="" id="klatin">klatin</a>
 
 No aparece en repositorios.
 
@@ -213,7 +213,7 @@ No aparece en repositorios.
 |-----------------|----------------------------|
 |                 |                            |
 
-#### kpercentage
+#### <a href="" id="kpercentage">kpercentage</a>
 
 No aparece en repositorios.
 
@@ -221,7 +221,7 @@ No aparece en repositorios.
 |-----------------|----------------------------|
 |                 |                            |
 
-#### ktechlab
+#### <a href="" id="ktechlab">ktechlab</a>
 
 Simulador de circuitos para microcontroladores y dispositivos electrónicos
 
@@ -244,7 +244,7 @@ Simulador de circuitos para microcontroladores y dispositivos electrónicos
 | liblualib50    |
 | libqt3-mt      |
 
-#### klavaro
+#### <a href="" id="klavaro">klavaro</a>
 
 **Incluir**
 
@@ -259,7 +259,7 @@ Tutor para aprender a teclear correctamente.
 | klavaro               |
 | libgtkdatabox-0.9.0-1 |
 
-#### kvoctrain
+#### <a href="" id="kvoctrain">kvoctrain</a>
 
 No aparece en repositorios.
 
@@ -267,7 +267,7 @@ No aparece en repositorios.
 |-----------------|----------------------------|
 |                 |                            |
 
-#### kwordquiz
+#### <a href="" id="kwordquiz">kwordquiz</a>
 
 Programa de aprendizaje por tarjetas para KDE 4
 
@@ -279,7 +279,7 @@ Programa de aprendizaje por tarjetas para KDE 4
 |--------------|
 | KDE          |
 
-#### mathwar
+#### <a href="" id="mathwar">mathwar</a>
 
 **Incluir**
 
@@ -289,7 +289,7 @@ Un juego de cartas diseñado para enseñar matemáticas sencillas.
 |-----------------|----------------------------|
 | **513 kB**      | 766kB                      |
 
-#### noteedit
+#### <a href="" id="noteedit">noteedit</a>
 
 Editor de música KDE
 
@@ -310,7 +310,7 @@ Editor de música KDE
 | noteedit         |
 | noteedit-data    |
 
-#### openuniverse
+#### <a href="" id="openuniverse">openuniverse</a>
 
 **Incluir**
 
@@ -327,7 +327,7 @@ Simulador del universo en 3D
 | openuniverse        |
 | openuniverse-common |
 
-#### rasmol
+#### <a href="" id="rasmol">rasmol</a>
 
 **Incluir**
 
@@ -343,7 +343,7 @@ Visualizador de moléculas
 | libcvector2  |
 | rasmol       |
 
-#### rosegarden4
+#### <a href="" id="rosegarden4">rosegarden4</a>
 
 Editor musical MIDI.
 
@@ -376,7 +376,7 @@ Editor musical MIDI.
 | texinfo             |
 | texlive-binaries    |
 
-#### scilab
+#### <a href="" id="scilab">scilab</a>
 
 Software científico para cálculo numérico.
 
@@ -431,7 +431,7 @@ Software científico para cálculo numérico.
 | scilab-include               |
 | scilab-minimal-bin           |
 
-#### squeak-image
+#### <a href="" id="squeak-image">squeak-image</a>
 
 Paquete de transición para squeak-image
 
@@ -445,7 +445,7 @@ Paquete de transición para squeak-image
 | squeak-sources3.9 |
 | squeak-vm         |
 
-#### tuxmath
+#### <a href="" id="tuxmath">tuxmath</a>
 
 **Incluir**
 
@@ -461,7 +461,7 @@ juego matemático para niños, con Tux
 | ttf-sil-andika |
 | tuxmath        |
 
-#### tuxpaint
+#### <a href="" id="tuxpaint">tuxpaint</a>
 
 **Incluir**
 
@@ -481,7 +481,7 @@ Un programa de dibujo para niños pequeños
 | tuxpaint-plugins-default |
 | tuxpaint-stamps-default  |
 
-#### tuxtype
+#### <a href="" id="tuxtype">tuxtype</a>
 
 **Incluir**
 
@@ -509,7 +509,7 @@ Tutor para aprender a teclear correctamente.
 
 <a href="http://qalculate.sourceforge.net/screenshots.html" class="urlextern" title="http://qalculate.sourceforge.net/screenshots.html">Qalculate</a> Calculadora Científica
 
-### Juegos
+### <a href="" id="juegos">Juegos</a>
 
 <a href="./ver_suplementos_de_juegos_anterior" class="wikilink2" title="ver_suplementos_de_juegos_anterior">juegos_old</a>
 
@@ -567,11 +567,11 @@ blobwars - A platform shooting game
 
 <a href="http://forja.guadalinex.org/webs/tripong/doku.php" class="urlextern" title="http://forja.guadalinex.org/webs/tripong/doku.php">tripong</a>
 
-### Desarrollo
+### <a href="" id="desarrollo">Desarrollo</a>
 
 <a href="./desarrollo_old" class="wikilink1" title="desarrollo_old">Ver suplemento de desarrollo anterior</a>
 
-##### MySQL
+##### <a href="" id="mysql">MySQL</a>
 
 | Paquete               | Tamaño(bytes) |
 |-----------------------|---------------|
@@ -581,7 +581,7 @@ blobwars - A platform shooting game
 | mysql-server-core-5.1 | 4711474       |
 | mysql-common          | 97082         |
 
-##### SQLite
+##### <a href="" id="sqlite">SQLite</a>
 
 | Paquete      | Tamaño(bytes) |
 |--------------|---------------|
@@ -590,20 +590,20 @@ blobwars - A platform shooting game
 | libreadline6 | 142950        |
 | sqlite3-doc  | 2052686       |
 
-##### Glade
+##### <a href="" id="glade">Glade</a>
 
 | Paquete     | Tamaño(bytes) |
 |-------------|---------------|
 | glade-3     | 89062         |
 | libgtk2.0-0 | 2504728       |
 
-##### Geany
+##### <a href="" id="geany">Geany</a>
 
 | Paquete | Tamaño(bytes) |
 |---------|---------------|
 | geany   | 2366426       |
 
-##### Anjuta
+##### <a href="" id="anjuta">Anjuta</a>
 
 | Paquete           | Tamaño(bytes) |
 |-------------------|---------------|
@@ -622,13 +622,13 @@ blobwars - A platform shooting game
 | libvala0          | 928602        |
 | m4                | 240538        |
 
-##### Java-SDK
+##### <a href="" id="java-sdk">Java-SDK</a>
 
 | Paquete       | Tamaño(bytes) |
 |---------------|---------------|
 | sun-java6-jdk | 20763386      |
 
-##### Eclipse
+##### <a href="" id="eclipse">Eclipse</a>
 
 | Paquete     | Tamaño(bytes) |
 |-------------|---------------|
@@ -636,7 +636,7 @@ blobwars - A platform shooting game
 | eclipse-jdt | 39885216      |
 | eclipse-pde | 16084136      |
 
-##### HTML
+##### <a href="" id="html">HTML</a>
 
 | Paquete           | Tamaño(bytes) |
 |-------------------|---------------|
@@ -650,7 +650,7 @@ blobwars - A platform shooting game
 | quanta-data       | 966574        |
 | tidy              | 23854         |
 
-##### CVS
+##### <a href="" id="cvs">CVS</a>
 
 | Paquete          | Tamaño(bytes) |
 |------------------|---------------|
@@ -663,15 +663,15 @@ blobwars - A platform shooting game
 | git-core         | 5622640       |
 | libcurl3-gnutls  | 216146        |
 
-##### LDAP
+##### <a href="" id="ldap">LDAP</a>
 
 | Paquete | Tamaño(bytes) |
 |---------|---------------|
 | slapd   | 1553282       |
 
-#### Tamaño total del Suplemento de Desarrollo 145 MB (Aprox)
+#### <a href="" id="tamano_total_del_suplemento_de_desarrollo_145_mb_aprox">Tamaño total del Suplemento de Desarrollo 145 MB (Aprox)</a>
 
-### Varios
+### <a href="" id="varios">Varios</a>
 
 azureus - cliente de BitTorrent
 

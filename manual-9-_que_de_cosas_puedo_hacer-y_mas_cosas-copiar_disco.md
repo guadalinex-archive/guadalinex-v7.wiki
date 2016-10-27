@@ -1,5 +1,5 @@
-Copiar disco
-============
+<a href="" id="copiar_disco">Copiar disco</a>
+=============================================
 
 Te permite realizar una copia de un disco CD o DVD, es decir, de disco a disco.
 

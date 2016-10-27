@@ -1,5 +1,5 @@
-6- Los formularios
-==================
+<a href="" id="los_formularios">6- Los formularios</a>
+======================================================
 
 Si te fijas en el aspecto que tienen tus datos en las tablas, verás que son registros con datos insertados en filas, un aspecto, por decirlo de alguna manera, poco elegante. Pues los formularios están pensados para presentar todos esos datos de las tablas de forma más presentable y agradable para la vista y además pudiendo incluir elementos como texto, gráficos, imágenes, etc…, opciones que en el formato que ofrecen las tablas no son posibles.
 

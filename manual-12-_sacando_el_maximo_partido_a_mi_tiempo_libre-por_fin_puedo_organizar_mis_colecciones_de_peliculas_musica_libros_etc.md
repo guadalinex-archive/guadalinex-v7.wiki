@@ -1,7 +1,7 @@
-Por fin puedo organizar mis colecciones de películas, música, libros, etc...
-============================================================================
+<a href="" id="por_fin_puedo_organizar_mis_colecciones_de_peliculas_musica_libros_etc">Por fin puedo organizar mis colecciones de películas, música, libros, etc...</a>
+=======================================================================================================================================================================
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/gcstar.png" class="media wikilink2" title="manual:12-_sacando_el_maximo_partido_a_mi_tiempo_libre:gcstar.png"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/gcstar.png" title="GCstar" alt="GCstar" class="mediaright" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/gcstar.png" class="media" title="manual:12-_sacando_el_maximo_partido_a_mi_tiempo_libre:gcstar.png"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/gcstar.png" title="GCstar" alt="GCstar" class="mediaright" /></a>
 
 Seguro que habrás pensado más de una vez en la gran cantidad de libros, películas, CDs de música, etc… que inundan las estanterías de tu casa y que te gustaría tener un programa para organizar todo ese material. De esta manera evitarías adquirir un libro o película que ya tienes o no se te olvidaría a quién le dejaste el último capítulo de tu serie preferida.
 
@@ -13,11 +13,11 @@ Y muchas más posibilidades que te ofrece GCstar y que te iremos descubriendo a 
 
 <a href="./manual-12-_sacando_el_maximo_partido_a_mi_tiempo_libre-entro_a_gcstar" class="wikilink1" title="manual:12-_sacando_el_maximo_partido_a_mi_tiempo_libre:entro_a_gcstar">Entro a GCstar.</a>
 
-<a href="./manual-12-_sacando_el_maximo_partido_a_mi_tiempo_libre-como_se_muestra_la_informacion" class="wikilink1" title="manual:12-_sacando_el_maximo_partido_a_mi_tiempo_libre:como_se_muestra_la_informacion">¿Cómo se muestra la información</a>
+<a href="./manual-12-_sacando_el_maximo_partido_a_mi_tiempo_libre-como_se_muestra_la_informacion" class="wikilink1" title="manual:12-_sacando_el_maximo_partido_a_mi_tiempo_libre:como_se_muestra_la_informacion">¿Cómo se muestra la información?.</a>
 
 <a href="./manual-12-_sacando_el_maximo_partido_a_mi_tiempo_libre-anado_mis_colecciones" class="wikilink1" title="manual:12-_sacando_el_maximo_partido_a_mi_tiempo_libre:anado_mis_colecciones">Añado mis colecciones.</a>
 
-<a href="./manual-12-_sacando_el_maximo_partido_a_mi_tiempo_libre-a_quien_le_preste_esa_pelicula_libro_cd" class="wikilink1" title="manual:12-_sacando_el_maximo_partido_a_mi_tiempo_libre:a_quien_le_preste_esa_pelicula_libro_cd">¿A quién le presté esa película, libro, CD,...</a>
+<a href="./manual-12-_sacando_el_maximo_partido_a_mi_tiempo_libre-a_quien_le_preste_esa_pelicula_libro_cd" class="wikilink1" title="manual:12-_sacando_el_maximo_partido_a_mi_tiempo_libre:a_quien_le_preste_esa_pelicula_libro_cd">¿A quién le presté esa película, libro, CD,...?.</a>
 
 <a href="./manual-12-_sacando_el_maximo_partido_a_mi_tiempo_libre-etiqueto_mis_colecciones" class="wikilink1" title="manual:12-_sacando_el_maximo_partido_a_mi_tiempo_libre:etiqueto_mis_colecciones">Etiqueto mis colecciones.</a>
 

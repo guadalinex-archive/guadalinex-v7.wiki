@@ -1,5 +1,5 @@
-¿Cómo creo mi propia base de datos?
-===================================
+<a href="" id="como_creo_mi_propia_base_de_datos">¿Cómo creo mi propia base de datos?</a>
+=========================================================================================
 
 OpenOffice Base es un programa que se utiliza para gestionar bases de datos. Y quizás te preguntes ¿qué es una base de datos?, pues es un conjunto de datos que están clasificados, organizados, y relacionados entre sí con el fin de obtener información específica de ellos a través de consultas.
 
@@ -21,13 +21,13 @@ OpenOffice Base es un programa que se utiliza para gestionar bases de datos. Y q
 
 **—————————————————————————————————————————————————**
 
-Para más información sobre el programa de base de datos OpenOffice Base:
+&lt;WRAP round info&gt;Para más información sobre el programa de base de datos OpenOffice Base:
 
 <a href="http://www.openoffice.org/product/base.html" class="uri" class="urlextern" title="http://www.openoffice.org/product/base.html">http://www.openoffice.org/product/base.html</a>
 
 <a href="http://www.guadalinex.org/mas-programas/descargas/documentos-de-guadalinex/fasciculos/7-Base.pdf/view" class="uri" class="urlextern" title="http://www.guadalinex.org/mas-programas/descargas/documentos-de-guadalinex/fasciculos/7-Base.pdf/view">http://www.guadalinex.org/mas-programas/descargas/documentos-de-guadalinex/fasciculos/7-Base.pdf/view</a>
 
-<a href="http://es.wikipedia.org/wiki/OpenOffice.org_Base" class="uri" class="urlextern" title="http://es.wikipedia.org/wiki/OpenOffice.org_Base">http://es.wikipedia.org/wiki/OpenOffice.org_Base</a>
+<a href="http://es.wikipedia.org/wiki/OpenOffice.org_Base" class="uri" class="urlextern" title="http://es.wikipedia.org/wiki/OpenOffice.org_Base">http://es.wikipedia.org/wiki/OpenOffice.org_Base</a>&lt;/WRAP&gt;
 
 ------------------------------------------------------------------------
 

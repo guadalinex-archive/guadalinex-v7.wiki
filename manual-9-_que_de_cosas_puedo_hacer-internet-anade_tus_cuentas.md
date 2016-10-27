@@ -1,5 +1,5 @@
-Añade tus cuentas
-=================
+<a href="" id="anade_tus_cuentas">Añade tus cuentas</a>
+=======================================================
 
 Si es la primera vez que utilizas el programa, te aparecerá una ventana de bienvenida donde te aclara que antes de poder usar Pidgin tienes que añadir las diferentes cuentas de correo electrónico que manejes. Hoy en día es muy normal que una misma persona posea varias cuentas de correo de diferentes tipos, una de Hotmail, otra de Yahoo, otra de Gmail, etc…
 

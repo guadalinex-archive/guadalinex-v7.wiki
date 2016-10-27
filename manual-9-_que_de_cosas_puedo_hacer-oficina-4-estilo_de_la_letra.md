@@ -1,5 +1,5 @@
-4-Estilo de la letra
-====================
+<a href="" id="estilo_de_la_letra">4-Estilo de la letra</a>
+===========================================================
 
 Todas las herramientas disponibles a tu alcance para darle al texto un formato determinado se encuentran en el menú ***Formato*** de la barra de menús, pero si quieres hacerlo más fácil, utiliza los botones de la barra de formato que incluyen las funciones que se utilizan con más frecuencia. Tanto en el menú ***Formato*** como en la barra de formato encontrarás todas las opciones disponibles para cambiar la letra del texto, los párrafos, el formato de página, los márgenes, el color, etc…
 
@@ -23,7 +23,7 @@ Todas las herramientas disponibles a tu alcance para darle al texto un formato d
 
 **Explicación Animada**\*
 
-Si lees en algún otro sitio las palabras ***fuente***, ***tipografía***, ***carácter***, referidas al entorno del procesador de textos, en realidad, dichos términos se refieren a las letras del texto que estás escribiendo.
+&lt;WRAP round info&gt;Si lees en algún otro sitio las palabras ***fuente***, ***tipografía***, ***carácter***, referidas al entorno del procesador de textos, en realidad, dichos términos se refieren a las letras del texto que estás escribiendo.&lt;/WRAP&gt;
 
 ------------------------------------------------------------------------
 

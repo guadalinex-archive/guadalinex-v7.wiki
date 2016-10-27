@@ -1,5 +1,5 @@
-Inicio una conversación
-=======================
+<a href="" id="inicio_una_conversacion">Inicio una conversación</a>
+===================================================================
 
 Si ya has añadido todos tus contactos, los has organizado en grupos, y tu estado es ***Disponible***, vamos a explicarte como puedes hablar con todos ellos. Tan fácil como hacer <a href="./manual-14-_glosario_de_terminos-de_la_a_a_la_z#d" class="wikilink1" title="manual:14-_glosario_de_terminos:de_la_a_a_la_z">doble clic</a> encima del contacto con el que quieres iniciar una conversación. A partir de aquí, ya se te abre una ventana de conversación independiente. Además, si estás hablando con dos personas a la vez, no se te abrirán dos ventanas sino que puedes gestionar las dos conversaciones a través de pestañas con el nombre del contacto, de manera que puedes ir haciendo <a href="./manual-14-_glosario_de_terminos-de_la_a_a_la_z#c" class="wikilink1" title="manual:14-_glosario_de_terminos:de_la_a_a_la_z">clic</a> encima de la pestaña del usuario para seguir la conversación con él.
 
@@ -15,11 +15,11 @@ En esta ventana de conversación de Pidgin te encuentras de arriba abajo:
 
 -Un recuadro blanco inferior: donde vas a escribir el diálogo de tu conversación para después pulsar la tecla ***Intro*** y que le llegue a la persona con la que estás hablando.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/conversacion.gif" class="media wikilink2" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:conversacion.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/conversacion.gif" title="Iniciar una conversación" alt="Iniciar una conversación" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/conversacion.gif" class="media" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:conversacion.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/conversacion.gif" title="Iniciar una conversación" alt="Iniciar una conversación" class="media" width="90" /></a>
 
 Si entras en el menú ***Conversación*** observarás que hay muchas acciones del Pidgin que también se pueden hacer desde aquí y que ya te hemos explicado, como por ejemplo, ver el historial de conversaciones que has mantenido con ese contacto, eliminar o bloquear a esa persona, insertar un enlace a una página web en una conversación, etc…
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/opciones_pestana_conversacion.gif" class="media wikilink2" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:opciones_pestana_conversacion.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/opciones_pestana_conversacion.gif" title="Menú conversación" alt="Menú conversación" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/opciones_pestana_conversacion.gif" class="media" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:opciones_pestana_conversacion.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/opciones_pestana_conversacion.gif" title="Menú conversación" alt="Menú conversación" class="media" width="90" /></a>
 
 ------------------------------------------------------------------------
 

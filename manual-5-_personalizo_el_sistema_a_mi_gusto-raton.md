@@ -1,13 +1,13 @@
-Ratón
-=====
+<a href="" id="raton">Ratón</a>
+===============================
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/raton.png" class="media wikilink2" title="manual:5-_personalizo_el_sistema_a_mi_gusto:raton.png"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/raton.png" title="Ratón" alt="Ratón" class="mediaright" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/raton.png" class="media" title="manual:5-_personalizo_el_sistema_a_mi_gusto:raton.png"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/raton.png" title="Ratón" alt="Ratón" class="mediaright" /></a>
 
 Al igual que muchos otros elementos del sistema tú también puedes modificar las opciones de funcionamiento del ratón para que te sientas más cómodo manejándolo.
 
 Para acceder a estas opciones debes colocarte con el ratón en el panel superior del escritorio y entrar en el menú **Sistema→Preferencias→Ratón**.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/entrar_raton.gif" class="media wikilink2" title="manual:5-_personalizo_el_sistema_a_mi_gusto:entrar_raton.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/entrar_raton.gif" title="Preferencias ratón" alt="Preferencias ratón" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/entrar_raton.gif" class="media" title="manual:5-_personalizo_el_sistema_a_mi_gusto:entrar_raton.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/entrar_raton.gif" title="Preferencias ratón" alt="Preferencias ratón" class="media" width="90" /></a>
 
 Ahora podrás ver una ventana de preferencias del ratón que contiene dos pestañas, ***General*** y ***Accesibilidad***:
 
@@ -33,15 +33,15 @@ Ahora podrás ver una ventana de preferencias del ratón que contiene dos pesta�
 
 -   Tiempo de espera de la pulsación doble: aquí puedes modificar el tiempo de espera del ratón entre un clic y el siguiente clic en un mismo elemento para que el sistema lo interprete como un doble clic.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/pestana_general_raton.gif" class="media wikilink2" title="manual:5-_personalizo_el_sistema_a_mi_gusto:pestana_general_raton.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/pestana_general_raton.gif" title="Pestaña general" alt="Pestaña general" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/pestana_general_raton.gif" class="media" title="manual:5-_personalizo_el_sistema_a_mi_gusto:pestana_general_raton.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/pestana_general_raton.gif" title="Pestaña general" alt="Pestaña general" class="media" width="90" /></a>
 
 2- La otra pestaña de ***Accesibilidad*** te la explicamos en el apartado concreto sobre <a href="http://forja.guadalinex.org/webs/guadalinexv7/doku.php?id=manual:6-_todos_nuestros_usuarios_cuentan._accesibilidad.:accesibilidad_en_el_raton" class="urlextern" title="http://forja.guadalinex.org/webs/guadalinexv7/doku.php?id=manual:6-_todos_nuestros_usuarios_cuentan._accesibilidad.:accesibilidad_en_el_raton">Accesibilidad en el ratón</a> que tratamos en este manual.
 
-El puntero es esa flechita que aparece en tu pantalla, que se utiliza para seleccionar elementos y que imita el movimiento de tu mano cuando mueves el ratón.
+&lt;WRAP round info&gt;El puntero es esa flechita que aparece en tu pantalla, que se utiliza para seleccionar elementos y que imita el movimiento de tu mano cuando mueves el ratón.&lt;/WRAP&gt;
 
 ------------------------------------------------------------------------
 
-**Anterior**: <a href="./manual-4-_conociendo_el_escritorio_clasico_o_moderno_-parte_central_del_escritorio" class="wikilink2" title="manual:4-_conociendo_el_escritorio_clasico_o_moderno:parte_central_del_escritorio">4- Conociendo el escritorio, ¿clásico o moderno? &gt;&gt; Parte central del escritorio</a>
+**Anterior**: <a href="./manual-4-_conociendo_el_escritorio_clasico_o_moderno_-parte_central_del_escritorio" class="wikilink1" title="manual:4-_conociendo_el_escritorio_clasico_o_moderno_:parte_central_del_escritorio">4- Conociendo el escritorio, ¿clásico o moderno? &gt;&gt; Parte central del escritorio</a>
 
 **Siguiente**: <a href="./manual-5-_personalizo_el_sistema_a_mi_gusto-teclado" class="wikilink1" title="manual:5-_personalizo_el_sistema_a_mi_gusto:teclado">Teclado</a>
 

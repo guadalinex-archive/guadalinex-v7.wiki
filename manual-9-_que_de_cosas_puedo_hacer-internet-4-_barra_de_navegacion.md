@@ -1,5 +1,5 @@
-4- Barra de navegación
-======================
+<a href="" id="barra_de_navegacion">4- Barra de navegación</a>
+==============================================================
 
 Está situada a la derecha de la barra de herramientas. Representa un recuadro en blanco donde escribes las direcciones de las páginas web para poder acceder a ellas.
 

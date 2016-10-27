@@ -1,5 +1,5 @@
-Accesibilidad en el ratón
-=========================
+<a href="" id="accesibilidad_en_el_raton">Accesibilidad en el ratón</a>
+=======================================================================
 
 Para acceder al apartado de accesibilidad del ratón, tienes que colocarte en el panel superior del escritorio y hacer clic en el menú **Sistema→Preferencias→Ratón→Accesibilidad.**
 
@@ -21,7 +21,7 @@ A continuación, puedes seleccionar entre:
 
 -Elegir el tipo de pulsación con gestos del ratón: te permite asociar un tipo de pulsación con un gesto determinado del ratón. Los tipos de pulsaciones a elegir son simple, doble, arrastre y secundario o botón derecho del ratón, y estas pulsaciones puedes escoger que se realicen cuando muevas el ratón a la derecha, la izquierda, arriba o abajo.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_todos_los_usuarios_cuentan.accesibilidad/accesibilidad_raton.gif" class="media wikilink2" title="manual:9-_todos_los_usuarios_cuentan.accesibilidad:accesibilidad_raton.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_todos_los_usuarios_cuentan.accesibilidad/accesibilidad_raton.gif" title="Accesibilidad en el ratón" alt="Accesibilidad en el ratón" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_todos_los_usuarios_cuentan.accesibilidad/accesibilidad_raton.gif" class="media" title="manual:9-_todos_los_usuarios_cuentan.accesibilidad:accesibilidad_raton.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_todos_los_usuarios_cuentan.accesibilidad/accesibilidad_raton.gif" title="Accesibilidad en el ratón" alt="Accesibilidad en el ratón" class="media" width="90" /></a>
 
 ------------------------------------------------------------------------
 

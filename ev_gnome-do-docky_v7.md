@@ -1,6 +1,6 @@
-#### Gnome-do- DOCKY
+#### <a href="" id="gnome-do-_docky">Gnome-do- DOCKY</a>
 
-##### Descripción y características
+##### <a href="" id="descripcion_y_caracteristicas">Descripción y características</a>
 
 **Versión:** gnome-do 0.8.3.1+dfsg-1
 
@@ -16,7 +16,7 @@
 
 -   Gnome-do esta integrado con este tema y no es independiente
 
-##### Ventaja VS Inconvenientes
+##### <a href="" id="ventaja_vs_inconvenientes">Ventaja VS Inconvenientes</a>
 
 **Ventajas:**
 

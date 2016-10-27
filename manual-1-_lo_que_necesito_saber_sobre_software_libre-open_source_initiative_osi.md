@@ -1,5 +1,5 @@
-Open Source Initiative (OSI)
-============================
+<a href="" id="open_source_initiative_osi">Open Source Initiative (OSI)</a>
+===========================================================================
 
 Organización dedicada a la promoción y difusión del código abierto fundada en 1998 por Bruce Perens y Eric S. Raymond.
 
@@ -21,14 +21,14 @@ Examina y aprueba las licencias que son consideradas OSI en base a una serie de 
 
 Entre las licencias OSI más usadas que cumplen estos requisitos destacan:
 
-Licencia Apache 2.0.
---------------------
+<a href="" id="licencia_apache_2.0">Licencia Apache 2.0.</a>
+------------------------------------------------------------
 
 Fue creada por la Apache Software Foundation (ASF) y no es compatible con la GPL.
 
 Esta licencia no exige que las versiones modificadas del software se distribuyan usando la misma licencia, ni que se tengan que distribuir como software de código abierto. En cambio, sí exige que se informe a los usuarios que en la distribución se ha usado código con Licencia Apache.
 
-Para más información sobre la Licencia Apache:
+&lt;WRAP round help&gt;Para más información sobre la Licencia Apache:
 
 <a href="http://es.wikipedia.org/wiki/Apache_License" class="uri" class="urlextern" title="http://es.wikipedia.org/wiki/Apache_License">http://es.wikipedia.org/wiki/Apache_License</a>
 
@@ -38,16 +38,14 @@ Para más información sobre la Licencia Apache:
 
 <a href="http://www.opensource.org/licenses/apache2.0.php" class="uri" class="urlextern" title="http://www.opensource.org/licenses/apache2.0.php">http://www.opensource.org/licenses/apache2.0.php</a>
 
-<a href="http://www.apache.org/licenses/LICENSE-2.0" class="uri" class="urlextern" title="http://www.apache.org/licenses/LICENSE-2.0">http://www.apache.org/licenses/LICENSE-2.0</a>
+<a href="http://www.apache.org/licenses/LICENSE-2.0" class="uri" class="urlextern" title="http://www.apache.org/licenses/LICENSE-2.0">http://www.apache.org/licenses/LICENSE-2.0</a>&lt;/WRAP&gt;
 
-Licencia BSD
-------------
+<a href="" id="licencia_bsd">Licencia BSD</a>
+---------------------------------------------
 
 Esta licencia se aplica principalmente a los sistemas operativos BSD (Berkeley Software Distribution).
 
-Este tipo de licencias tiene menos restricciones que la GPL, incluso, estando cercana a ser de dominio público. Permite el uso del <a href="./manual-14-_glosario_de_terminos-de_la_a_a_la_z#c" class="wikilink1" title="manual:14-_glosario_de_terminos:de_la_a_a_la_z">código fuente</a> en <a href="./manual-14-_glosario_de_terminos-de_la_a_a_la_z#s" class="wikilink1" title="manual:14-_glosario_de_terminos:de_la_a_a_la_z">software privativo</a>.
-
-El autor del software mantiene su autoría bajo <a href="./manual-14-_glosario_de_terminos-de_la_a_a_la_z#c" class="wikilink1" title="manual:14-_glosario_de_terminos:de_la_a_a_la_z">copyright</a> sólo para la renuncia de garantía y para asegurar de que su nombre aparece en trabajos derivados, pero permite la libre redistribución y modificación.
+Este tipo de licencias tiene menos restricciones que la GPL, incluso, estando cercana a ser de dominio público. Permite el uso del <a href="./manual-14-_glosario_de_terminos-de_la_a_a_la_z#c" class="wikilink1" title="manual:14-_glosario_de_terminos:de_la_a_a_la_z">código fuente</a> en <a href="./manual-14-_glosario_de_terminos-de_la_a_a_la_z#s" class="wikilink1" title="manual:14-_glosario_de_terminos:de_la_a_a_la_z">software privativo</a>. El autor del software mantiene su autoría bajo <a href="./manual-14-_glosario_de_terminos-de_la_a_a_la_z#c" class="wikilink1" title="manual:14-_glosario_de_terminos:de_la_a_a_la_z">copyright</a> sólo para la renuncia de garantía y para asegurar de que su nombre aparece en trabajos derivados, pero permite la libre redistribución y modificación.
 
 Existen dos tipos de licencias BSD:
 
@@ -57,7 +55,7 @@ Existen dos tipos de licencias BSD:
 
 -   Licencia BSD Modificada: es la versión original modificada al eliminar la cláusula de publicidad. No incluye copyleft, pero es compatible con GPL.
 
-Para más información sobre la licencia BSD:
+&lt;WRAP round help&gt;Para más información sobre la licencia BSD:
 
 <a href="http://www.opensource.org/licenses/bsd-license.php" class="uri" class="urlextern" title="http://www.opensource.org/licenses/bsd-license.php">http://www.opensource.org/licenses/bsd-license.php</a>
 
@@ -65,16 +63,16 @@ Para más información sobre la licencia BSD:
 
 <a href="http://www.gnu.org/licenses/license-list.es.html#ModifiedBSD" class="uri" class="urlextern" title="http://www.gnu.org/licenses/license-list.es.html#ModifiedBSD">http://www.gnu.org/licenses/license-list.es.html#ModifiedBSD</a>
 
-<a href="http://es.wikipedia.org/wiki/BSD_" class="uri" class="urlextern" title="http://es.wikipedia.org/wiki/BSD_">http://es.wikipedia.org/wiki/BSD_</a>(licencia)
+<a href="http://es.wikipedia.org/wiki/BSD_" class="uri" class="urlextern" title="http://es.wikipedia.org/wiki/BSD_">http://es.wikipedia.org/wiki/BSD_</a>(licencia)&lt;/WRAP&gt;
 
-Mozilla Public License o MPL (Licencia Pública de Mozilla)
-----------------------------------------------------------
+<a href="" id="mozilla_public_license_o_mpl_licencia_publica_de_mozilla">Mozilla Public License o MPL (Licencia Pública de Mozilla)</a>
+---------------------------------------------------------------------------------------------------------------------------------------
 
 Fue desarrollada inicialmente por Netscape Communications Corporation como licencia de control para el navegador Mozilla y todo el software que se generaba relacionado con él, aunque luego su control fue traspasado a la Fundación Mozilla.
 
 Es una licencia de código abierto porque cumple con la definición de software de código abierto de la OSI, y además, es una licencia de software libre porque incluye las cuatro libertades del software libre enunciadas por la Free Software Foundation. Sin embargo, deja abierta la posibilidad de volver a usar el software de forma privativa, sin restringir la reutilización del código ni el hecho de poder crear nuevas licencias.
 
-Para más información sobre la Licencia Pública de Mozilla:
+&lt;WRAP round help&gt;Para más información sobre la Licencia Pública de Mozilla:
 
 <a href="http://www.opensource.org/licenses/mozilla1.1.php" class="uri" class="urlextern" title="http://www.opensource.org/licenses/mozilla1.1.php">http://www.opensource.org/licenses/mozilla1.1.php</a>
 
@@ -82,10 +80,10 @@ Para más información sobre la Licencia Pública de Mozilla:
 
 <a href="http://www.gnu.org/licenses/license-list.es.html#MPL" class="uri" class="urlextern" title="http://www.gnu.org/licenses/license-list.es.html#MPL">http://www.gnu.org/licenses/license-list.es.html#MPL</a>
 
-<a href="http://www.mozilla.org/MPL/" class="uri" class="urlextern" title="http://www.mozilla.org/MPL/">http://www.mozilla.org/MPL/</a>
+<a href="http://www.mozilla.org/MPL/" class="uri" class="urlextern" title="http://www.mozilla.org/MPL/">http://www.mozilla.org/MPL/</a>&lt;/WRAP&gt;
 
-Licencia MIT (Massachusetts Institute of Technology)
-----------------------------------------------------
+<a href="" id="licencia_mit_massachusetts_institute_of_technology">Licencia MIT (Massachusetts Institute of Technology)</a>
+---------------------------------------------------------------------------------------------------------------------------
 
 También se la conoce como licencia X11.
 
@@ -97,11 +95,11 @@ El texto de la licencia no tiene copyright, por lo que se puede modificar, y dif
 
 -   Asigna a los usuarios derechos de usar, copiar, modificar, integrar con otro software, publicar, sublicenciar, vender copias y permitir a otras personas a las que se le entregue el software hacer lo mismo.
 
-Para más información sobre la Licencia MIT:
+&lt;WRAP round help&gt;Para más información sobre la Licencia MIT:
 
 <a href="http://es.wikipedia.org/wiki/MIT_License" class="uri" class="urlextern" title="http://es.wikipedia.org/wiki/MIT_License">http://es.wikipedia.org/wiki/MIT_License</a>
 
-<a href="http://www.opensource.org/licenses/mit-license.php" class="uri" class="urlextern" title="http://www.opensource.org/licenses/mit-license.php">http://www.opensource.org/licenses/mit-license.php</a>
+<a href="http://www.opensource.org/licenses/mit-license.php" class="uri" class="urlextern" title="http://www.opensource.org/licenses/mit-license.php">http://www.opensource.org/licenses/mit-license.php</a>&lt;/WRAP&gt;
 
 ------------------------------------------------------------------------
 

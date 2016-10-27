@@ -1,5 +1,5 @@
-Visualizando todo lo que tengo
-==============================
+<a href="" id="visualizando_todo_lo_que_tengo">Visualizando todo lo que tengo</a>
+=================================================================================
 
 Ya has incorporado al programa cientos de registros entre música, libros, películas, etc… que tenías en las estanterías de tu casa, pero no sabes como ir visualizando todo ese material en el programa.
 
@@ -21,7 +21,7 @@ Si despliegas el menú puedes ver que se incluyen cuatro apartados:
 
 -   **Etiquetas**: aquí puedes echar un vistazo a todos tus libros, películas… favoritos o visualizar todos los registros por las etiquetas que les has asignado cuando los añadiste.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/agrupar_por.gif" class="media wikilink2" title="manual:12-_sacando_el_maximo_partido_a_mi_tiempo_libre:agrupar_por.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/agrupar_por.gif" title="Visualizar" alt="Visualizar" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/agrupar_por.gif" class="media" title="manual:12-_sacando_el_maximo_partido_a_mi_tiempo_libre:agrupar_por.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/agrupar_por.gif" title="Visualizar" alt="Visualizar" class="media" width="90" /></a>
 
 ------------------------------------------------------------------------
 

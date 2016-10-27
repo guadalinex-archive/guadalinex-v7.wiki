@@ -1,8 +1,8 @@
-##### Introducción
+##### <a href="" id="introduccion">Introducción</a>
 
 Tal como se ha venido haciendo estos últimos años, es necesario definir una serie de pruebas básicas que Guadalinex debe superar antes de llegar al usuario. Para asegurar la calidad el equipo que se encarga de realizar las pruebas debe ser distinto del que se encarga del desarrollo.
 
-##### Sugerencias y comentarios
+##### <a href="" id="sugerencias_y_comentarios">Sugerencias y comentarios</a>
 
 \* Promover una jornada de testing masivo en universidades.
 
@@ -28,7 +28,7 @@ Tal como se ha venido haciendo estos últimos años, es necesario definir una se
 
 -   Por el momento hay un script hecho pero no obtiene ningún resultado significativo. Vamos a comprobar un caso que sabemos que contiene una coincidencia para localizar estos posibles
 
-##### Nuevas Pruebas para el test de calidad
+##### <a href="" id="nuevas_pruebas_para_el_test_de_calidad">Nuevas Pruebas para el test de calidad</a>
 
 (<a href="http://forja.guadalinex.org/webs/guadalinexv6/doku.php?id=test_de_calidad" class="uri" class="urlextern" title="http://forja.guadalinex.org/webs/guadalinexv6/doku.php?id=test_de_calidad">http://forja.guadalinex.org/webs/guadalinexv6/doku.php?id=test_de_calidad</a>)
 

@@ -1,5 +1,5 @@
-Cambia tu estado
-================
+<a href="" id="cambia_tu_estado">Cambia tu estado</a>
+=====================================================
 
 Normalmente cuando te conectas al programa de <a href="./manual-14-_glosario_de_terminos-de_la_a_a_la_z#m" class="wikilink1" title="manual:14-_glosario_de_terminos:de_la_a_a_la_z">mensajería instantánea</a> Pidgin el estado en el que apareces para tus contactos es el de ***Disponible***. Pero puedes cambiar ese estado cuando quieras, sólo tienes que desplegar el menú de estado de la parte inferior de la ventana y podrás observar que hay varios estados que el programa ya te da por defecto, como disponible, ausente, vuelvo enseguida, ocupado, fuera de casa, lejos del escritorio, fuera de la oficina, al teléfono, de vacaciones, etc…
 

@@ -1,5 +1,5 @@
-9-Hiperenlaces
-==============
+<a href="" id="hiperenlaces">9-Hiperenlaces</a>
+===============================================
 
 Antes de nada, vamos a intentar explicarte qué es esto del hiperenlace, es más fácil de lo que crees, sólo que tiene un nombre un poco raro.
 

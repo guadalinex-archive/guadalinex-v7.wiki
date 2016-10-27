@@ -1,5 +1,5 @@
-¿Qué es?
-========
+<a href="" id="que_es">¿Qué es?</a>
+===================================
 
 Hablar de los orígenes del Software Libre es considerado por muchos como sinónimo de hacer referencia al trabajo y la dedicación de dos de las personas más renombradas dentro de la comunidad, ***Richard Stallman*** y ***Linux Torvalds***.
 
@@ -35,10 +35,10 @@ El ***software no libre o privativo*** es aquel software distribuido bajo una li
 
 En la actualidad, el software libre se ha convertido en algo más que simple tecnología informática, se ha desarrollado toda una filosofía paralela de carácter social basada en la manera de ver y entender lo que empezaron a llamar ***conocimiento libre***, un movimiento que va más allá de la mera cuestión tecnológica y que para muchos es una forma de entender la vida y el trabajo dentro del software libre.
 
-¿Sabías que, en 1996 un asteroide recibió el nombre de ***9793 Torvalds*** en honor a Linus Torvalds?.
+&lt;WRAP round tip&gt;¿Sabías que, en 1996 un asteroide recibió el nombre de ***9793 Torvalds*** en honor a Linus Torvalds?.&lt;/WRAP&gt;
 
-Categorías de software libre
-----------------------------
+<a href="" id="categorias_de_software_libre">Categorías de software libre</a>
+-----------------------------------------------------------------------------
 
 Vamos a comentarte una serie de categorías dentro del software libre que nos parecen interesantes para que puedas diferenciar los diferentes tipos de software dependiendo del tipo de licencia libre que contemplen:
 
@@ -54,13 +54,13 @@ Vamos a comentarte una serie de categorías dentro del software libre que nos pa
 
 **———————————————————————–**
 
-Para más información sobre el Software Libre:
+&lt;WRAP round info&gt;Para más información sobre el Software Libre:
 
 <a href="http://www.gnu.org/philosophy/free-sw.es.html" class="uri" class="urlextern" title="http://www.gnu.org/philosophy/free-sw.es.html">http://www.gnu.org/philosophy/free-sw.es.html</a>
 
 <a href="http://es.wikipedia.org/wiki/C%C3%B3digo_libre" class="urlextern" title="http://es.wikipedia.org/wiki/C%C3%B3digo_libre">http://es.wikipedia.org/wiki/C%C3%B3digo_libre</a>
 
-<a href="http://www.fsf.org/" class="uri" class="urlextern" title="http://www.fsf.org/">http://www.fsf.org/</a>
+<a href="http://www.fsf.org/" class="uri" class="urlextern" title="http://www.fsf.org/">http://www.fsf.org/</a>&lt;/WRAP&gt;
 
 ------------------------------------------------------------------------
 

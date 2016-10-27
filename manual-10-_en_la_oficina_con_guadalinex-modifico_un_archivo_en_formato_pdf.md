@@ -1,5 +1,5 @@
-Modifico un archivo en formato PDF
-==================================
+<a href="" id="modifico_un_archivo_en_formato_pdf">Modifico un archivo en formato PDF</a>
+=========================================================================================
 
 Como te hemos comentado en otras secciones, al guardar un documento en PDF lo estás haciendo en un formato universal que leen todos los sistemas operativos, pero no debes olvidar que este formato no te permite modificar el contenido del documento, sólo leerlo.
 

@@ -1,15 +1,15 @@
-Evaluación sobre gestores de correo electrónico
------------------------------------------------
+<a href="" id="evaluacion_sobre_gestores_de_correo_electronico">Evaluación sobre gestores de correo electrónico</a>
+-------------------------------------------------------------------------------------------------------------------
 
 06/Abril/2010
 
-### APLICACIONES EVALUADAS
+### <a href="" id="aplicaciones_evaluadas">APLICACIONES EVALUADAS</a>
 
 <a href="./ev_evolution_v7" class="wikilink1" title="ev_evolution_v7">Evolution</a>
 
 <a href="./ev_thunderbird_v7" class="wikilink1" title="ev_thunderbird_v7">Thunderbird</a>
 
-### CONCLUSIONES
+### <a href="" id="conclusiones">CONCLUSIONES</a>
 
 -   Evolution aún siendo algo menos completo que Thunderbird, es bastante completo. Además está integrado con GNOME Desktop, cosa que
 

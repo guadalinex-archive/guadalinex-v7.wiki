@@ -1,12 +1,12 @@
-Copias de seguridad del sistema.
-================================
+<a href="" id="copias_de_seguridad_del_sistema">Copias de seguridad del sistema.</a>
+====================================================================================
 
 Para realizar una copia de seguridad o de respaldo del sistema debes de posicionarte en el panel superior del escritorio y hacer clic en el menú **Sistema→Administración→Copias de seguridad del sistema (backintime).**
 
 En este tipo de copia de seguridad, te recomendamos que copies los archivos o directorios a otra partición del sistema o a un dispositivo de almacenamiento del tipo CD-ROM, pendrive o disco duro externo, de esta manera, si hay un fallo técnico por algún motivo siempre tendrás la información guardada de forma externa al sistema.
 
-Para realizar una copia de seguridad del sistema a un dispositivo de almacenamiento
------------------------------------------------------------------------------------
+<a href="" id="para_realizar_una_copia_de_seguridad_del_sistema_a_un_dispositivo_de_almacenamiento">Para realizar una copia de seguridad del sistema a un dispositivo de almacenamiento</a>
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 Una vez dentro del programa, entra en la opción de ***Preferencias*** de la barra de herramientas , selecciona la pestaña ***General*** y en el apartado ***Dónde guardar instantáneas*** tienes que seleccionar el dispositivo que vas a utilizar para realizar tu copia. En la lista te aparecerán los dispositivos que tengas conectados (pendrive, CD-ROM o disco duro externo). En nuestro ejemplo, guardaremos los datos en un CD.
 
@@ -18,8 +18,8 @@ Pulsa el botón ***Aceptar*** y en la ventana principal del programa selecciona 
 
 **Explicación animada**
 
-Para realizar una copia de seguridad del sistema en otra partición independiente
---------------------------------------------------------------------------------
+<a href="" id="para_realizar_una_copia_de_seguridad_del_sistema_en_otra_particion_independiente">Para realizar una copia de seguridad del sistema en otra partición independiente</a>
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 Primero, tienes que seleccionar la opción ***Preferencias*** de la barra de herramientas, entrar en la pestaña ***General*** y en el apartado ***Dónde guardar instantáneas*** tienes que seleccionar la partición en la que quieres que se realice la copia de seguridad.
 

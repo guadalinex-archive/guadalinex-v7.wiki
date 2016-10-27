@@ -1,10 +1,10 @@
-Favoritos para el Navegador Web
-===============================
+<a href="" id="favoritos_para_el_navegador_web">Favoritos para el Navegador Web</a>
+===================================================================================
 
 Lista para revisar procedente de la versión anterior:
 
-Guadalinex
-----------
+<a href="" id="guadalinex">Guadalinex</a>
+-----------------------------------------
 
 -   Web de Guadalinex <a href="http://www.guadalinex.org" class="uri" class="urlextern" title="http://www.guadalinex.org">http://www.guadalinex.org</a>
 
@@ -18,8 +18,8 @@ Guadalinex
 
 -   La Forja - Donde de hace Guadalinex <a href="http://forja.guadalinex.org/" class="uri" class="urlextern" title="http://forja.guadalinex.org/">http://forja.guadalinex.org/</a>
 
-Conocimiento Libre
-------------------
+<a href="" id="conocimiento_libre">Conocimiento Libre</a>
+---------------------------------------------------------
 
 -   ¿Que es el Conocimiento Libre? <a href="http://es.wikipedia.org/wiki/Conocimiento_Libre" class="uri" class="urlextern" title="http://es.wikipedia.org/wiki/Conocimiento_Libre">http://es.wikipedia.org/wiki/Conocimiento_Libre</a>
 
@@ -43,8 +43,8 @@ Conocimiento Libre
 
 -   Kiddia: hecho por niñ@s para niñ@s <a href="http://www.kiddia.org/" class="uri" class="urlextern" title="http://www.kiddia.org/">http://www.kiddia.org/</a>
 
-Software Libre
---------------
+<a href="" id="software_libre">Software Libre</a>
+-------------------------------------------------
 
 -   ¿Que es el Software Libre? <a href="http://es.wikipedia.org/wiki/C%C3%B3digo_libre" class="urlextern" title="http://es.wikipedia.org/wiki/C%C3%B3digo_libre">http://es.wikipedia.org/wiki/C%C3%B3digo_libre</a>
 
@@ -60,8 +60,8 @@ Software Libre
 
     -   Ubuntu <a href="http://www.ubuntu.com/" class="uri" class="urlextern" title="http://www.ubuntu.com/">http://www.ubuntu.com/</a>
 
-Redes Sociales
---------------
+<a href="" id="redes_sociales">Redes Sociales</a>
+-------------------------------------------------
 
 -   Youtube <a href="http://www.youtube.com/user/guadalinexteam" class="uri" class="urlextern" title="http://www.youtube.com/user/guadalinexteam">http://www.youtube.com/user/guadalinexteam</a>
 
@@ -75,8 +75,8 @@ Redes Sociales
 
 (Según ranking de Alexa <a href="http://heyyouwhysoserious.wordpress.com/2010/01/12/hablemos-de-redes-sociales-mas-visitadas/" class="uri" class="urlextern" title="http://heyyouwhysoserious.wordpress.com/2010/01/12/hablemos-de-redes-sociales-mas-visitadas/">http://heyyouwhysoserious.wordpress.com/2010/01/12/hablemos-de-redes-sociales-mas-visitadas/</a>)
 
-Periodicos
-----------
+<a href="" id="periodicos">Periodicos</a>
+-----------------------------------------
 
 -   20 minutos <a href="http://www.20minutos.es/" class="uri" class="urlextern" title="http://www.20minutos.es/">http://www.20minutos.es/</a>
 
@@ -106,8 +106,8 @@ Periodicos
 
 -   Mundo Deportivo <a href="http://www.elmundodeportivo.es/" class="uri" class="urlextern" title="http://www.elmundodeportivo.es/">http://www.elmundodeportivo.es/</a>
 
-Televisión
-----------
+<a href="" id="television">Televisión</a>
+-----------------------------------------
 
 -   RTVE <a href="http://www.rtve.es/" class="uri" class="urlextern" title="http://www.rtve.es/">http://www.rtve.es/</a>
 

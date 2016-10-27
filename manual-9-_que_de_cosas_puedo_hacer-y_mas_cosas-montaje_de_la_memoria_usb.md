@@ -1,5 +1,5 @@
-Montaje de la memoria USB
-=========================
+<a href="" id="montaje_de_la_memoria_usb">Montaje de la memoria USB</a>
+=======================================================================
 
 En circunstancias normales, nada más conectar la memoria al puerto USB de tu ordenador el sistema te abre automáticamente la ventana de ese dispositivo y te muestra todo lo que tiene guardado dentro. Es así de fácil, tú no tienes que hacer nada, el montaje suele hacerse de forma automática e inmediata.
 

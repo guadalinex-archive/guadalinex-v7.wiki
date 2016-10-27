@@ -1,9 +1,9 @@
-Evaluación de editores de Vídeo
--------------------------------
+<a href="" id="evaluacion_de_editores_de_video">Evaluación de editores de Vídeo</a>
+-----------------------------------------------------------------------------------
 
 05/Abril/2010
 
-### APLICACIONES EVALUADAS
+### <a href="" id="aplicaciones_evaluadas">APLICACIONES EVALUADAS</a>
 
 <a href="./ev_pitivi_v7" class="wikilink1" title="ev_pitivi_v7">Pitivi</a>
 
@@ -11,7 +11,7 @@ Evaluación de editores de Vídeo
 
 <a href="./ev_avidemux_v7" class="wikilink1" title="ev_avidemux_v7">Avidemux</a>
 
-### CONCLUSIONES
+### <a href="" id="conclusiones">CONCLUSIONES</a>
 
 -   OpenShot es la aplicación más completa de las tres. Pero el tamaño de éste es bastante alto
 

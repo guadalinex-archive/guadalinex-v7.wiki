@@ -1,5 +1,5 @@
-¿Cómo puedo hablar con los míos?
-================================
+<a href="" id="como_puedo_hablar_con_los_mios">¿Cómo puedo hablar con los míos?</a>
+===================================================================================
 
 A través del correo electrónico puedes comunicarte con los tuyos sin importar en que parte del mundo se encuentren. Pero este tipo de comunicación no se establece de forma inmediata, si la persona a la que has enviado el correo no está conectada a Internet en ese momento, y no tiene abierto su correo, no podrá leerlo, tendrás que esperar a que se conecte, abra su programa de correo, lea tu correo, lo conteste, y te lo envíe.
 

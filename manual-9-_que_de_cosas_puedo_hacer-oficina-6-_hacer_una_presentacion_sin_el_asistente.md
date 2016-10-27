@@ -1,5 +1,5 @@
-6- Hacer una presentación sin el asistente
-==========================================
+<a href="" id="hacer_una_presentacion_sin_el_asistente">6- Hacer una presentación sin el asistente</a>
+======================================================================================================
 
 Si hacer tu presentación de forma manual, más personalizada, y sin que un asistente establezca el orden de elaboración de las diapositivas es tu caso, entonces seguro que prefieres poder prescindir del asistente de presentación. Para ello, cuando te aparezca automáticamente nada más abrir el programa, selecciona en la primera ventana del asistente la opción ***No volver a mostrar este asistente*** y haz clic en el botón ***Crear***.
 

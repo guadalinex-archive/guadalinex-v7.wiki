@@ -1,9 +1,9 @@
-Evaluación de aplicaciones para mensajería instantánea
-------------------------------------------------------
+<a href="" id="evaluacion_de_aplicaciones_para_mensajeria_instantanea">Evaluación de aplicaciones para mensajería instantánea</a>
+---------------------------------------------------------------------------------------------------------------------------------
 
 24/Marzo/2010
 
-### APLICACIONES EVALUADAS
+### <a href="" id="aplicaciones_evaluadas">APLICACIONES EVALUADAS</a>
 
 <a href="./ev_amsn_v7" class="wikilink1" title="ev_amsn_v7">amsn</a>
 
@@ -13,7 +13,7 @@ Evaluación de aplicaciones para mensajería instantánea
 
 <a href="./ev_emesene_v7" class="wikilink1" title="ev_emesene_v7">emesene</a>
 
-### CONCLUSIONES
+### <a href="" id="conclusiones">CONCLUSIONES</a>
 
 -   Pidgin incluye muchas funcionalidades al incorporar diferentes protocolos y posibilidad de usar plugins. Solventa algunos bugs que empathy tiene pendientes (como el uso de proxy). Muy extendido en la comunidad Guadalinex/Linux.
 

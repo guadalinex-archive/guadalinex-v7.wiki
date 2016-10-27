@@ -1,5 +1,5 @@
-¿Cómo veo el contenido de la memoria USB?.
-==========================================
+<a href="" id="como_veo_el_contenido_de_la_memoria_usb">¿Cómo veo el contenido de la memoria USB?.</a>
+======================================================================================================
 
 La memoria USB también llamada ***Pendrive***, es un dispositivo de almacenamiento ya que lo utilizas para guardar todo tipo de archivos, al igual que el disco duro de tu ordenador, un CD o un DVD.
 

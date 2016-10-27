@@ -1,8 +1,8 @@
-Tus grupos de contactos en Pidgin
-=================================
+<a href="" id="tus_grupos_de_contactos_en_pidgin">Tus grupos de contactos en Pidgin</a>
+=======================================================================================
 
-Añadir grupos
--------------
+<a href="" id="anadir_grupos">Añadir grupos</a>
+-----------------------------------------------
 
 Es posible que tengas identificados a todos tus contactos dentro de diferentes ámbitos, el trabajo, la familia, los amigos, asociaciones o grupos a los que pertenezcas, etc… Si tu intención es clasificarlos por grupos identificados dentro de la lista de contactos, puedes hacerlo en la barra de menús haciendo clic en **Amigos→Añadir grupo.**
 
@@ -14,15 +14,15 @@ Observarás, que en tu ventana ***Lista de amigos***, te va a ir ordenando tus c
 
 **Explicación animada**
 
-Cambiar el nombre a un grupo
-----------------------------
+<a href="" id="cambiar_el_nombre_a_un_grupo">Cambiar el nombre a un grupo</a>
+-----------------------------------------------------------------------------
 
 Para cambiar el nombre de un grupo y tener la posibilidad de renombrarlo, tienes que hacer clic con el botón derecho del ratón encima del nombre del grupo y seleccionar la opción ***Renombrar*** del menú desplegable. Puedes observar como el nombre de ese grupo aparece seleccionado en negro, indicativo de que puedes teclear directamente el nuevo nombre que le quieres dar y pulsar la tecla ***Intro***.
 
 **Explicación animada**
 
-Borrar un grupo
----------------
+<a href="" id="borrar_un_grupo">Borrar un grupo</a>
+---------------------------------------------------
 
 Si lo que deseas es eliminar un grupo de tu lista de contactos, debes hacer clic con el botón derecho del ratón encima del grupo concreto que quieres borrar y elegir la opción ***Eliminar grupo***.
 

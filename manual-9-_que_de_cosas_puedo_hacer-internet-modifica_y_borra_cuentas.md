@@ -1,5 +1,5 @@
-Modifica y borra cuentas
-========================
+<a href="" id="modifica_y_borra_cuentas">Modifica y borra cuentas</a>
+=====================================================================
 
 Una vez que has entrado a la ventana ***Cuentas***, si seleccionas una cuenta de esa lista podrás comprobar como además se activan los botones de ***Eliminar*** y ***Modificar***.
 

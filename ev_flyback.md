@@ -1,4 +1,4 @@
-### Flyback
+### <a href="" id="flyback">Flyback</a>
 
 Versión:
 
@@ -14,15 +14,15 @@ EL cual al ser instalado manualmente:
 
 python-gtkspell entra en conflicto con python-gnome2-extras (« 2.19.1-4)
 
-#### Descripción de la aplicación
+#### <a href="" id="descripcion_de_la_aplicacion">Descripción de la aplicación</a>
 
-#### Ventajas VS Inconvenientes
+#### <a href="" id="ventajas_vs_inconvenientes">Ventajas VS Inconvenientes</a>
 
-##### Ventajas
+##### <a href="" id="ventajas">Ventajas</a>
 
 -   
 
-##### Inconvenientes
+##### <a href="" id="inconvenientes">Inconvenientes</a>
 
 -   
 

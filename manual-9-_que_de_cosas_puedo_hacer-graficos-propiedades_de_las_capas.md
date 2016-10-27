@@ -1,5 +1,5 @@
-Propiedades de las capas
-========================
+<a href="" id="propiedades_de_las_capas">Propiedades de las capas</a>
+=====================================================================
 
 Es muy importante controlar el orden del montón de capas apiladas para poder manejarlas y que interactúen unas con otras creando el efecto que te propones. Para ello, haz clic en el menú **Capa→Pila**, donde puedes establecer la profundidad de las capas, es decir, cual va en primer lugar en el montón, en segundo lugar y así sucesivamente. Puedes cambiar el orden con las opciones ***Elevar capa***, ***Bajar capa***, ***Capa a la cima***, ***Capa al fondo***, ***Orden inverso de las capas***, etc…
 

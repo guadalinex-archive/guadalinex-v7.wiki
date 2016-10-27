@@ -1,5 +1,5 @@
-¿Cómo hago una copia de seguridad?.
-===================================
+<a href="" id="como_hago_una_copia_de_seguridad">¿Cómo hago una copia de seguridad?.</a>
+========================================================================================
 
 La copia de seguridad, también llamada ***Copia de Respaldo*** o ***Backup***, se utiliza para salvar la información guardada en tu ordenador con el propósito de evitar posibles pérdidas de datos ante un desastre técnico del sistema, ante problemas de seguridad o para restaurar un pequeño número de archivos que hayan sido borrados o dañados de forma accidental.
 

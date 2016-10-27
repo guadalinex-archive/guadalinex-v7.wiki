@@ -1,5 +1,5 @@
-Tu lista de amigos
-==================
+<a href="" id="tu_lista_de_amigos">Tu lista de amigos</a>
+=========================================================
 
 Esta es la ventana principal de Pidgin, y lo primero que te encuentras es la barra de menús, a través de la cual puedes gestionar todas las tareas y acciones que necesites.
 

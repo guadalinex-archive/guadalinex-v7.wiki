@@ -1,5 +1,5 @@
-Edito el menú de arranque
-=========================
+<a href="" id="edito_el_menu_de_arranque">Edito el menú de arranque</a>
+=======================================================================
 
 Ponte en situación, te sientas delante de tu ordenador, le das al botón de encender y lo primero que ves es una pantalla con un listado de cosas que te pueden parecer muy técnicas pero entre las que adivinas el nombre de Guadalinex y la versión que tienes instalada. Este listado recoge los nombres de todos los sistemas operativos que tienes instalados en tu ordenador, tanto Guadalinex como el resto de sistemas, si es que tienes varios instalados en diferentes particiones del disco duro. Como si tu ordenador fuera un armario donde en cada cajón independiente hubieras guardado un sistema operativo diferente. Pues esta pantalla que contiene ese listado al que nos referimos es lo que se llama ***Menú de arranque***. Y además, desde este menú y con las teclas de navegación podrás seleccionar el sistema operativo al que quieres entrar.
 
@@ -9,7 +9,7 @@ Pues para solucionar todo este tipo de problemas, Guadalinex dispone de un progr
 
 Para acceder a él colócate con el ratón en el panel superior del escritorio y haz clic en el menú **Sistema→Administración→Editor del menú de arranque (Grubaker2).**
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/entrar_grubaker2.gif" class="media wikilink2" title="manual:5-_personalizo_el_sistema_a_mi_gusto:entrar_grubaker2.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/entrar_grubaker2.gif" title="Entrar a Grubaker2" alt="Entrar a Grubaker2" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/entrar_grubaker2.gif" class="media" title="manual:5-_personalizo_el_sistema_a_mi_gusto:entrar_grubaker2.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/entrar_grubaker2.gif" title="Entrar a Grubaker2" alt="Entrar a Grubaker2" class="media" width="90" /></a>
 
 En la ventana que te aparece deberás configurar una serie de opciones:
 
@@ -23,7 +23,7 @@ Si quieres solucionar esto de manera práctica puedes escoger un sistema operati
 
 -   **Tiempo de espera**: Otro problema que sueles encontrarte es que una vez que tienes en pantalla el menú de arranque a veces te despista y no te da tiempo a seleccionar con las teclas de navegación el sistema operativo que quieres abrir, en el caso que tengas varios, por lo que el ordenador te abre el primero de la lista por defecto, es decir, el último que se instaló. Para que no te pase más esto, puedes especificar en este apartado el tiempo que quieres que permanezca el menú de arranque en pantalla.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/configuracion_grubaker.gif" class="media wikilink2" title="manual:5-_personalizo_el_sistema_a_mi_gusto:configuracion_grubaker.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/configuracion_grubaker.gif" title="Opciones de Grubaker2" alt="Opciones de Grubaker2" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/configuracion_grubaker.gif" class="media" title="manual:5-_personalizo_el_sistema_a_mi_gusto:configuracion_grubaker.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/configuracion_grubaker.gif" title="Opciones de Grubaker2" alt="Opciones de Grubaker2" class="media" width="90" /></a>
 
 ------------------------------------------------------------------------
 

@@ -1,5 +1,5 @@
-9-Hiperenlaces
-==============
+<a href="" id="hiperenlaces">9-Hiperenlaces</a>
+===============================================
 
 Antes de nada, vamos a intentar explicarte qué es esto del ***hiperenlace***, es más fácil de lo que crees, sólo que tiene un nombre un poco raro.
 
@@ -19,7 +19,7 @@ En la ventana que se te abre encontrarás un panel lateral con cuatro opciones:
 
 **4- Nuevo documento**.
 
-OpenOffice.org Procesador de textos utiliza la palabra ***hiperenlace*** para definir este tipo de recursos, pero también lo encontrarás definido bajo términos como ***enlace***, ***vínculo***, ***hipervínculo*** o ***link***. Usa el que sea más fácil para ti. Todos valen.
+&lt;WRAP round info&gt;OpenOffice.org Procesador de textos utiliza la palabra ***hiperenlace*** para definir este tipo de recursos, pero también lo encontrarás definido bajo términos como ***enlace***, ***vínculo***, ***hipervínculo*** o ***link***. Usa el que sea más fácil para ti. Todos valen.&lt;/WRAP&gt;
 
 ------------------------------------------------------------------------
 

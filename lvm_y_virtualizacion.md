@@ -1,12 +1,12 @@
-Objetivo
---------
+<a href="" id="objetivo">Objetivo</a>
+-------------------------------------
 
 El objetivo de este apartado es el empleo de máquinas virtuales para modularizar la cadena de generación haciéndola más portable y permitiendo compartir una misma máquina física para diferentes generaciones.
 
-Manejo de LVM (linux volume manager)
-------------------------------------
+<a href="" id="manejo_de_lvm_linux_volume_manager">Manejo de LVM (linux volume manager)</a>
+-------------------------------------------------------------------------------------------
 
-### Inicialización
+### <a href="" id="inicializacion">Inicialización</a>
 
 LVM (Logical Volume Management) es una implementación de un administrador de volúmenes lógicos para el kernel Linux, permite redimensionar volúmenes lógicos.
 
@@ -14,7 +14,7 @@ LVM (Logical Volume Management) es una implementación de un administrador de vo
 
 `distromatic:~# pvcreate /dev/hda3`
 
-`  Physical volume “/dev/sda3” successfully created`
+`  Physical volume ”/dev/sda3” successfully created`
 
 -   Para comprobar el **estado** de los **volúmenes físicos**: `pvdisplay`
 
@@ -56,7 +56,7 @@ Donde el parámetro `-L` indica el tamaño que tendrá dicho volumen lógico y e
 
 `Free PE / Size 3951 / 10.32 GB`
 
-### Modificación LVM
+### <a href="" id="modificacion_lvm">Modificación LVM</a>
 
 -   Si surge la necesidad de **modificar el tamaño de un volúmen lógico** para una ampliación o reducción (puede haber pérdida de datos) se emplean las siguientes instrucciones, previamente hay que desmontar el volumen lógico.
 
@@ -76,10 +76,10 @@ Donde el parámetro `-L` indica el tamaño que tendrá dicho volumen lógico y e
 
 ` LV Size 40.00 GB`
 
-Virtualización con QEMU-KVM
----------------------------
+<a href="" id="virtualizacion_con_qemu-kvm">Virtualización con QEMU-KVM</a>
+---------------------------------------------------------------------------
 
-#### Comprobación que la CPU soporta virtualización
+#### <a href="" id="comprobacion_que_la_cpu_soporta_virtualizacion">Comprobación que la CPU soporta virtualización</a>
 
 Es necesario, aunque no se emplee ni esté iniciado, que esté instalado un entorno de escritorio (gnome).
 
@@ -101,7 +101,7 @@ Para comprobar si el kernel está funcionando a 64bits:
 
 Si la salida es **x86\_64** indica un kernel a 64-bit. Si aparece i386, i486, i586 o i686 es un kernel a 32-bit.
 
-#### Instalación
+#### <a href="" id="instalacion">Instalación</a>
 
 Desde los repositorios de Guadalinex Lince es necesario instalar los siguientes paquetes:
 
@@ -121,6 +121,76 @@ Si el usuario es el mismo que el que está logueado es necesario salir y volver 
 
 Para comprobar si la instalación ha sido satisfactoria, se emplea el siguiente comando (no debe aparecer ninguna linea de error):
 
-`virsh -c qemu:/system list ` Id Name State`   ===Virt manager===  Para un manejo más sencillo se puede emplear la interfaz gráfica: `**distromatic:~\# apt-get install virt-manager**`  Desde esta aplicación ya se gestiona la creación y manejo de máquinas virtuales.  ===Configuración de la red===  Por último queda la configuración de la red, es necesario instalar los siguientes paquetes: `**distromatic-2:~\# qemu libcap2-bin bridge-utils**`  Ejecutar:  `**distromatic-2:~\# setcap cap\_net\_admin=ei /usr/bin/qemu-system-**\*` `**distromatic-2:~\# vi /etc/security/capability.conf → cap\_net\_admin USER-NAME-HERE**`  Modificar el fichero `/etc/network/interfaces`: `auto lo` `iface lo inet loopback`  `auto eth0` `iface eth0 inet manual` `auto br0` `iface br0 inet static` ` address 192.168.0.10` ` network 192.168.0.0` ` netmask 255.255.255.0` ` broadcast 192.168.0.255` ` gateway 192.168.0.1` ` bridge\_ports eth0` ` bridge\_stp off` ` bridge\_fd 0` ` bridge\_maxwait 0`   Reiniciar la red: ` **distromatic-2~\#: /etc/init.d/networking restart**`       ====Empleo de un volumen de LVM como unidad para MV en KVM====  Una vez creado el volúmen lógico `**/dev/grupo\_guadalinex/lv\_particion**` por ejemplo `/dev/distromatic-2/gv7` durante el proceso de creación de la máquina virtual mediante el asistente:   `**virt-manager**'' se le indica que este será un disco duro de la máquina. **No hay que darle formato ni montar el nuevo volumen en el sistema host.** Al igual que en otros sistemas, habrá que indicarle al asistente donde se encuentra la ISO o la unidad óptica para la instalación del sistema base en la máquina virtual. ====Fuente==== Información extraída, traducida y resumida de: <a href="https://help.ubuntu.com/community/KVM" class="uri" class="urlextern" title="https://help.ubuntu.com/community/KVM">https://help.ubuntu.com/community/KVM</a>
+`virsh -c qemu:///system list`
+
+` Id Name                 State`
+
+#### <a href="" id="virt_manager">Virt manager</a>
+
+Para un manejo más sencillo se puede emplear la interfaz gráfica:
+
+`distromatic:~# apt-get install virt-manager`
+
+Desde esta aplicación ya se gestiona la creación y manejo de máquinas virtuales.
+
+#### <a href="" id="configuracion_de_la_red">Configuración de la red</a>
+
+Por último queda la configuración de la red, es necesario instalar los siguientes paquetes:
+
+`distromatic-2:~# qemu libcap2-bin bridge-utils`
+
+Ejecutar:
+
+`distromatic-2:~# setcap cap_net_admin=ei /usr/bin/qemu-system-*`
+
+`distromatic-2:~# vi /etc/security/capability.conf → cap_net_admin        USER-NAME-HERE`
+
+**Modificar el fichero** `/etc/network/interfaces`:
+
+`auto lo`
+
+`iface lo inet loopback`
+
+`auto eth0`
+
+`iface eth0 inet manual`
+
+`auto br0`
+
+`iface br0 inet static`
+
+`        address 192.168.0.10`
+
+`        network 192.168.0.0`
+
+`        netmask 255.255.255.0`
+
+`        broadcast 192.168.0.255`
+
+`        gateway 192.168.0.1`
+
+`        bridge_ports eth0`
+
+`        bridge_stp off`
+
+`        bridge_fd 0`
+
+`        bridge_maxwait 0`
+
+Reiniciar la red: ` distromatic-2~#: /etc/init.d/networking restart`
+
+### <a href="" id="empleo_de_un_volumen_de_lvm_como_unidad_para_mv_en_kvm">Empleo de un volumen de LVM como unidad para MV en KVM</a>
+
+Una vez creado el volúmen lógico `/dev/grupo_guadalinex/lv_particion` por ejemplo `/dev/distromatic-2/gv7` durante el proceso de creación de la máquina virtual mediante el asistente:
+
+`virt-manager` se le indica que este será un disco duro de la máquina.
+
+**No hay que darle formato ni montar el nuevo volumen en el sistema host.**
+
+Al igual que en otros sistemas, habrá que indicarle al asistente donde se encuentra la ISO o la unidad óptica para la instalación del sistema base en la máquina virtual.
+
+### <a href="" id="fuente">Fuente</a>
+
+Información extraída, traducida y resumida de: <a href="https://help.ubuntu.com/community/KVM" class="uri" class="urlextern" title="https://help.ubuntu.com/community/KVM">https://help.ubuntu.com/community/KVM</a>
 
 

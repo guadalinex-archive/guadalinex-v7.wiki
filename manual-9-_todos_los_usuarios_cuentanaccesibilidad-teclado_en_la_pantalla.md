@@ -1,5 +1,5 @@
-Teclado en la pantalla
-======================
+<a href="" id="teclado_en_la_pantalla">Teclado en la pantalla</a>
+=================================================================
 
 Las personas con deficiencias motoras pueden tener debilidad o poco control sobre los músculos, por lo que el uso de teclados y ratones se convierte en una tarea muy difícil. Algunos son incapaces de pulsar dos teclas simultáneamente, mientras que otros tienden a pulsar varias a la vez o rechazar teclas al pulsarlas o dejar de hacerlo. También las personas que pueden utilizar una sola mano encuentran dificultades a la hora de manejar el teclado y el ratón.
 
@@ -9,7 +9,7 @@ Para entrar al teclado en pantalla onBoard, tienes que hacer clic en el panel su
 
 A continuación, te aparecerá el teclado en la pantalla y tienes que abrir el procesador de textos y empezar a escribir haciendo clic con el ratón en cada tecla.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_todos_los_usuarios_cuentan.accesibilidad/accesibilidad_teclado_en_pantalla.gif" class="media wikilink2" title="manual:9-_todos_los_usuarios_cuentan.accesibilidad:accesibilidad_teclado_en_pantalla.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_todos_los_usuarios_cuentan.accesibilidad/accesibilidad_teclado_en_pantalla.gif" title="Teclado en pantalla" alt="Teclado en pantalla" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_todos_los_usuarios_cuentan.accesibilidad/accesibilidad_teclado_en_pantalla.gif" class="media" title="manual:9-_todos_los_usuarios_cuentan.accesibilidad:accesibilidad_teclado_en_pantalla.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_todos_los_usuarios_cuentan.accesibilidad/accesibilidad_teclado_en_pantalla.gif" title="Teclado en pantalla" alt="Teclado en pantalla" class="media" width="90" /></a>
 
 ------------------------------------------------------------------------
 

@@ -1,5 +1,5 @@
-Extraigo las páginas seleccionadas
-==================================
+<a href="" id="extraigo_las_paginas_seleccionadas">Extraigo las páginas seleccionadas</a>
+=========================================================================================
 
 El formato PDF suele utilizarse para almacenar documentos muy extensos que tienen un gran número de páginas. Por eso es muy normal que a veces se fragmenten o se dividan a fin de trabajar sólo con una parte de ese documento y poder manejar esa información de forma más fácil y rápida.
 
@@ -9,7 +9,7 @@ Lo primero que debes hacer es seleccionar aquellas páginas que quieres extraer.
 
 Si quieres almacenar esas páginas seleccionadas en un documento aparte tienes que guardarlas. Para ello haz clic en la barra de menús en el menú ***Archivo→Guardar como*** y guárdalas con otro nombre.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/extraer_paginas_seleccionadas.gif" class="media wikilink2" title="manual:10-_en_la_oficina_con_guadalinex:extraer_paginas_seleccionadas.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/extraer_paginas_seleccionadas.gif" title="Extraer páginas" alt="Extraer páginas" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/extraer_paginas_seleccionadas.gif" class="media" title="manual:10-_en_la_oficina_con_guadalinex:extraer_paginas_seleccionadas.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/extraer_paginas_seleccionadas.gif" title="Extraer páginas" alt="Extraer páginas" class="media" width="90" /></a>
 
 ------------------------------------------------------------------------
 

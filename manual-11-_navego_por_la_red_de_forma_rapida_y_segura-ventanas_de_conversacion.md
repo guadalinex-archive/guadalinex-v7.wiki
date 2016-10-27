@@ -1,5 +1,5 @@
-Ventanas de conversación
-========================
+<a href="" id="ventanas_de_conversacion">Ventanas de conversación</a>
+=====================================================================
 
 Las conversaciones que estableces con otros usuarios conectados se realizarán a través de ventanas que se te abren, una por cada usuario con el que estés hablando, y al hecho de hablar por escrito desde estas ventanas se le llama comúnmente ***Chatear***.
 
@@ -7,19 +7,19 @@ Para iniciar una conversación con alguien colócate con el ratón encima de la 
 
 Ya tienes abierta la ventana de conversación con esa persona. Podrás observar una barra de menús, una parte central en blanco donde vas a ir viendo lo que tu escribes y lo que la otra persona te contesta, una barra de iconos, y un recuadro en blanco donde ya puedes empezar a escribir. No olvides hacer clic en el botón ***Enviar*** o pulsar la tecla ***Intro*** cada vez que termines de escribir una frase y quieras que la lea la persona con la que estás chateando.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/ventana_chat.jpg" class="media wikilink2" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:ventana_chat.jpg"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/ventana_chat.jpg" title="Ventana del chat" alt="Ventana del chat" class="media" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/ventana_chat.jpg" class="media" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:ventana_chat.jpg"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/ventana_chat.jpg" title="Ventana del chat" alt="Ventana del chat" class="media" /></a>
 
 En la barra de iconos podrás encontrar muchas de las acciones que puedes realizar desde la barra de menús, pero que aparecen aquí resumidas en forma de icono las que más se utilizan.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/emoticones.jpg" class="media wikilink2" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:emoticones.jpg"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/emoticones.jpg" title="Barra de iconos" alt="Barra de iconos" class="media" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/emoticones.jpg" class="media" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:emoticones.jpg"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/emoticones.jpg" title="Barra de iconos" alt="Barra de iconos" class="media" /></a>
 
 -   Icono con la letra A : te permite cambiar el tipo de letra, el tamaño y el estilo.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/icono_letra_a.jpg" class="media wikilink2" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:icono_letra_a.jpg"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/icono_letra_a.jpg" title="Tipo de letra" alt="Tipo de letra" class="media" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/icono_letra_a.jpg" class="media" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:icono_letra_a.jpg"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/icono_letra_a.jpg" title="Tipo de letra" alt="Tipo de letra" class="media" /></a>
 
 -   Icono cara sonriente: te permite insertar en la conversación dibujos que suelen expresar estados de ánimo, lo que suelen llamar ***Emoticones***. Seguro que ya los conoces y los has utilizado más de una vez en tu móvil o en tu correo electrónico. Se usan mucho y están en todas partes.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/icono_cara.jpg" class="media wikilink2" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:icono_cara.jpg"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/icono_cara.jpg" title="Emoticones" alt="Emoticones" class="media" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/icono_cara.jpg" class="media" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:icono_cara.jpg"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/icono_cara.jpg" title="Emoticones" alt="Emoticones" class="media" /></a>
 
 -   Icono con altavoz: se usa para enviar un clip de voz.
 
@@ -41,7 +41,7 @@ Al hacer clic en este icono te aparecerá el listado de los usuarios que están 
 
 Para ver todos los archivos que has recibido durante tus conversaciones en el aMSN tu ordenador te los guarda en el menú ***Cuenta*** de la barra de menús de la ventana principal y seleccionando la opción ***Abrir archivos recibidos***.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/archivos_recibidos.jpg" class="media wikilink2" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:archivos_recibidos.jpg"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/archivos_recibidos.jpg" title="Archivos recibidos" alt="Archivos recibidos" class="media" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/archivos_recibidos.jpg" class="media" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:archivos_recibidos.jpg"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/archivos_recibidos.jpg" title="Archivos recibidos" alt="Archivos recibidos" class="media" /></a>
 
 -   Icono de webcam o cámara web: si haces clic en este icono dispondrás de un asistente que te ayudará a configurar tu cámara web y que los tuyos también puedan verte además de leerte.
 

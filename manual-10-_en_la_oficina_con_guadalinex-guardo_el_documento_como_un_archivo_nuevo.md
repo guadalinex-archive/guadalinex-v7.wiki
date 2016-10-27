@@ -1,5 +1,5 @@
-Guardo el documento como un archivo nuevo
-=========================================
+<a href="" id="guardo_el_documento_como_un_archivo_nuevo">Guardo el documento como un archivo nuevo</a>
+=======================================================================================================
 
 Esta opción te aparece en la barra de herramientas con un icono en forma de lector con una flecha verde hacia abajo. Normalmente se utiliza cuando haces modificaciones en el documento original y quieres guardar los cambios realizados, por ejemplo, cuando incluyes páginas de otros documentos, extraes las páginas seleccionadas, quitas páginas, etc…
 

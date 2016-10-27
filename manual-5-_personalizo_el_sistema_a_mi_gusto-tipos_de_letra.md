@@ -1,9 +1,9 @@
-Tipos de Letra
-==============
+<a href="" id="tipos_de_letra">Tipos de Letra</a>
+=================================================
 
 Puede que el tipo de letra que usa el sistema por defecto en los programas, el escritorio, los documentos, etc… no sea de tu agrado o simplemente necesites cambiarla. Si te decides a modificar el tipo de letra de algún elemento de tu ordenador sólo tienes que hacer clic en el panel superior del escritorio en el menú **Sistema→Preferencias→Apariencia→Tipografía**.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/entrar_tipos_letra.gif" class="media wikilink2" title="manual:5-_personalizo_el_sistema_a_mi_gusto:entrar_tipos_letra.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/entrar_tipos_letra.gif" title="Preferencias tipografía" alt="Preferencias tipografía" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/entrar_tipos_letra.gif" class="media" title="manual:5-_personalizo_el_sistema_a_mi_gusto:entrar_tipos_letra.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/entrar_tipos_letra.gif" title="Preferencias tipografía" alt="Preferencias tipografía" class="media" width="90" /></a>
 
 Si observas la ventana que se te abre te permite modificar el tipo de letra en:
 
@@ -19,7 +19,7 @@ Si observas la ventana que se te abre te permite modificar el tipo de letra en:
 
 Si haces clic en cualquiera de los recuadros comprobarás que puedes cambiar el tipo de letra, el estilo y hasta el tamaño.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/tipografia.gif" class="media wikilink2" title="manual:5-_personalizo_el_sistema_a_mi_gusto:tipografia.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/tipografia.gif" title="Tipo de letra" alt="Tipo de letra" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/tipografia.gif" class="media" title="manual:5-_personalizo_el_sistema_a_mi_gusto:tipografia.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/tipografia.gif" title="Tipo de letra" alt="Tipo de letra" class="media" width="90" /></a>
 
 ------------------------------------------------------------------------
 

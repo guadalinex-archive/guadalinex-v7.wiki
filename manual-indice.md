@@ -1,17 +1,17 @@
-INDICE
-======
+<a href="" id="indice">INDICE</a>
+=================================
 
 Este manual se publica bajo las condiciones especificadas en la licencia **Creative Commons** *Reconocimiento-Compartir bajo la misma licencia 3.0* cuyas texto completo puede leerse en el <a href="http://creativecommons.org/licenses/by-sa/3.0/deed.es" class="urlextern" title="http://creativecommons.org/licenses/by-sa/3.0/deed.es">sitio web de Creative Commons</a>
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/creative_commons_by_sa.png" class="media wikilink2" title="creative_commons_by_sa.png"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/creative_commons_by_sa.png" class="media" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/creative_commons_by_sa.png" class="media" title="creative_commons_by_sa.png"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/creative_commons_by_sa.png" class="media" /></a>
 
-0- PRESENTACIÓN.
-----------------
+<a href="" id="presentacion">0- PRESENTACIÓN.</a>
+-------------------------------------------------
 
 -   <a href="./manual-0_-_presentacion-bienvenidos_a_guadalinex_v7" class="wikilink1" title="manual:0_-_presentacion:bienvenidos_a_guadalinex_v7">Bienvenidos a Guadalinex V7.</a>
 
-1- Lo que necesito saber sobre Software Libre
----------------------------------------------
+<a href="" id="lo_que_necesito_saber_sobre_software_libre">1- Lo que necesito saber sobre Software Libre</a>
+------------------------------------------------------------------------------------------------------------
 
 -   <a href="./manual-1-_lo_que_necesito_saber_sobre_software_libre-lo_que_es_sl" class="wikilink1" title="manual:1-_lo_que_necesito_saber_sobre_software_libre:lo_que_es_sl">Lo que es SL.</a>
 
@@ -19,53 +19,53 @@ Este manual se publica bajo las condiciones especificadas en la licencia **Creat
 
 -   <a href="./manual-1-_lo_que_necesito_saber_sobre_software_libre-las_ventajas_de_usar_sl" class="wikilink1" title="manual:1-_lo_que_necesito_saber_sobre_software_libre:las_ventajas_de_usar_sl">Las ventajas de usar SL.</a>
 
--   <a href="./manual-1-_lo_que_necesito_saber_sobre_software_libre-los_inconvenientes" class="wikilink1" title="manual:1-_lo_que_necesito_saber_sobre_software_libre:los_inconvenientes">¿ Los inconvenientes</a>
+-   <a href="./manual-1-_lo_que_necesito_saber_sobre_software_libre-los_inconvenientes" class="wikilink1" title="manual:1-_lo_que_necesito_saber_sobre_software_libre:los_inconvenientes">¿ Los inconvenientes?.</a>
 
 -   <a href="./manual-1-_lo_que_necesito_saber_sobre_software_libre-principales_distribuciones" class="wikilink1" title="manual:1-_lo_que_necesito_saber_sobre_software_libre:principales_distribuciones">Principales distribuciones.</a>
 
 -   <a href="./manual-1-_lo_que_necesito_saber_sobre_software_libre-aproximacion_a_las_licencias_de_uso" class="wikilink1" title="manual:1-_lo_que_necesito_saber_sobre_software_libre:aproximacion_a_las_licencias_de_uso">Aproximación a las licencias de uso.</a>
 
-2- Un poco de historia sobre Guadalinex
----------------------------------------
+<a href="" id="un_poco_de_historia_sobre_guadalinex">2- Un poco de historia sobre Guadalinex</a>
+------------------------------------------------------------------------------------------------
 
--   <a href="./manual-2-_un_poco_de_historia_sobre_guadalinex-como_y_donde_surgio_guadalinex" class="wikilink1" title="manual:2-_un_poco_de_historia_sobre_guadalinex:como_y_donde_surgio_guadalinex">¿Cómo y dónde surgió Guadalinex</a>
+-   <a href="./manual-2-_un_poco_de_historia_sobre_guadalinex-como_y_donde_surgio_guadalinex" class="wikilink1" title="manual:2-_un_poco_de_historia_sobre_guadalinex:como_y_donde_surgio_guadalinex">¿Cómo y dónde surgió Guadalinex?.</a>
 
 -   <a href="./manual-2-_un_poco_de_historia_sobre_guadalinex-conoce_a_nuestros_usuarios" class="wikilink1" title="manual:2-_un_poco_de_historia_sobre_guadalinex:conoce_a_nuestros_usuarios">Conoce a nuestros usuarios.</a>
 
-3- ¿Por dónde empiezo?
-----------------------
+<a href="" id="por_donde_empiezo">3- ¿Por dónde empiezo?</a>
+------------------------------------------------------------
 
--   <a href="./manual:3-_por_donde_empiezo" class="wikilink2" title="manual:3-_por_donde_empiezo">3- ¿Por dónde empiezo</a>
+-   <a href="./manual-3-_por_donde_empiezo_-como_consigo_guadalinex_v7" class="wikilink1" title="manual:3-_por_donde_empiezo_:como_consigo_guadalinex_v7">¿Cómo consigo Guadalinex V7?.</a>
 
--   <a href="./manual:3-_por_donde_empiezo" class="wikilink2" title="manual:3-_por_donde_empiezo">3- ¿Por dónde empiezo</a>
+-   <a href="./manual-3-_por_donde_empiezo_-para_que_sirve_un_disco_live" class="wikilink1" title="manual:3-_por_donde_empiezo_:para_que_sirve_un_disco_live">¿Para qué sirve un disco live?.</a>
 
--   <a href="./manual:3-_por_donde_empiezo" class="wikilink2" title="manual:3-_por_donde_empiezo">3- ¿Por dónde empiezo</a>
+-   <a href="./manual-3-_por_donde_empiezo_-problemas_para_arrancar_el_disco_live_desde_el_lector_de_cd" class="wikilink1" title="manual:3-_por_donde_empiezo_:problemas_para_arrancar_el_disco_live_desde_el_lector_de_cd">¿Problemas para arrancar el disco Live desde el lector de CD?.</a>
 
--   <a href="./manual:3-_por_donde_empiezo" class="wikilink2" title="manual:3-_por_donde_empiezo">3- ¿Por dónde empiezo</a>
+-   <a href="./manual-3-_por_donde_empiezo_-prefiero_probar_antes_de_instalar" class="wikilink1" title="manual:3-_por_donde_empiezo_:prefiero_probar_antes_de_instalar">Prefiero probar antes de instalar.</a>
 
--   <a href="./manual:3-_por_donde_empiezo" class="wikilink2" title="manual:3-_por_donde_empiezo">3- ¿Por dónde empiezo</a>
+-   <a href="./manual-3-_por_donde_empiezo_-menu_inicial_del_disco_live" class="wikilink1" title="manual:3-_por_donde_empiezo_:menu_inicial_del_disco_live">Menú inicial del disco live.</a>
 
--   <a href="./manual:3-_por_donde_empiezo" class="wikilink2" title="manual:3-_por_donde_empiezo">3- ¿Por dónde empiezo</a>
+-   <a href="./manual-3-_por_donde_empiezo_-instalando_en_un_equipo_que_no_tiene_ningun_sistema_operativo" class="wikilink1" title="manual:3-_por_donde_empiezo_:instalando_en_un_equipo_que_no_tiene_ningun_sistema_operativo">Instalando en un equipo que no tiene ningún sistema operativo.</a>
 
--   <a href="./manual:3-_por_donde_empiezo" class="wikilink2" title="manual:3-_por_donde_empiezo">3- ¿Por dónde empiezo</a>
+-   <a href="./manual-3-_por_donde_empiezo_-instalando_en_un_equipo_con_mas_de_un_sistema_operativo" class="wikilink1" title="manual:3-_por_donde_empiezo_:instalando_en_un_equipo_con_mas_de_un_sistema_operativo">Instalando en un equipo con más de un sistema operativo.</a>
 
--   <a href="./manual:3-_por_donde_empiezo" class="wikilink2" title="manual:3-_por_donde_empiezo">3- ¿Por dónde empiezo</a>
+-   <a href="./manual-3-_por_donde_empiezo_-asistente_de_migracion_amigu" class="wikilink1" title="manual:3-_por_donde_empiezo_:asistente_de_migracion_amigu">Asistente de migración (AMIGU).</a>
 
-4- Conociendo el escritorio,¿clásico o moderno?
------------------------------------------------
+<a href="" id="conociendo_el_escritorio_clasico_o_moderno">4- Conociendo el escritorio,¿clásico o moderno?</a>
+--------------------------------------------------------------------------------------------------------------
 
--   <a href="./manual:4-_conociendo_el_escritorio_clasico_o_moderno" class="wikilink2" title="manual:4-_conociendo_el_escritorio_clasico_o_moderno">4- Conociendo el escritorio,¿clásico o moderno</a>
+-   <a href="./manual-4-_conociendo_el_escritorio_clasico_o_moderno_-echo_un_vistazo_general" class="wikilink1" title="manual:4-_conociendo_el_escritorio_clasico_o_moderno_:echo_un_vistazo_general">Echo un vistazo general.</a>
 
--   <a href="./manual:4-_conociendo_el_escritorio_clasico_o_moderno" class="wikilink2" title="manual:4-_conociendo_el_escritorio_clasico_o_moderno">4- Conociendo el escritorio,¿clásico o moderno</a>
+-   <a href="./manual-4-_conociendo_el_escritorio_clasico_o_moderno_-miro_lo_que_hay_en_el_panel_superior" class="wikilink1" title="manual:4-_conociendo_el_escritorio_clasico_o_moderno_:miro_lo_que_hay_en_el_panel_superior">Miro lo que hay en el panel superior.</a>
 
--   <a href="./manual:4-_conociendo_el_escritorio_clasico_o_moderno" class="wikilink2" title="manual:4-_conociendo_el_escritorio_clasico_o_moderno">4- Conociendo el escritorio,¿clásico o moderno</a>
+-   <a href="./manual-4-_conociendo_el_escritorio_clasico_o_moderno_-panel_inferior_con_diseno_clasico" class="wikilink1" title="manual:4-_conociendo_el_escritorio_clasico_o_moderno_:panel_inferior_con_diseno_clasico">Panel inferior con diseño clásico.</a>
 
--   <a href="./manual:4-_conociendo_el_escritorio_clasico_o_moderno" class="wikilink2" title="manual:4-_conociendo_el_escritorio_clasico_o_moderno">4- Conociendo el escritorio,¿clásico o moderno</a>
+-   <a href="./manual-4-_conociendo_el_escritorio_clasico_o_moderno_-panel_inferior_con_diseno_moderno" class="wikilink1" title="manual:4-_conociendo_el_escritorio_clasico_o_moderno_:panel_inferior_con_diseno_moderno">Panel inferior con diseño moderno.</a>
 
--   <a href="./manual:4-_conociendo_el_escritorio_clasico_o_moderno" class="wikilink2" title="manual:4-_conociendo_el_escritorio_clasico_o_moderno">4- Conociendo el escritorio,¿clásico o moderno</a>
+-   <a href="./manual-4-_conociendo_el_escritorio_clasico_o_moderno_-parte_central_del_escritorio" class="wikilink1" title="manual:4-_conociendo_el_escritorio_clasico_o_moderno_:parte_central_del_escritorio">Parte central del escritorio.</a>
 
-5- Personalizo el sistema a mi gusto
-------------------------------------
+<a href="" id="personalizo_el_sistema_a_mi_gusto">5- Personalizo el sistema a mi gusto</a>
+------------------------------------------------------------------------------------------
 
 -   <a href="./manual-5-_personalizo_el_sistema_a_mi_gusto-raton" class="wikilink1" title="manual:5-_personalizo_el_sistema_a_mi_gusto:raton">Ratón.</a>
 
@@ -97,8 +97,8 @@ Este manual se publica bajo las condiciones especificadas en la licencia **Creat
 
 -   <a href="./manual-5-_personalizo_el_sistema_a_mi_gusto-anado_usuarios_a_la_pantalla_de_acceso_al_sistema" class="wikilink1" title="manual:5-_personalizo_el_sistema_a_mi_gusto:anado_usuarios_a_la_pantalla_de_acceso_al_sistema">Añado usuarios a la pantalla de acceso al sistema.</a>
 
-6- Añado,quito y actualizo programas a medida
----------------------------------------------
+<a href="" id="anado_quito_y_actualizo_programas_a_medida">6- Añado,quito y actualizo programas a medida</a>
+------------------------------------------------------------------------------------------------------------
 
 -   <a href="./manual-6-_anado_quito_y_actualizo_programas_a_medida-introduccion" class="wikilink1" title="manual:6-_anado_quito_y_actualizo_programas_a_medida:introduccion">Introducción.</a>
 
@@ -112,10 +112,10 @@ Este manual se publica bajo las condiciones especificadas en la licencia **Creat
 
 -   <a href="./manual-6-_anado_quito_y_actualizo_programas_a_medida-instalo_software_desde_mi_navegador_firefox" class="wikilink1" title="manual:6-_anado_quito_y_actualizo_programas_a_medida:instalo_software_desde_mi_navegador_firefox">Instalo software desde mi navegador Firefox.</a>
 
--   <a href="./manual-6-_anado_quito_y_actualizo_programas_a_medida-desde_donde_descargo_y_actualizo_guadalinex" class="wikilink1" title="manual:6-_anado_quito_y_actualizo_programas_a_medida:desde_donde_descargo_y_actualizo_guadalinex">¿Desde dónde descargo y actualizo Guadalinex</a>
+-   <a href="./manual-6-_anado_quito_y_actualizo_programas_a_medida-desde_donde_descargo_y_actualizo_guadalinex" class="wikilink1" title="manual:6-_anado_quito_y_actualizo_programas_a_medida:desde_donde_descargo_y_actualizo_guadalinex">¿Desde dónde descargo y actualizo Guadalinex?.</a>
 
-7- Aprendo a manejar archivos y carpetas
-----------------------------------------
+<a href="" id="aprendo_a_manejar_archivos_y_carpetas">7- Aprendo a manejar archivos y carpetas</a>
+--------------------------------------------------------------------------------------------------
 
 -   <a href="./manual-7-_aprendo_a_manejar_archivos_y_carpetas-personalizo_el_administrador_de_archivos_nautilus" class="wikilink1" title="manual:7-_aprendo_a_manejar_archivos_y_carpetas:personalizo_el_administrador_de_archivos_nautilus">Personalizo el administrador de archivos Nautilus.</a>
 
@@ -125,23 +125,23 @@ Este manual se publica bajo las condiciones especificadas en la licencia **Creat
 
 -   <a href="./manual-7-_aprendo_a_manejar_archivos_y_carpetas-muchas_carpetas_y_directorios" class="wikilink1" title="manual:7-_aprendo_a_manejar_archivos_y_carpetas:muchas_carpetas_y_directorios">Muchas carpetas y directorios.</a>
 
--   <a href="./manual-7-_aprendo_a_manejar_archivos_y_carpetas-como_gestiono_mis_archivos_y_carpetas" class="wikilink1" title="manual:7-_aprendo_a_manejar_archivos_y_carpetas:como_gestiono_mis_archivos_y_carpetas">¿Cómo gestiono mis archivos y carpetas</a>
+-   <a href="./manual-7-_aprendo_a_manejar_archivos_y_carpetas-como_gestiono_mis_archivos_y_carpetas" class="wikilink1" title="manual:7-_aprendo_a_manejar_archivos_y_carpetas:como_gestiono_mis_archivos_y_carpetas">¿Cómo gestiono mis archivos y carpetas?.</a>
 
 -   <a href="./manual-7-_aprendo_a_manejar_archivos_y_carpetas-comprimo_y_descomprimo_archivos" class="wikilink1" title="manual:7-_aprendo_a_manejar_archivos_y_carpetas:comprimo_y_descomprimo_archivos">Comprimo y descomprimo archivos.</a>
 
-8- ¿Quienes son los usuarios de mi sistema?
--------------------------------------------
+<a href="" id="quienes_son_los_usuarios_de_mi_sistema">8- ¿Quienes son los usuarios de mi sistema?</a>
+------------------------------------------------------------------------------------------------------
 
--   <a href="./manual:8-_quienes_son_los_usuarios_de_mi_sistema" class="wikilink2" title="manual:8-_quienes_son_los_usuarios_de_mi_sistema">8- ¿Quienes son los usuarios de mi sistema</a>
+-   <a href="./manual-8-_quienes_son_los_usuarios_de_mi_sistema_-usuarios" class="wikilink1" title="manual:8-_quienes_son_los_usuarios_de_mi_sistema_:usuarios">Usuarios.</a>
 
--   <a href="./manual:8-_quienes_son_los_usuarios_de_mi_sistema" class="wikilink2" title="manual:8-_quienes_son_los_usuarios_de_mi_sistema">8- ¿Quienes son los usuarios de mi sistema</a>
+-   <a href="./manual-8-_quienes_son_los_usuarios_de_mi_sistema_-grupos_de_usuarios" class="wikilink1" title="manual:8-_quienes_son_los_usuarios_de_mi_sistema_:grupos_de_usuarios">Grupos de Usuarios.</a>
 
--   <a href="./manual:8-_quienes_son_los_usuarios_de_mi_sistema" class="wikilink2" title="manual:8-_quienes_son_los_usuarios_de_mi_sistema">8- ¿Quienes son los usuarios de mi sistema</a>
+-   <a href="./manual-8-_quienes_son_los_usuarios_de_mi_sistema_-permisos_y_privilegios" class="wikilink1" title="manual:8-_quienes_son_los_usuarios_de_mi_sistema_:permisos_y_privilegios">Permisos y privilegios.</a>
 
-9- Todos los usuarios cuentan.Accesibilidad
--------------------------------------------
+<a href="" id="todos_los_usuarios_cuentan.accesibilidad">9- Todos los usuarios cuentan.Accesibilidad</a>
+--------------------------------------------------------------------------------------------------------
 
--   <a href="./manual-9-_todos_los_usuarios_cuentanaccesibilidad-que_significa_la_accesibilidad_en_un_sistema_operativo" class="wikilink1" title="manual:9-_todos_los_usuarios_cuentan.accesibilidad:que_significa_la_accesibilidad_en_un_sistema_operativo">¿Qué significa la accesibilidad en un sistema operativo</a>
+-   <a href="./manual-9-_todos_los_usuarios_cuentanaccesibilidad-que_significa_la_accesibilidad_en_un_sistema_operativo" class="wikilink1" title="manual:9-_todos_los_usuarios_cuentan.accesibilidad:que_significa_la_accesibilidad_en_un_sistema_operativo">¿Qué significa la accesibilidad en un sistema operativo?.</a>
 
 -   <a href="./manual-9-_todos_los_usuarios_cuentanaccesibilidad-accesibilidad_en_el_raton" class="wikilink1" title="manual:9-_todos_los_usuarios_cuentan.accesibilidad:accesibilidad_en_el_raton">Accesibilidad en el ratón.</a>
 
@@ -153,8 +153,8 @@ Este manual se publica bajo las condiciones especificadas en la licencia **Creat
 
 -   <a href="./manual-9-_todos_los_usuarios_cuentanaccesibilidad-teclado_en_la_pantalla" class="wikilink1" title="manual:9-_todos_los_usuarios_cuentan.accesibilidad:teclado_en_la_pantalla">Teclado en la pantalla.</a>
 
-10- En la oficina con Guadalinex
---------------------------------
+<a href="" id="en_la_oficina_con_guadalinex">10- En la oficina con Guadalinex</a>
+---------------------------------------------------------------------------------
 
 -   <a href="./manual-10-_en_la_oficina_con_guadalinex-creo_documentos_de_texto_cartas_informes_invitaciones" class="wikilink1" title="manual:10-_en_la_oficina_con_guadalinex:creo_documentos_de_texto_cartas_informes_invitaciones">Creo documentos de texto, cartas, informes, invitaciones...</a>
 
@@ -168,10 +168,10 @@ Este manual se publica bajo las condiciones especificadas en la licencia **Creat
 
 -   <a href="./manual-10-_en_la_oficina_con_guadalinex-anado_nuevos_tipos_de_letra_al_procesador_de_textos" class="wikilink1" title="manual:10-_en_la_oficina_con_guadalinex:anado_nuevos_tipos_de_letra_al_procesador_de_textos">Añado nuevos tipos de letra al procesador de textos.</a>
 
-11- Navego por la red de forma rápida y segura
-----------------------------------------------
+<a href="" id="navego_por_la_red_de_forma_rapida_y_segura">11- Navego por la red de forma rápida y segura</a>
+-------------------------------------------------------------------------------------------------------------
 
--   <a href="./manual-11-_navego_por_la_red_de_forma_rapida_y_segura-como_me_conecto_a_internet" class="wikilink1" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:como_me_conecto_a_internet">¿Cómo me conecto a Internet</a>
+-   <a href="./manual-11-_navego_por_la_red_de_forma_rapida_y_segura-como_me_conecto_a_internet" class="wikilink1" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:como_me_conecto_a_internet">¿Cómo me conecto a Internet?.</a>
 
 -   <a href="./manual-11-_navego_por_la_red_de_forma_rapida_y_segura-aprendo_a_utilizar_el_navegador_firefox" class="wikilink1" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:aprendo_a_utilizar_el_navegador_firefox">Aprendo a utilizar el navegador Firefox.</a>
 
@@ -181,10 +181,10 @@ Este manual se publica bajo las condiciones especificadas en la licencia **Creat
 
 -   <a href="./manual-11-_navego_por_la_red_de_forma_rapida_y_segura-todas_mis_redes_sociales_desde_un_unico_programa" class="wikilink1" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:todas_mis_redes_sociales_desde_un_unico_programa">Todas mis redes sociales desde un único programa.</a>
 
--   <a href="./manual-11-_navego_por_la_red_de_forma_rapida_y_segura-en_que_consiste_el_control_parental" class="wikilink1" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:en_que_consiste_el_control_parental">¿En que consiste el control parental</a>
+-   <a href="./manual-11-_navego_por_la_red_de_forma_rapida_y_segura-en_que_consiste_el_control_parental" class="wikilink1" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:en_que_consiste_el_control_parental">¿En que consiste el control parental?.</a>
 
-12- Sacando el máximo partido a mi tiempo libre
------------------------------------------------
+<a href="" id="sacando_el_maximo_partido_a_mi_tiempo_libre">12- Sacando el máximo partido a mi tiempo libre</a>
+---------------------------------------------------------------------------------------------------------------
 
 -   <a href="./manual-12-_sacando_el_maximo_partido_a_mi_tiempo_libre-quiero_pasar_mis_fotos_de_la_camara_al_ordenador" class="wikilink1" title="manual:12-_sacando_el_maximo_partido_a_mi_tiempo_libre:quiero_pasar_mis_fotos_de_la_camara_al_ordenador">Quiero pasar mis fotos de la cámara al ordenador.</a>
 
@@ -198,33 +198,33 @@ Este manual se publica bajo las condiciones especificadas en la licencia **Creat
 
 -   <a href="./manual-12-_sacando_el_maximo_partido_a_mi_tiempo_libre-por_fin_puedo_organizar_mis_colecciones_de_peliculas_musica_libros_etc" class="wikilink1" title="manual:12-_sacando_el_maximo_partido_a_mi_tiempo_libre:por_fin_puedo_organizar_mis_colecciones_de_peliculas_musica_libros_etc">Por fin puedo organizar mis colecciones de películas, música, libros, etc...</a>
 
-13- Y más cosas que necesito hacer...
--------------------------------------
+<a href="" id="y_mas_cosas_que_necesito_hacer">13- Y más cosas que necesito hacer...</a>
+----------------------------------------------------------------------------------------
 
--   <a href="./manual-13-y_mas_cosas_que_necesito_hacer-quiero_grabar_mis_archivos_en_un_cd" class="wikilink2" title="manual:13-y_mas_cosas_que_necesito_hacer:quiero_grabar_mis_archivos_en_un_cd">Quiero grabar mis archivos en un CD.</a>
+-   <a href="./manual-13-y_mas_cosas_que_necesito_hacer-quiero_grabar_mis_archivos_en_un_cd" class="wikilink1" title="manual:13-y_mas_cosas_que_necesito_hacer...:quiero_grabar_mis_archivos_en_un_cd">Quiero grabar mis archivos en un CD.</a>
 
--   <a href="./manual-13-y_mas_cosas_que_necesito_hacer-tengo_que_visualizar_el_contenido_de_la_memoria_usb" class="wikilink2" title="manual:13-y_mas_cosas_que_necesito_hacer:tengo_que_visualizar_el_contenido_de_la_memoria_usb">Tengo que visualizar el contenido de la memoria USB.</a>
+-   <a href="./manual-13-y_mas_cosas_que_necesito_hacer-tengo_que_visualizar_el_contenido_de_la_memoria_usb" class="wikilink1" title="manual:13-y_mas_cosas_que_necesito_hacer...:tengo_que_visualizar_el_contenido_de_la_memoria_usb">Tengo que visualizar el contenido de la memoria USB.</a>
 
--   <a href="./manual-13-y_mas_cosas_que_necesito_hacer-la_importancia_de_hacer_copias_de_seguridad" class="wikilink2" title="manual:13-y_mas_cosas_que_necesito_hacer:la_importancia_de_hacer_copias_de_seguridad">La importancia de hacer copias de seguridad.</a>
+-   <a href="./manual-13-y_mas_cosas_que_necesito_hacer-la_importancia_de_hacer_copias_de_seguridad" class="wikilink1" title="manual:13-y_mas_cosas_que_necesito_hacer...:la_importancia_de_hacer_copias_de_seguridad">La importancia de hacer copias de seguridad.</a>
 
--   <a href="./manual-13-y_mas_cosas_que_necesito_hacer-necesito_hacer_una_captura" class="wikilink2" title="manual:13-y_mas_cosas_que_necesito_hacer:necesito_hacer_una_captura">Necesito hacer una captura.</a>
+-   <a href="./manual-13-y_mas_cosas_que_necesito_hacer-necesito_hacer_una_captura" class="wikilink1" title="manual:13-y_mas_cosas_que_necesito_hacer...:necesito_hacer_una_captura">Necesito hacer una captura.</a>
 
--   <a href="./manual-13-y_mas_cosas_que_necesito_hacer-instalando_una_impresora" class="wikilink2" title="manual:13-y_mas_cosas_que_necesito_hacer:instalando_una_impresora">Instalando una impresora.</a>
+-   <a href="./manual-13-y_mas_cosas_que_necesito_hacer-instalando_una_impresora" class="wikilink1" title="manual:13-y_mas_cosas_que_necesito_hacer...:instalando_una_impresora">Instalando una impresora.</a>
 
--   <a href="./manual-13-y_mas_cosas_que_necesito_hacer-como_funcionan_las_tecnologias_basadas_en_bluetooth" class="wikilink2" title="manual:13-y_mas_cosas_que_necesito_hacer:como_funcionan_las_tecnologias_basadas_en_bluetooth">¿Cómo funcionan las tecnologías basadas en Bluetooth</a>
+-   <a href="./manual-13-y_mas_cosas_que_necesito_hacer-como_funcionan_las_tecnologias_basadas_en_bluetooth" class="wikilink1" title="manual:13-y_mas_cosas_que_necesito_hacer...:como_funcionan_las_tecnologias_basadas_en_bluetooth">¿Cómo funcionan las tecnologías basadas en Bluetooth?.</a>
 
-14- Novedades de la V7
-----------------------
+<a href="" id="novedades_de_la_v7">14- Novedades de la V7</a>
+-------------------------------------------------------------
 
 -   <a href="./manual-14-_novedades_de_la_v7-nuestras_mejoras_y_novedades" class="wikilink1" title="manual:14-_novedades_de_la_v7:nuestras_mejoras_y_novedades">Nuestras mejoras y novedades.</a>
 
-15- Para los que quieran más.
------------------------------
+<a href="" id="para_los_que_quieran_mas">15- Para los que quieran más.</a>
+--------------------------------------------------------------------------
 
 -   <a href="./manual-15-_para_los_que_quieran_mas-colaboro_con_guadalinex" class="wikilink1" title="manual:15-_para_los_que_quieran_mas:colaboro_con_guadalinex">Colaboro con Guadalinex.</a>
 
-16- Glosario de términos.
--------------------------
+<a href="" id="glosario_de_terminos">16- Glosario de términos.</a>
+------------------------------------------------------------------
 
 -   <a href="./manual-14-_glosario_de_terminos-de_la_a_a_la_z" class="wikilink1" title="manual:14-_glosario_de_terminos:de_la_a_a_la_z">De la A a la Z.</a>
 

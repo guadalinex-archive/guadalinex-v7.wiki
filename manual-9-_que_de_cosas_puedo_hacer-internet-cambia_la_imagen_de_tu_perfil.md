@@ -1,5 +1,5 @@
-Cambia la imagen de tu perfil
-=============================
+<a href="" id="cambia_la_imagen_de_tu_perfil">Cambia la imagen de tu perfil</a>
+===============================================================================
 
 Cambiar la imagen que aparece asociada a tu nombre en las conversaciones es muy fácil. Tan fácil como hacer clic encima del recuadro de imagen, colocado a la derecha del estado, y buscar entre los archivos que tienes guardados en tu ordenador la imagen que quieres colocar en el Pidgin.
 

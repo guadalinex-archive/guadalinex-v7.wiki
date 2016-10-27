@@ -1,9 +1,9 @@
-Evaluación de aplicaciones para magnificar la pantalla
-------------------------------------------------------
+<a href="" id="evaluacion_de_aplicaciones_para_magnificar_la_pantalla">Evaluación de aplicaciones para magnificar la pantalla</a>
+---------------------------------------------------------------------------------------------------------------------------------
 
 19/Marzo/2010
 
-### APLICACIONES EVALUADAS
+### <a href="" id="aplicaciones_evaluadas">APLICACIONES EVALUADAS</a>
 
 <a href="./ev_orca_v7" class="wikilink1" title="ev_orca_v7">Gnome-orca</a>
 
@@ -13,7 +13,7 @@ Evaluación de aplicaciones para magnificar la pantalla
 
 <a href="./ev_gnome-mag_v7" class="wikilink1" title="ev_gnome-mag_v7">Gnome-mag</a>
 
-### CONCLUSIONES
+### <a href="" id="conclusiones">CONCLUSIONES</a>
 
 -   Orca es la aplicación más completa de las evaluadas, además Orca vendrá de serie en Guadalinex v7.
 

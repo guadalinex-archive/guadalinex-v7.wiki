@@ -85,6 +85,7 @@ Dentro nos encontraremos tres tipos de ficheros:
 -   Ficheros .plymouth: Describe el tema, nombre, descripción y recursos
 
 ``` code
+
 [Plymouth Theme] 
 Name=Guadalinex 
 Description=Guadalines test 
@@ -93,11 +94,13 @@ ModuleName=script
 [script] 
 ImageDir=/lib/plymouth/themes/guadalinex 
 ScriptFile=/lib/plymouth/themes/guadalinex/guadalinex.script
+
 ```
 
 -   Archivos .script: Definen las acciones que queramos que lleve a cabo nuestro Tema, un ejemplo simple:
 
 ``` code
+
 guadalinex_image = Image("guadalinex_logo.png");
 
 
@@ -176,9 +179,7 @@ flower_sprite.SetZ(10);
 
 La otra función, SetRefreshFunction, establece la una función para el refresco de pantalla que hayamos definido previamente.
 
-En este caso, fun refresh\_callback () que realiza un desplazamiento lateral del sprite.
-
-Ejemplos con otras funciones relevantes para programación de Scripts:
+En este caso, fun refresh\_callback () que realiza un desplazamiento lateral del sprite. Ejemplos con otras funciones relevantes para programación de Scripts:
 
 Obtener las dimensiones de pantalla:
 

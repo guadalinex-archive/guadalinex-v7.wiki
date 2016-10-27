@@ -1,10 +1,10 @@
-##### Introducción
+##### <a href="" id="introduccion">Introducción</a>
 
 Guadalinex siempre ha tenido por bandera la facilidad de uso. Algunos aspectos pueden ser mejorables y la experiencia de los usuarios es fundamental para poder elaborar una lista de puntos donde investigar.
 
 Uno de los principales objetivos de Guadalinex es llegar al mayor número de usuarios. Además al ser un proyecto apoyado desde la administración es indispensable que llegue a todo el mundo con independencia de las discapacidades que puedan afectarles.
 
-##### Sugerencias y comentarios
+##### <a href="" id="sugerencias_y_comentarios">Sugerencias y comentarios</a>
 
 \* Accesibilidad
 

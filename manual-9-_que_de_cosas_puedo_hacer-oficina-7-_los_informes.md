@@ -1,5 +1,5 @@
-7- Los informes
-===============
+<a href="" id="los_informes">7- Los informes</a>
+================================================
 
 En tu base de datos los informes son herramientas que se utilizan para presentar informaciones de determinadas tablas o consultas en formato papel, aunque no necesariamente se tienen que imprimir, puedes observar también los resultados en pantalla.
 

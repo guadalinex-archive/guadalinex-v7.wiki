@@ -1,5 +1,5 @@
-Bienvenidos a Guadalinex V7
-===========================
+<a href="" id="bienvenidos_a_guadalinex_v7">Bienvenidos a Guadalinex V7</a>
+===========================================================================
 
 Os presentamos Guadalinex V7, acompañada de este manual que esperamos os sirva de referencia y de máxima ayuda en vuestra iniciación a esta nueva versión desarrollada por la Junta de Andalucía.
 

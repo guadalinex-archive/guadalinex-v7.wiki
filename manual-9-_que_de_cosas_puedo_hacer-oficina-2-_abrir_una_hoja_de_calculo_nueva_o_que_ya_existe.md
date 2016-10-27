@@ -1,5 +1,5 @@
-2- Abrir una hoja de cálculo nueva o que ya existe
-==================================================
+<a href="" id="abrir_una_hoja_de_calculo_nueva_o_que_ya_existe">2- Abrir una hoja de cálculo nueva o que ya existe</a>
+======================================================================================================================
 
 Ya estás dentro de tu hoja de cálculo y ves tu tabla en blanco, lista para empezar a escribir tus datos dentro de las celdas, pero si quieres empezar otra hoja de cálculo nueva tienes que hacer clic en el menú **Archivo→Nuevo→Hoja de cálculo**.
 

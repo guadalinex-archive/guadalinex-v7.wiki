@@ -1,10 +1,10 @@
-### Deja Dup
+### <a href="" id="deja_dup">Deja Dup</a>
 
 Versión:13.92-0ubuntu1
 
 Orígen: repositorios Ubuntu Idioma: Español
 
-#### Descripción de la aplicación
+#### <a href="" id="descripcion_de_la_aplicacion">Descripción de la aplicación</a>
 
 Aplicación para hacer backup's caracterizada por su sencilla interfaz gráfica. Ubuntu la está barajando entre back in time y ésta. La entrada por defecto en el menu de Aplicaciones es en Herramientas del sistema con el nombre de “Déjà Dub Backup Tool”
 
@@ -14,9 +14,9 @@ Aplicación para hacer backup's caracterizada por su sencilla interfaz gráfica.
 
 -   Los backups se comprime la información , pesando menos éste que el directorio al cual se le ha hecho la copia de respaldo,
 
-#### Ventajas VS Inconvenientes
+#### <a href="" id="ventajas_vs_inconvenientes">Ventajas VS Inconvenientes</a>
 
-##### Ventajas
+##### <a href="" id="ventajas">Ventajas</a>
 
 -   *Muy simple a la hora de configurar y en la interfaz del usuario*
 
@@ -32,7 +32,7 @@ Aplicación para hacer backup's caracterizada por su sencilla interfaz gráfica.
 
 -   Icono de ejecución en el panel superior
 
-##### Inconvenientes
+##### <a href="" id="inconvenientes">Inconvenientes</a>
 
 -   *Excesiva lentitud a la hora de realizar la primera copia*
 

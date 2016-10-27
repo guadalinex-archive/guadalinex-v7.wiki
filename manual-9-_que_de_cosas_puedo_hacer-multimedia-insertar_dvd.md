@@ -1,5 +1,5 @@
-Insertar DVD.
-=============
+<a href="" id="insertar_dvd">Insertar DVD.</a>
+==============================================
 
 Lo primero que debes hacer es insertar tu película en el lector de DVD de tu ordenador. A continuación, observarás que el sistema lo detecta y abre una ventana en la cual te pregunta qué aplicación deseas lanzar. Te da varias opciones a elegir según lo que quieras hacer en ese momento, puedes no hacer nada, abrir carpeta, abrir Brasero, abrir reproductor de vídeo (VLC), abrir con otra aplicación. En nuestro caso, escoge la opción ***Abrir reproductor de películas (VLC)*** y haz clic en ***Aceptar***.
 

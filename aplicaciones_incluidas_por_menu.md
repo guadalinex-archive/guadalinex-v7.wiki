@@ -1,4 +1,4 @@
-### Menú de aplicaciones incluídas en Guadalinex v7 alfa 1
+### <a href="" id="menu_de_aplicaciones_incluidas_en_guadalinex_v7_alfa_1">Menú de aplicaciones incluídas en Guadalinex v7 alfa 1</a>
 
 **Accesibilidad**
 
@@ -130,7 +130,7 @@
 
 -   Explorar Unidad C:\\ → xdg-open .wine/dosdevices/c:
 
-### Menú de aplicaciones incluídas en Ubuntu Lucid
+### <a href="" id="menu_de_aplicaciones_incluidas_en_ubuntu_lucid">Menú de aplicaciones incluídas en Ubuntu Lucid</a>
 
 **Accesorios**
 
@@ -146,6 +146,84 @@
 
 -   Contraseñas y claves de cifrado → seahorse
 
--   Creador de CD/DVD → nautilus –no-default-window –no-desktop burn:*/ \*Guake Terminal → guake \*Mapa de caracteres → gucharmap \*Notas Tomboy → tomboy –search \*Terminal → gnome-terminal \*gedit → gedit %U **Gráficos** \*Editor de imágenes GIMP → gimp-2.6 %U \*F-Spot → f-spot \*OpenOffice.org Dibujos → ooffice -draw %F \*Simple Scan → simple-scan **Herramientas del sistema** \*Gestor de Paquetes Synaptic → synaptic **Internet** \*Cliente de Terminal Server → tsclient \*Empathy → empathy \*Gwibber → gwibber \*Navegador web Firefox → firefox %u \*Transmission → transmission %F \*Visor de escritorios remotos → vinagre %U **Juegos** \*Quadrapassel → /usr/games/quadrapassel \*Solitario AisleRiot → /usr/games/sol \*Minas → /usr/games/gnomine \*Sudoku → /usr/games/gnome-sudoku \*gbrainy → gbrainy \*Mahjongg → /usr/games/mahjongg **Oficina** \*Diccionario → gnome-dictionary \*Evolution → evolution \*OpenOffice.org Hojas de cálculo → ooffice -calc %F \*OpenOffice.org Presentaciones → ooffice -impress %F \*OpenOffice.org Procesador de textos → ooffice -writer %F **Sonido y vídeo** \*Brasero → brasero %U \*Editor de vídeo Pitivi → pitivi \*Grabador de sonido → gnome-sound-recorder \*Reproductor de películas → totem %U \*Rhythmbox → rhythmbox %U **Centro de software de Ubuntu** → /usr/bin/software-center*
+-   Creador de CD/DVD → nautilus –no-default-window –no-desktop burn:///
+
+-   Guake Terminal → guake
+
+-   Mapa de caracteres → gucharmap
+
+-   Notas Tomboy → tomboy –search
+
+-   Terminal → gnome-terminal
+
+-   gedit → gedit %U
+
+**Gráficos**
+
+-   Editor de imágenes GIMP → gimp-2.6 %U
+
+-   F-Spot → f-spot
+
+-   OpenOffice.org Dibujos → ooffice -draw %F
+
+-   Simple Scan → simple-scan
+
+**Herramientas del sistema**
+
+-   Gestor de Paquetes Synaptic → synaptic
+
+**Internet**
+
+-   Cliente de Terminal Server → tsclient
+
+-   Empathy → empathy
+
+-   Gwibber → gwibber
+
+-   Navegador web Firefox → firefox %u
+
+-   Transmission → transmission %F
+
+-   Visor de escritorios remotos → vinagre %U
+
+**Juegos**
+
+-   Quadrapassel → /usr/games/quadrapassel
+
+-   Solitario AisleRiot → /usr/games/sol
+
+-   Minas → /usr/games/gnomine
+
+-   Sudoku → /usr/games/gnome-sudoku
+
+-   gbrainy → gbrainy
+
+-   Mahjongg → /usr/games/mahjongg
+
+**Oficina**
+
+-   Diccionario → gnome-dictionary
+
+-   Evolution → evolution
+
+-   OpenOffice.org Hojas de cálculo → ooffice -calc %F
+
+-   OpenOffice.org Presentaciones → ooffice -impress %F
+
+-   OpenOffice.org Procesador de textos → ooffice -writer %F
+
+**Sonido y vídeo**
+
+-   Brasero → brasero %U
+
+-   Editor de vídeo Pitivi → pitivi
+
+-   Grabador de sonido → gnome-sound-recorder
+
+-   Reproductor de películas → totem %U
+
+-   Rhythmbox → rhythmbox %U
+
+**Centro de software de Ubuntu** → /usr/bin/software-center
 
 

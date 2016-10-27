@@ -1,5 +1,5 @@
-Importar tu música a la fonoteca
-================================
+<a href="" id="importar_tu_musica_a_la_fonoteca">Importar tu música a la fonoteca</a>
+=====================================================================================
 
 Lo primero que vamos a enseñarte es a cargar las canciones en tu reproductor de música para que puedas escucharlas en tu ordenador. Para poder hacer esto, previamente has tenido que guardar y almacenar tus canciones en el disco duro de tu ordenador. Este proceso se puede realizar de varias formas: has descargado las canciones de alguna web de Internet, has obtenido tu música a través de alguna herramienta para compartir archivos (aMule, eMule,…), has introducido en el lector un CD de música, has conectado al equipo tu reproductor de mp3, etc… En este manual, solo vamos a explicarte algunas de las opciones para descargar tu música y lo haremos a lo largo de este apartado.
 
@@ -15,8 +15,8 @@ Para hacer esto, tienes que hacer clic con el botón derecho del ratón encima d
 
 En los dos casos se abrirá el administrador de archivos Nautilus para que puedas rescatar las canciones que quieras de la parte del disco duro del ordenador donde las tienes guardadas.
 
-Importar desde un CD de música
-------------------------------
+<a href="" id="importar_desde_un_cd_de_musica">Importar desde un CD de música</a>
+---------------------------------------------------------------------------------
 
 Si introduces en el lector un Cd de música para importar esas canciones a la fonoteca de Rhythmbox: primero aparece un mensaje que avisa de que el ordenador ha detectado un CD de sonido y a continuación te pregunta como quieres abrir el disco de sonido, debes escoger la opción ***Abrir Reproductor de música (Rhythmbox)***.
 
@@ -30,8 +30,8 @@ También puedes hacer lo mismo haciendo clic en el botón ***Extraer*** que apar
 
 En ese momento empieza la carga de las canciones, proceso cuyo desarrollo puedes seguir a través de una barra de carga situada en la parte inferior derecha de la ventana.
 
-Quitar canciones de la fonoteca
--------------------------------
+<a href="" id="quitar_canciones_de_la_fonoteca">Quitar canciones de la fonoteca</a>
+-----------------------------------------------------------------------------------
 
 Cuando quieras eliminar de tu fonoteca canciones por cualquier motivo dispones de dos opciones para hacerlo:
 

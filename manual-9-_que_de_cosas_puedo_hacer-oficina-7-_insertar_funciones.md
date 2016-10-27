@@ -1,5 +1,5 @@
-7- Insertar funciones
-=====================
+<a href="" id="insertar_funciones">7- Insertar funciones</a>
+============================================================
 
 Las funciones, para que te hagas una idea, son operaciones matemáticas más complejas que las habituales que estas acostumbrado a manejar.
 

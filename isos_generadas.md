@@ -1,4 +1,4 @@
-##### Isos generadas
+##### <a href="" id="isos_generadas">Isos generadas</a>
 
 Las isos generadas se encuentran en la maquina virtual gensys
 
@@ -12,7 +12,9 @@ scp -P 2232 gensys@distromatic-2:/var/gensys/live-helper/guadalinexv7/binary.iso
 
 En distromatic-2:
 
+``` code
 scp gensys@gensys:/var/gensys/live-helper/guadalinexv7/binary.iso /tmp/
+```
 
 En tu máquina:
 

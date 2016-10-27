@@ -1,4 +1,4 @@
-#### Procedimiento de sincronización de repositorio e imágenes con Ubuntu
+#### <a href="" id="procedimiento_de_sincronizacion_de_repositorio_e_imagenes_con_ubuntu">Procedimiento de sincronización de repositorio e imágenes con Ubuntu</a>
 
 Guadalinex V7 se ha basado en Lucid mientras esta estaba aun en desarrollo, distanciándose tan solamente del lanzamiento oficial 1 mes aproximadamente la una de la otra.
 

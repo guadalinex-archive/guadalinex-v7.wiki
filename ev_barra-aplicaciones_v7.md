@@ -1,6 +1,6 @@
 A continuación vamos a hacer un estudio de la varias opciones de barras de aplicaciones de Escritorio como puede ser avant-windows-navegator o Gnome-do, etc… Estas se estudiarán por separado en un equipo sin una tarjeta gráfica dedicada y poco potente.
 
-#### Aplicaciones
+#### <a href="" id="aplicaciones">Aplicaciones</a>
 
 -   <a href="./ev_gnome-do_v7" class="wikilink1" title="ev_gnome-do_v7">Gnome-do</a>
 
@@ -56,6 +56,6 @@ La vista por defecto será: el tipo que viene po defecto en Cairo-Dock El orden 
 
 El aspecto final de la barra quedará de la siguiente forma:
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/cairo_dock_v7.png" class="media wikilink2" title="cairo_dock_v7.png"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/cairo_dock_v7.png" title=" " alt=" " class="media" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/cairo_dock_v7.png" class="media" title="cairo_dock_v7.png"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/cairo_dock_v7.png" title=" " alt=" " class="media" /></a>
 
 

@@ -1,5 +1,5 @@
-Introducción
-============
+<a href="" id="introduccion">Introducción</a>
+=============================================
 
 Una de las grandes ventajas de Guadalinex y de todos los sistemas operativos basados en Linux es contar con un mantenimiento constante del sistema a través de actualizaciones.
 

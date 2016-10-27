@@ -1,5 +1,5 @@
-8-Inserto una tabla
-===================
+<a href="" id="inserto_una_tabla">8-Inserto una tabla</a>
+=========================================================
 
 A veces te dispones a crear un documento, carta, informe, escrito, etc… y el contenido o los datos que vas a reflejar en el mismo estarían mejor estructurados en un formato de tabla que te permita ordenar y clasificar toda esa información de forma más detallada.
 
@@ -17,7 +17,7 @@ Una vez que hayas terminado haz clic en el botón ***Aceptar***.
 
 Ahora ya puedes visualizar tu tabla en la hoja de texto y comenzar a escribir los datos dentro de ella.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/insertar_tabla.gif" class="media wikilink2" title="manual:10-_en_la_oficina_con_guadalinex:insertar_tabla.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/insertar_tabla.gif" title="Insertar tabla" alt="Insertar tabla" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/insertar_tabla.gif" class="media" title="manual:10-_en_la_oficina_con_guadalinex:insertar_tabla.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/insertar_tabla.gif" title="Insertar tabla" alt="Insertar tabla" class="media" width="90" /></a>
 
 ------------------------------------------------------------------------
 

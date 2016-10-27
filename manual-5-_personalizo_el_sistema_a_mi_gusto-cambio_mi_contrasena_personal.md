@@ -1,5 +1,5 @@
-Cambio mi contraseña personal
-=============================
+<a href="" id="cambio_mi_contrasena_personal">Cambio mi contraseña personal</a>
+===============================================================================
 
 Seguro que muchas veces has pensado en cambiar tu contraseña por motivos de seguridad y no sabías cómo hacerlo. Es esa contraseña personal que te pide el ordenador cuando ha terminado de arrancar para entrar en Guadalinex, justo después de haber tecleado tu nombre de usuario.
 
@@ -15,7 +15,7 @@ Para cambiarla tienes que seguir los siguientes pasos:
 
 Así de fácil, ya tienes una contraseña nueva que sólo tú sabes y que puedes cambiar una y otra vez, cuantas veces quieras.
 
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/cambiar_contrasena.gif" class="media wikilink2" title="manual:5-_personalizo_el_sistema_a_mi_gusto:cambiar_contrasena.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/cambiar_contrasena.gif" title="Cambiar contraseña" alt="Cambiar contraseña" class="media" width="90" /></a>
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/cambiar_contrasena.gif" class="media" title="manual:5-_personalizo_el_sistema_a_mi_gusto:cambiar_contrasena.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/cambiar_contrasena.gif" title="Cambiar contraseña" alt="Cambiar contraseña" class="media" width="90" /></a>
 
 ------------------------------------------------------------------------
 

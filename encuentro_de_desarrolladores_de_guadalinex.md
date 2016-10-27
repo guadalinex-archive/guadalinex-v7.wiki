@@ -1,10 +1,10 @@
-ENCUENTRO DE DESARROLLADORES DE GUADALINEX (V7)
-===============================================
+<a href="" id="encuentro_de_desarrolladores_de_guadalinex_v7">ENCUENTRO DE DESARROLLADORES DE GUADALINEX (V7)</a>
+=================================================================================================================
 
 16/Marzo/2010
 
-Objetivos:
-----------
+<a href="" id="objetivos">Objetivos:</a>
+----------------------------------------
 
 -   concretar/repartir las tareas para esta nueva edición de Guadalinex
 
@@ -16,7 +16,7 @@ Referencias:
 
 -   <a href="./encuentro_de_colaboradores_de_guadalinex" class="wikilink1" title="encuentro_de_colaboradores_de_guadalinex">Encuentro de Colaboradores de Guadalinex</a>
 
-### MEDIOS DE DISTRIBUCION/INSTALACION
+### <a href="" id="medios_de_distribucion_instalacion">MEDIOS DE DISTRIBUCION/INSTALACION</a>
 
 El DVD contiene el sistema operativo extendido, un suplemento de software para Guadalinex y software libre para Windows.
 
@@ -44,7 +44,7 @@ Cifras de descargas a día de hoy:
 
 -   aplicaciones-libres-windows.iso 5811
 
-#### Versión USB:
+#### <a href="" id="version_usb">Versión USB:</a>
 
 -   Parece ser que la copia directa a usb no siempre funciona ('dd')
 
@@ -54,7 +54,7 @@ Cifras de descargas a día de hoy:
 
 -   Añadir recetas sobre cómo grabar un pendrive.
 
-#### Versión 64 bits o "mucha memoria".
+#### <a href="" id="version_64_bits_o_mucha_memoria">Versión 64 bits o &quot;mucha memoria&quot;.</a>
 
 -   Las versiones de Ubuntu de 64 bits contienen más bugs que las de 32 (indemostrable) (Bug Tracking de Launchpad <a href="https://bugs.launchpad.net/ubuntu/+bugs?field.tag=amd64" class="uri" class="urlextern" title="https://bugs.launchpad.net/ubuntu/+bugs?field.tag=amd64">https://bugs.launchpad.net/ubuntu/+bugs?field.tag=amd64</a>)
 
@@ -68,19 +68,19 @@ Cifras de descargas a día de hoy:
 
     -   A posteriori intentaremos generar una versión 64bits usando el mismo sistema de generación
 
-### ACTUALIZACION
+### <a href="" id="actualizacion">ACTUALIZACION</a>
 
 -   Intentaremos acortar el plazo desde la liberación de la versión estable, aunque la actualización desde V6 requiere dos saltos de Ubuntu y por tanto necesita más arreglos particulares.
 
-### LIBERACION
+### <a href="" id="liberacion">LIBERACION</a>
 
 -   Publicaremos por Torrent, además de los medios habituales.
 
-### OTROS:
+### <a href="" id="otros">OTROS:</a>
 
 -   Versión mínima e instalador para Windows quedan postergados para cuando tengamos más recursos.
 
-### SELECCION DE APLICACIONES
+### <a href="" id="seleccion_de_aplicaciones">SELECCION DE APLICACIONES</a>
 
 -   Comprobar que se avisa al usuario cuando hay chequeo de disco en el arranque
 
@@ -90,7 +90,7 @@ Cifras de descargas a día de hoy:
 
 -   Comparativa Pidgin/Empathy: <a href="http://www.workswithu.com/2009/09/15/pidgin-vs-empathy-feature-comparison/" class="uri" class="urlextern" title="http://www.workswithu.com/2009/09/15/pidgin-vs-empathy-feature-comparison/">http://www.workswithu.com/2009/09/15/pidgin-vs-empathy-feature-comparison/</a>
 
-### HARDWARE
+### <a href="" id="hardware">HARDWARE</a>
 
 Revisar el paquete de e-admin
 
@@ -101,9 +101,9 @@ Revisar el paquete de e-admin
 
 Valorar la actualización de Hermes (sobre todo si HAL se cae) incluyendo un asistente de acciones
 
-### APLICACIONES PROPIAS
+### <a href="" id="aplicaciones_propias">APLICACIONES PROPIAS</a>
 
-#### Instalador:
+#### <a href="" id="instalador">Instalador:</a>
 
 ``` code
 Comparar features del instalador de Lucid y el de Guadalinex
@@ -112,65 +112,65 @@ Sería necesaria una sesión especial sobre el instalador
 Cuidado con las particiones de rescate de Windows.
 ```
 
-#### Hermes:
+#### <a href="" id="hermes">Hermes:</a>
 
 ``` code
 Si Hal persiste habría comprobar que funciona
 Si no, valorar su actualización
 ```
 
-#### Grubaker
+#### <a href="" id="grubaker">Grubaker</a>
 
 ``` code
 Ahora pasamos a Grub2. El modelo de configuración es diferente.
 Valorar la actualización a Grub2
 ```
 
-#### GRU
+#### <a href="" id="gru">GRU</a>
 
 ``` code
 Valorar la actualización a Grub2. No debe ser complejo.
 ```
 
-#### AMIGU
+#### <a href="" id="amigu">AMIGU</a>
 
 ``` code
 Comprobar la compatibilidad con Windows7
 Actualizar
 ```
 
-#### WATERMAIN
+#### <a href="" id="watermain">WATERMAIN</a>
 
 ``` code
 Migrar a V7.
 Repartir el sources.list en archivos separados: normal, edu, testing...    
 ```
 
-#### NAUTILUS-MD5SUM
+#### <a href="" id="nautilus-md5sum">NAUTILUS-MD5SUM</a>
 
 ``` code
 Probarlo y actualizarlo
 ```
 
-#### NAUTILUS-FONTINSTALL
+#### <a href="" id="nautilus-fontinstall">NAUTILUS-FONTINSTALL</a>
 
 ``` code
 Probarlo y actualizarlo
 ```
 
-#### GSAM
+#### <a href="" id="gsam">GSAM</a>
 
 ``` code
 Probarlo y actualizarlo
 ```
 
-#### GENTEGUADA
+#### <a href="" id="genteguada">GENTEGUADA</a>
 
 ``` code
 Probarlo y actualizarlo
 ```
 
-#### GENERADOR DE INFORMES DE DIAGNOSTICO
+#### <a href="" id="generador_de_informes_de_diagnostico">GENERADOR DE INFORMES DE DIAGNOSTICO</a>
 
 ``` code
 Revisar que los comandos que lanza son válidos todavía
@@ -179,7 +179,7 @@ Incluir algunos datos de "apport" si ha cascado una aplicación
 Script de diagnóstico para firma electrónica
 ```
 
-#### GUADALINEX-EADMIN
+#### <a href="" id="guadalinex-eadmin">GUADALINEX-EADMIN</a>
 
 ``` code
 Revisar entero
@@ -188,38 +188,38 @@ Cuidado con las versiones de Java compatibles
 Monitorizar actualizaciones de java y asegurar su funcionamiento futuro 
 ```
 
-#### VPN
+#### <a href="" id="vpn">VPN</a>
 
 ``` code
 Actualizar y comprobar
 ```
 
-#### MANEJADOR DE APT (apturl)
+#### <a href="" id="manejador_de_apt_apturl">MANEJADOR DE APT (apturl)</a>
 
 ``` code
 Mantenemos el de Ubuntu
 ```
 
-#### DESMONTADOR DE UNIDADES (mount-systray)
+#### <a href="" id="desmontador_de_unidades_mount-systray">DESMONTADOR DE UNIDADES (mount-systray)</a>
 
 ``` code
 Comprobar que funciona con HAL
 ```
 
-#### PRIMER INICIO
+#### <a href="" id="primer_inicio">PRIMER INICIO</a>
 
 ``` code
 Incluir opción para elegir tema clásico o nuevo/actual (V7)
 ```
 
-#### EJEMPLOS
+#### <a href="" id="ejemplos">EJEMPLOS</a>
 
 ``` code
 Narración de un paseo por el escritorio
 Actualizar los ejemplos a las versiones de las aplicaciones incluidas (openoffice)
 ```
 
-#### NANNY
+#### <a href="" id="nanny">NANNY</a>
 
 ``` code
 Probar con Lucid
@@ -227,7 +227,7 @@ Probar con Lucid
  
 ```
 
-### USABILIDAD
+### <a href="" id="usabilidad">USABILIDAD</a>
 
 -   Añadir Sabayón para seleccionar perfiles de accesibilidad
 
@@ -243,12 +243,12 @@ Probar con Lucid
 
 -   Submenú de Asistencia Técnica:
 
--   Enlace a la web <a href="http://www.guadalinex.org/ayuda" class="urlextern" title="http://www.guadalinex.org/ayuda">www.guadalinex.org/ayuda</a>
+    -   Enlace a la web <a href="http://www.guadalinex.org/ayuda" class="urlextern" title="http://www.guadalinex.org/ayuda">www.guadalinex.org/ayuda</a>
 
--   Informe de Diagnóstico
+    -   Informe de Diagnóstico
 
--   Nautilus de Administración (en rojo, apuntando a “/”)
+    -   Nautilus de Administración (en rojo, apuntando a ”/”)
 
--   Terminal de Administración (en rojo, con advertencias en la barra de título)
+    -   Terminal de Administración (en rojo, con advertencias en la barra de título)
 
 

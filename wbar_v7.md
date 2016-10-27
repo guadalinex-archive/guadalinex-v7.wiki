@@ -1,4 +1,4 @@
-#### Wbar
+#### <a href="" id="wbar">Wbar</a>
 
 **Versión:** wbar (versión 1.3.3+dfsg2-1)
 
@@ -13,7 +13,7 @@ ttf-dustin (versión 20030517-7)
 
 **Descarga:** Repositorios Oficiales Ubuntu Lucid Lynx
 
-##### Descripción y Características
+##### <a href="" id="descripcion_y_caracteristicas">Descripción y Características</a>
 
 Es de los mas ligeros dock's que existen. Para configurar este dock hace falta descargar el paquete wbarconf (\_el cual no está en los repositorios oficiales\_), una vez descargado e instalado (Aplicaciones/Accesorios) podemos configurar los parámetros de este dock con las siguientes características:
 
@@ -23,7 +23,7 @@ Es de los mas ligeros dock's que existen. Para configurar este dock hace falta d
 
 -   Efecto al pasar el puntero por encima de estos y al hacer click.
 
-##### Ventajas VS Inconvenientes
+##### <a href="" id="ventajas_vs_inconvenientes">Ventajas VS Inconvenientes</a>
 
 **Ventajas:**
 

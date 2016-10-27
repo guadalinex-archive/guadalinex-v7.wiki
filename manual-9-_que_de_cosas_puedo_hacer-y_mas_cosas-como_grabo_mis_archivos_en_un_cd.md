@@ -1,5 +1,5 @@
-¿Cómo grabo mis archivos en un CD?.
-===================================
+<a href="" id="como_grabo_mis_archivos_en_un_cd">¿Cómo grabo mis archivos en un CD?.</a>
+========================================================================================
 
 El programa que se utiliza en Guadalinex como grabador de CDs o DVDs se denomina Brasero y te va a resultar muy fácil manejarlo porque tiene un entorno muy sencillo y visual.
 
