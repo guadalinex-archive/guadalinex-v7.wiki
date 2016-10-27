@@ -18,7 +18,7 @@ A partir de este momento Rhythmbox buscará la lista de los episodios de ese pro
 
 <a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/anadir_postcats_nuevo_rhythmbox.gif" class="media" title="manual:12-_sacando_el_maximo_partido_a_mi_tiempo_libre:anadir_postcats_nuevo_rhythmbox.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/anadir_postcats_nuevo_rhythmbox.gif" title="Añadir podcasts" alt="Añadir podcasts" class="media" width="90" /></a>
 
-&lt;WRAP round info&gt;En el entorno de los podcasts se les llama ***Episodios*** a todos los archivos de sonido disponibles para descargar, que normalmente se presentan en formato mp3.&lt;/WRAP&gt;
+En el entorno de los podcasts se les llama ***Episodios*** a todos los archivos de sonido disponibles para descargar, que normalmente se presentan en formato mp3.
 
 Cuando estás en la sección ***Podcasts*** te aparecen botones nuevos propios de esa sección, como los botones de ***Proveedores*** y ***Episodios*** colocados en la barra de búsqueda y a través de los cuales puedes ir localizando los episodios que quieras escuchar o los proveedores que quieras modificar.
 

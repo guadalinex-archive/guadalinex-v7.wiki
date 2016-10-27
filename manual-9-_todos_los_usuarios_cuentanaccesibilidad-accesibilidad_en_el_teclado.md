@@ -31,7 +31,7 @@ Para activar la característica de teclas persistentes desde el teclado debes se
 
 <a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_todos_los_usuarios_cuentan.accesibilidad/ignorar_pulsaciones.gif" class="media" title="manual:9-_todos_los_usuarios_cuentan.accesibilidad:ignorar_pulsaciones.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/9-_todos_los_usuarios_cuentan.accesibilidad/ignorar_pulsaciones.gif" title="Rechazo de teclas" alt="Rechazo de teclas" class="media" width="90" /></a>
 
-&lt;WRAP round important&gt;No olvides que para activar cualquier función de accesibilidad en tu teclado tienes que tener marcada en primer lugar la opción ***Permitir conmutar las características de accesibilidad desde combinaciones de teclas***.&lt;/WRAP&gt;
+No olvides que para activar cualquier función de accesibilidad en tu teclado tienes que tener marcada en primer lugar la opción ***Permitir conmutar las características de accesibilidad desde combinaciones de teclas***.
 
 ------------------------------------------------------------------------
 

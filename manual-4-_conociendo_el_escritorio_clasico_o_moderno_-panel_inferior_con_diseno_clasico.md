@@ -39,7 +39,7 @@ Cuando te hayas acostumbrado a usar un par de ellas puedes añadir más áreas d
 
 <a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/4-_conociendo_el_escritorio_clasico_o_moderno/anadir_areas_de_trabajo.gif" class="media" title="manual:4-_conociendo_el_escritorio_clasico_o_moderno:anadir_areas_de_trabajo.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/4-_conociendo_el_escritorio_clasico_o_moderno/anadir_areas_de_trabajo.gif" title="Añadir áreas de trabajo" alt="Añadir áreas de trabajo" class="media" width="90" /></a>
 
-&lt;WRAP round info&gt;A esos cuadrados grises que representan cada una de las áreas de trabajo en Guadalinex se les llama ***Paginador***.&lt;/WRAP&gt;
+A esos cuadrados grises que representan cada una de las áreas de trabajo en Guadalinex se les llama ***Paginador***.
 
 <a href="" id="ventanas_abiertas">Ventanas abiertas</a>
 -------------------------------------------------------

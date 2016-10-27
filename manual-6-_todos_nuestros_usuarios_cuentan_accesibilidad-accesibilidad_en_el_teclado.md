@@ -31,7 +31,7 @@ Para activar la característica de teclas persistentes desde el teclado debes se
 
 -   Rechazo de teclas: se usa para ignorar repeticiones de pulsaciones de teclas realizadas de forma rápida. Se utiliza para usuarios con deficiencias motoras que presionan la misma tecla varias veces cuando sólo trataban de hacerlo una vez. Para activar esta función marca la opción ***Ignorar pulsaciones duplicadas rápidas*** y podrás especificar la duración de tiempo después de la primera pulsación de tecla que va a tardar el sistema en ignorar todas las posteriores pulsaciones repetidas de la misma tecla.
 
-&lt;WRAP round important&gt;No olvides que para activar cualquier función de accesibilidad en tu teclado tienes que tener marcada en primer lugar la opción ***Permitir conmutar las características de accesibilidad desde combinaciones de teclas***.&lt;/WRAP&gt;
+No olvides que para activar cualquier función de accesibilidad en tu teclado tienes que tener marcada en primer lugar la opción ***Permitir conmutar las características de accesibilidad desde combinaciones de teclas***.
 
 ------------------------------------------------------------------------
 

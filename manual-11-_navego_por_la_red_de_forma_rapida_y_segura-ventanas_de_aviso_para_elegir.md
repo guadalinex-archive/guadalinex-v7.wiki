@@ -17,7 +17,7 @@ Todas estas notificaciones van también acompañadas de sonidos o alarmas que se
 
 <a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/preferencias_sonido_pidgin.gif" class="media" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:preferencias_sonido_pidgin.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/preferencias_sonido_pidgin.gif" title="Sonidos de aviso" alt="Sonidos de aviso" class="media" width="90" /></a>
 
-&lt;WRAP round info&gt;Cuando tengas tiempo, échale un vistazo a esa ventana de ***Preferencias***, ya verás como además de las opciones de sonido, puedes configurar otros aspectos relacionados con la <a href="./manual-14-_glosario_de_terminos-de_la_a_a_la_z#i" class="wikilink1" title="manual:14-_glosario_de_terminos:de_la_a_a_la_z">interfaz</a>, el navegador, las conversaciones, temas de apariencia y estilo, cuestiones de red, de registro de acciones, proxy y configuración del estado ***Inactivo*** cuando lo estés usando.&lt;/WRAP&gt;
+Cuando tengas tiempo, échale un vistazo a esa ventana de ***Preferencias***, ya verás como además de las opciones de sonido, puedes configurar otros aspectos relacionados con la <a href="./manual-14-_glosario_de_terminos-de_la_a_a_la_z#i" class="wikilink1" title="manual:14-_glosario_de_terminos:de_la_a_a_la_z">interfaz</a>, el navegador, las conversaciones, temas de apariencia y estilo, cuestiones de red, de registro de acciones, proxy y configuración del estado ***Inactivo*** cuando lo estés usando.
 
 ------------------------------------------------------------------------
 

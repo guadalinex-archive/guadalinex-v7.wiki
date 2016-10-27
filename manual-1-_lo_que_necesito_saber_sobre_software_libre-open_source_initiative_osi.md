@@ -28,8 +28,7 @@ Fue creada por la Apache Software Foundation (ASF) y no es compatible con la GPL
 
 Esta licencia no exige que las versiones modificadas del software se distribuyan usando la misma licencia, ni que se tengan que distribuir como software de código abierto. En cambio, sí exige que se informe a los usuarios que en la distribución se ha usado código con Licencia Apache.
 
-&lt;WRAP round help&gt;Para más información sobre la Licencia Apache:
-
+Para más información sobre la Licencia Apache:
 <a href="http://es.wikipedia.org/wiki/Apache_License" class="uri" class="urlextern" title="http://es.wikipedia.org/wiki/Apache_License">http://es.wikipedia.org/wiki/Apache_License</a>
 
 <a href="http://es.wikipedia.org/wiki/Apache_Software_Foundation" class="uri" class="urlextern" title="http://es.wikipedia.org/wiki/Apache_Software_Foundation">http://es.wikipedia.org/wiki/Apache_Software_Foundation</a>
@@ -38,7 +37,7 @@ Esta licencia no exige que las versiones modificadas del software se distribuyan
 
 <a href="http://www.opensource.org/licenses/apache2.0.php" class="uri" class="urlextern" title="http://www.opensource.org/licenses/apache2.0.php">http://www.opensource.org/licenses/apache2.0.php</a>
 
-<a href="http://www.apache.org/licenses/LICENSE-2.0" class="uri" class="urlextern" title="http://www.apache.org/licenses/LICENSE-2.0">http://www.apache.org/licenses/LICENSE-2.0</a>&lt;/WRAP&gt;
+<a href="http://www.apache.org/licenses/LICENSE-2.0" class="uri" class="urlextern" title="http://www.apache.org/licenses/LICENSE-2.0">http://www.apache.org/licenses/LICENSE-2.0</a>
 
 <a href="" id="licencia_bsd">Licencia BSD</a>
 ---------------------------------------------
@@ -55,15 +54,14 @@ Existen dos tipos de licencias BSD:
 
 -   Licencia BSD Modificada: es la versión original modificada al eliminar la cláusula de publicidad. No incluye copyleft, pero es compatible con GPL.
 
-&lt;WRAP round help&gt;Para más información sobre la licencia BSD:
-
+Para más información sobre la licencia BSD:
 <a href="http://www.opensource.org/licenses/bsd-license.php" class="uri" class="urlextern" title="http://www.opensource.org/licenses/bsd-license.php">http://www.opensource.org/licenses/bsd-license.php</a>
 
 <a href="http://www.gnu.org/licenses/license-list.es.html#OriginalBSD" class="uri" class="urlextern" title="http://www.gnu.org/licenses/license-list.es.html#OriginalBSD">http://www.gnu.org/licenses/license-list.es.html#OriginalBSD</a>
 
 <a href="http://www.gnu.org/licenses/license-list.es.html#ModifiedBSD" class="uri" class="urlextern" title="http://www.gnu.org/licenses/license-list.es.html#ModifiedBSD">http://www.gnu.org/licenses/license-list.es.html#ModifiedBSD</a>
 
-<a href="http://es.wikipedia.org/wiki/BSD_" class="uri" class="urlextern" title="http://es.wikipedia.org/wiki/BSD_">http://es.wikipedia.org/wiki/BSD_</a>(licencia)&lt;/WRAP&gt;
+<a href="http://es.wikipedia.org/wiki/BSD_" class="uri" class="urlextern" title="http://es.wikipedia.org/wiki/BSD_">http://es.wikipedia.org/wiki/BSD_</a>(licencia)
 
 <a href="" id="mozilla_public_license_o_mpl_licencia_publica_de_mozilla">Mozilla Public License o MPL (Licencia Pública de Mozilla)</a>
 ---------------------------------------------------------------------------------------------------------------------------------------
@@ -72,15 +70,14 @@ Fue desarrollada inicialmente por Netscape Communications Corporation como licen
 
 Es una licencia de código abierto porque cumple con la definición de software de código abierto de la OSI, y además, es una licencia de software libre porque incluye las cuatro libertades del software libre enunciadas por la Free Software Foundation. Sin embargo, deja abierta la posibilidad de volver a usar el software de forma privativa, sin restringir la reutilización del código ni el hecho de poder crear nuevas licencias.
 
-&lt;WRAP round help&gt;Para más información sobre la Licencia Pública de Mozilla:
-
+Para más información sobre la Licencia Pública de Mozilla:
 <a href="http://www.opensource.org/licenses/mozilla1.1.php" class="uri" class="urlextern" title="http://www.opensource.org/licenses/mozilla1.1.php">http://www.opensource.org/licenses/mozilla1.1.php</a>
 
 <a href="http://es.wikipedia.org/wiki/MPL" class="uri" class="urlextern" title="http://es.wikipedia.org/wiki/MPL">http://es.wikipedia.org/wiki/MPL</a>
 
 <a href="http://www.gnu.org/licenses/license-list.es.html#MPL" class="uri" class="urlextern" title="http://www.gnu.org/licenses/license-list.es.html#MPL">http://www.gnu.org/licenses/license-list.es.html#MPL</a>
 
-<a href="http://www.mozilla.org/MPL/" class="uri" class="urlextern" title="http://www.mozilla.org/MPL/">http://www.mozilla.org/MPL/</a>&lt;/WRAP&gt;
+<a href="http://www.mozilla.org/MPL/" class="uri" class="urlextern" title="http://www.mozilla.org/MPL/">http://www.mozilla.org/MPL/</a>
 
 <a href="" id="licencia_mit_massachusetts_institute_of_technology">Licencia MIT (Massachusetts Institute of Technology)</a>
 ---------------------------------------------------------------------------------------------------------------------------
@@ -95,11 +92,10 @@ El texto de la licencia no tiene copyright, por lo que se puede modificar, y dif
 
 -   Asigna a los usuarios derechos de usar, copiar, modificar, integrar con otro software, publicar, sublicenciar, vender copias y permitir a otras personas a las que se le entregue el software hacer lo mismo.
 
-&lt;WRAP round help&gt;Para más información sobre la Licencia MIT:
-
+Para más información sobre la Licencia MIT:
 <a href="http://es.wikipedia.org/wiki/MIT_License" class="uri" class="urlextern" title="http://es.wikipedia.org/wiki/MIT_License">http://es.wikipedia.org/wiki/MIT_License</a>
 
-<a href="http://www.opensource.org/licenses/mit-license.php" class="uri" class="urlextern" title="http://www.opensource.org/licenses/mit-license.php">http://www.opensource.org/licenses/mit-license.php</a>&lt;/WRAP&gt;
+<a href="http://www.opensource.org/licenses/mit-license.php" class="uri" class="urlextern" title="http://www.opensource.org/licenses/mit-license.php">http://www.opensource.org/licenses/mit-license.php</a>
 
 ------------------------------------------------------------------------
 

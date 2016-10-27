@@ -75,7 +75,7 @@ Y la tercera opción es utilizando el método del arrastre. Para ello debes tene
 
 <a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/7-_aprendo_a_manejar_archivos_y_carpetas/cortar_con_arrastre.gif" class="media" title="manual:7-_aprendo_a_manejar_archivos_y_carpetas:cortar_con_arrastre.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/7-_aprendo_a_manejar_archivos_y_carpetas/cortar_con_arrastre.gif" title="Cortar con arrastre" alt="Cortar con arrastre" class="media" width="90" /></a>
 
-&lt;WRAP round important&gt;Recuerda, que la principal diferencia entre ***Copiar*** y ***Cortar*** es que al copiar tienes el mismo archivo o carpeta repetido en dos sitios diferentes; y al cortar, el documento desaparece de donde estaba originariamente y aparece en la nueva ubicación donde lo has pegado, es decir, cortar implica mover el archivo o carpeta a otro sitio.&lt;/WRAP&gt;
+Recuerda, que la principal diferencia entre ***Copiar*** y ***Cortar*** es que al copiar tienes el mismo archivo o carpeta repetido en dos sitios diferentes; y al cortar, el documento desaparece de donde estaba originariamente y aparece en la nueva ubicación donde lo has pegado, es decir, cortar implica mover el archivo o carpeta a otro sitio.
 
 <a href="" id="buscar_archivos_y_carpetas">Buscar archivos y carpetas</a>
 -------------------------------------------------------------------------

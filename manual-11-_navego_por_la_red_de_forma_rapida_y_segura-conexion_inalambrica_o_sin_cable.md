@@ -11,7 +11,7 @@ Entre ellas debería de estar la tuya, que normalmente si no le has cambiado el 
 
 Marca la casilla de verificación que le corresponde y se te abrirá una ventana donde la mayoría de los datos están completados de forma predeterminada, sólo debes rellenar el recuadro que corresponde a la clave que hace referencia a la clave web que se establece para que nadie que esté dentro de tu cobertura pueda utilizar tu conexión sin permiso y así evitar intrusiones de todo tipo. Esta clave de red debe proporcionártela tu proveedor de conexión, aunque en muchas ocasiones es un número de 30 dígitos que puedes encontrar en la parte de abajo de tu router bajo el término ***Default Key***.
 
-&lt;WRAP round important&gt;Te aconsejamos que te armes de paciencia porque los números son muy pequeños, y que copies esos números en un papel despacio y prestando mucha atención, ya que un solo error al introducirlos y no funcionará tu conexión wifi.&lt;/WRAP&gt;
+Te aconsejamos que te armes de paciencia porque los números son muy pequeños, y que copies esos números en un papel despacio y prestando mucha atención, ya que un solo error al introducirlos y no funcionará tu conexión wifi.
 
 Asegúrate que en el apartado de ***Seguridad inalámbrica*** esté seleccionada la opción ***web40/128-bit key***, que corresponde al tipo de clave hexadecimal que normalmente se utiliza.
 

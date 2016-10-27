@@ -17,7 +17,7 @@ Pero también puedes desconectar tu memoria USB entrando en el menú ***Lugares�
 
 <a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/13-y_mas_cosas_que_necesito_hacer/desmontaje_memoria_usb_carpeta_equipo.gif" class="media" title="manual:13-y_mas_cosas_que_necesito_hacer:desmontaje_memoria_usb_carpeta_equipo.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/13-y_mas_cosas_que_necesito_hacer/desmontaje_memoria_usb_carpeta_equipo.gif" title="Desconectar memoria USB" alt="Desconectar memoria USB" class="media" width="90" /></a>
 
-&lt;WRAP round info&gt;En el caso de los CDs o DVDs, el proceso es exactamente igual, solo que en la carpeta equipo en vez de tener un icono con el nombre de memoria USB, tendrás el nombre de CD, DVD o el nombre específico que le pusiste a esos discos cuando los grabaste. Y para desconectarlos desde la carpeta ***Equipo*** tendrás que hacer clic con el botón derecho del ratón y escoger la opción ***Expulsar***&lt;/WRAP&gt;
+En el caso de los CDs o DVDs, el proceso es exactamente igual, solo que en la carpeta equipo en vez de tener un icono con el nombre de memoria USB, tendrás el nombre de CD, DVD o el nombre específico que le pusiste a esos discos cuando los grabaste. Y para desconectarlos desde la carpeta ***Equipo*** tendrás que hacer clic con el botón derecho del ratón y escoger la opción ***Expulsar***
 
 ------------------------------------------------------------------------
 

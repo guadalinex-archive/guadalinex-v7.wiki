@@ -5,7 +5,7 @@ Los archivos o ficheros deben ser creados y guardados por un programa específic
 
 A cada archivo debes darle un nombre específico y único que lo diferencie de los demás, como si fuera el DNI de una persona, ya que el sistema no te va a permitir que haya dos archivos con el mismo nombre en el mismo lugar de almacenamiento.
 
-&lt;WRAP round important&gt;De hecho, debes tener cuidado, porque si insistes en crear un archivo con el mismo nombre de otro que ya existe puede que el sistema sustituya el segundo que has creado por el primero, perdiendo así información.&lt;/WRAP&gt;
+De hecho, debes tener cuidado, porque si insistes en crear un archivo con el mismo nombre de otro que ya existe puede que el sistema sustituya el segundo que has creado por el primero, perdiendo así información.
 
 A la hora de nombrar los archivos, ten en cuenta que en Guadalinex se distingue entre mayúsculas y minúsculas, por lo que dos archivos que se llamen *Facturas* y *facturas* el sistema los interpreta como dos archivos distintos.
 

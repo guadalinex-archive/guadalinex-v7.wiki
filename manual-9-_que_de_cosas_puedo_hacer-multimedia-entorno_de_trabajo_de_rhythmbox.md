@@ -25,11 +25,11 @@ El entorno de trabajo de la ventana principal de Rhythmbox incluye, de arriba a 
 
 -Examinar: lo puedes usar para establecer el modo en el que quieres visualizar tus canciones, puedes verlas con información sobre el artista, el álbum, y la lista de canciones, o puedes visualizarlas solo a modo de una lista de canciones. Para cambiar de una opción a otra vas haciendo clic en este botón de ***Examinar***.
 
-&lt;WRAP round info&gt;En el entorno de Rhythmbox a este botón de ***Examinar*** se le nombra en muchas ocasiones como el ***Examinador***.&lt;/WRAP&gt;
+En el entorno de Rhythmbox a este botón de ***Examinar*** se le nombra en muchas ocasiones como el ***Examinador***.
 
 -Visualización: si haces clic en este botón el programa te abrirá una ventana para que selecciones los efectos visuales que quieres que se muestren durante la reproducción de tus canciones. Si vuelves a hacer clic se parará la visualización.
 
-&lt;WRAP round info&gt;En los reproductores de música es normal llamar a tus canciones “Pistas”, pista 1, pista 2, pista 3, etc…&lt;/WRAP&gt;
+En los reproductores de música es normal llamar a tus canciones “Pistas”, pista 1, pista 2, pista 3, etc…
 
 -   Barra deslizadora: te va mostrando el progreso del tiempo de reproducción de la canción en minutos. Si haces clic sin soltar el ratón en el recuadro que se mueve puedes avanzar o retroceder de forma manual dentro de la reproducción.
 

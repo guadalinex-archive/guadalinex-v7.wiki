@@ -37,13 +37,12 @@ Para entrar al reproductor Rhythmbox, haz clic en el panel superior del escritor
 
 **————————————————————————————————————**
 
-&lt;WRAP round info&gt;Para más información sobre el reproductor de música Rhythmbox:
-
+Para más información sobre el reproductor de música Rhythmbox:
 <a href="http://es.wikipedia.org/wiki/Rhythmbox" class="uri" class="urlextern" title="http://es.wikipedia.org/wiki/Rhythmbox">http://es.wikipedia.org/wiki/Rhythmbox</a>
 
 <a href="http://www.guia-ubuntu.org/index.php?title=Rhythmbox" class="uri" class="urlextern" title="http://www.guia-ubuntu.org/index.php?title=Rhythmbox">http://www.guia-ubuntu.org/index.php?title=Rhythmbox</a>
 
-<a href="http://projects.gnome.org/rhythmbox/" class="uri" class="urlextern" title="http://projects.gnome.org/rhythmbox/">http://projects.gnome.org/rhythmbox/</a>&lt;/WRAP&gt;
+<a href="http://projects.gnome.org/rhythmbox/" class="uri" class="urlextern" title="http://projects.gnome.org/rhythmbox/">http://projects.gnome.org/rhythmbox/</a>
 
 ------------------------------------------------------------------------
 

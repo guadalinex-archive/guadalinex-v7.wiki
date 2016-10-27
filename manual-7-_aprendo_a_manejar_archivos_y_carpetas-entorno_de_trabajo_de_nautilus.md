@@ -49,9 +49,8 @@ Para ocultar o ver la barra de lugar tienes que abrir el menú ***Ver*** de la b
 
 <a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/7-_aprendo_a_manejar_archivos_y_carpetas/ocultar_barra_de_lugar.gif" class="media" title="manual:7-_aprendo_a_manejar_archivos_y_carpetas:ocultar_barra_de_lugar.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/7-_aprendo_a_manejar_archivos_y_carpetas/ocultar_barra_de_lugar.gif" title="Ocultar barra de lugar" alt="Ocultar barra de lugar" class="media" width="90" /></a>
 
-&lt;WRAP round info&gt;Puedes hacer que te aparezca en la barra de lugar información sobre la ruta de directorios seguida para llegar a la carpeta que tienes abierta. Haz clic en la barra de menús en el menú **Ir→Lugar**.
-
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/7-_aprendo_a_manejar_archivos_y_carpetas/ruta_de_directorios.gif" class="media" title="manual:7-_aprendo_a_manejar_archivos_y_carpetas:ruta_de_directorios.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/7-_aprendo_a_manejar_archivos_y_carpetas/ruta_de_directorios.gif" title="Ruta de directorios" alt="Ruta de directorios" class="media" width="90" /></a>&lt;/WRAP&gt;
+Puedes hacer que te aparezca en la barra de lugar información sobre la ruta de directorios seguida para llegar a la carpeta que tienes abierta. Haz clic en la barra de menús en el menú **Ir→Lugar**.
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/7-_aprendo_a_manejar_archivos_y_carpetas/ruta_de_directorios.gif" class="media" title="manual:7-_aprendo_a_manejar_archivos_y_carpetas:ruta_de_directorios.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/7-_aprendo_a_manejar_archivos_y_carpetas/ruta_de_directorios.gif" title="Ruta de directorios" alt="Ruta de directorios" class="media" width="90" /></a>
 
 **-Panel lateral:** rectángulo situado en la parte izquierda de la ventana. Contiene un menú desplegable en el que puedes elegir si quieres que te proporcione información sobre:
 

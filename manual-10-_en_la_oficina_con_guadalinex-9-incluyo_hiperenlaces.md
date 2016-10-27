@@ -25,7 +25,7 @@ En la ventana que se te abre encontrarás un panel lateral con cuatro opciones:
 
 **4- Nuevo documento**: Crea un documento nuevo al que se refiere el hiperenlace.
 
-&lt;WRAP round info&gt;OpenOffice.org Procesador de textos utiliza la palabra ***hiperenlace*** para definir este tipo de recursos, pero también lo encontrarás definido bajo términos como ***enlace***, ***vínculo***, ***hipervínculo*** o ***link***. Usa el que sea más fácil para ti. Todos valen.&lt;/WRAP&gt;
+OpenOffice.org Procesador de textos utiliza la palabra ***hiperenlace*** para definir este tipo de recursos, pero también lo encontrarás definido bajo términos como ***enlace***, ***vínculo***, ***hipervínculo*** o ***link***. Usa el que sea más fácil para ti. Todos valen.
 
 ------------------------------------------------------------------------
 

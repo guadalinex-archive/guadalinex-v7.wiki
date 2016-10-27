@@ -7,7 +7,7 @@ El programa consiste en llevar de derecha a izquierda las letras que componen el
 
 Para entrar en el programa haz un clic en el panel superior del escritorio en el menú **Aplicaciones→Accesibilidad→Entrada de texto predictivo (Dasher).**
 
-&lt;WRAP round info&gt;\*Para más información sobre Dasher: <a href="http://www.dasher.org.uk/" class="uri" class="urlextern" title="http://www.dasher.org.uk/">http://www.dasher.org.uk/</a>&lt;/WRAP&gt;
+\*Para más información sobre Dasher: <a href="http://www.dasher.org.uk/" class="uri" class="urlextern" title="http://www.dasher.org.uk/">http://www.dasher.org.uk/</a>
 
 ------------------------------------------------------------------------
 

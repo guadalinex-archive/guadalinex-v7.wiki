@@ -35,7 +35,7 @@ Ahora podrás ver una ventana de preferencias del ratón que contiene dos pesta�
 
 2- La otra pestaña de ***Accesibilidad*** te la explicamos en el apartado concreto sobre <a href="http://forja.guadalinex.org/webs/guadalinexv7/doku.php?id=manual:6-_todos_nuestros_usuarios_cuentan._accesibilidad.:accesibilidad_en_el_raton" class="urlextern" title="http://forja.guadalinex.org/webs/guadalinexv7/doku.php?id=manual:6-_todos_nuestros_usuarios_cuentan._accesibilidad.:accesibilidad_en_el_raton">Accesibilidad en el ratón</a> que tratamos en este manual.
 
-&lt;WRAP round info&gt;El puntero es esa flechita que aparece en tu pantalla, que se utiliza para seleccionar elementos y que imita el movimiento de tu mano cuando mueves el ratón.&lt;/WRAP&gt;
+El puntero es esa flechita que aparece en tu pantalla, que se utiliza para seleccionar elementos y que imita el movimiento de tu mano cuando mueves el ratón.
 
 ------------------------------------------------------------------------
 

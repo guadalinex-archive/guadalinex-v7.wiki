@@ -9,7 +9,7 @@ Y ya sólo queda que hagas clic en el botón ***Grabar*** para que comience la g
 
 <a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/13-y_mas_cosas_que_necesito_hacer/grabar_datos_brasero.gif" class="media" title="manual:13-y_mas_cosas_que_necesito_hacer:grabar_datos_brasero.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/13-y_mas_cosas_que_necesito_hacer/grabar_datos_brasero.gif" title="Grabar datos" alt="Grabar datos" class="media" width="90" /></a>
 
-&lt;WRAP round info&gt;Si quieres información más detallada sobre como añadir y grabar archivos te recomendamos que visites la sección <a href="http://forja.guadalinex.org/webs/guadalinexv7/doku.php?id=manual:9-_que_de_cosas_puedo_hacer:y_mas_cosas:proyecto_de_sonido" class="urlextern" title="http://forja.guadalinex.org/webs/guadalinexv7/doku.php?id=manual:9-_que_de_cosas_puedo_hacer:y_mas_cosas:proyecto_de_sonido">proyecto de sonido</a> de este apartado del manual.&lt;/WRAP&gt;
+Si quieres información más detallada sobre como añadir y grabar archivos te recomendamos que visites la sección <a href="http://forja.guadalinex.org/webs/guadalinexv7/doku.php?id=manual:9-_que_de_cosas_puedo_hacer:y_mas_cosas:proyecto_de_sonido" class="urlextern" title="http://forja.guadalinex.org/webs/guadalinexv7/doku.php?id=manual:9-_que_de_cosas_puedo_hacer:y_mas_cosas:proyecto_de_sonido">proyecto de sonido</a> de este apartado del manual.
 
 ------------------------------------------------------------------------
 

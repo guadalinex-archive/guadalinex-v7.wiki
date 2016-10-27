@@ -7,7 +7,7 @@
 
 **-Barra de menús:** espacio situado debajo de la barra de título. Contiene una serie de opciones a elegir por el usuario para realizar determinadas tareas en la compresión y descompresión de archivos o carpetas. Estas opciones se recogen a modo de cuatro menús desplegables: Archivo, Editar, Ver y Ayuda.
 
-&lt;WRAP round info&gt;En el administrador de archivos comprimidos se le llama ***Archivador*** al archivo final que contiene en su interior todos los demás archivos.&lt;/WRAP&gt;
+En el administrador de archivos comprimidos se le llama ***Archivador*** al archivo final que contiene en su interior todos los demás archivos.
 
 <a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/7-_aprendo_a_manejar_archivos_y_carpetas/barra_menus_roller.png" class="media" title="manual:7-_aprendo_a_manejar_archivos_y_carpetas:barra_menus_roller.png"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/7-_aprendo_a_manejar_archivos_y_carpetas/barra_menus_roller.png" title="Barra de menús" alt="Barra de menús" class="media" /></a>
 

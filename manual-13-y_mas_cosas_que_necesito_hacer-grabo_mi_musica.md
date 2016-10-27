@@ -82,7 +82,7 @@ Quizá te hayas encontrado alguna vez con un CD de música que cuando lo introdu
 
 <a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/13-y_mas_cosas_que_necesito_hacer/partir_cancion_para_silencio_brasero.gif" class="media" title="manual:13-y_mas_cosas_que_necesito_hacer:partir_cancion_para_silencio_brasero.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/13-y_mas_cosas_que_necesito_hacer/partir_cancion_para_silencio_brasero.gif" title="Partir pista para cada silencio" alt="Partir pista para cada silencio" class="media" width="90" /></a>
 
-&lt;WRAP round info&gt;En el lenguaje informático a los archivos de sonido referidos a canciones de música se les suele llamar ***Pistas***.&lt;/WRAP&gt;
+En el lenguaje informático a los archivos de sonido referidos a canciones de música se les suele llamar ***Pistas***.
 
 ------------------------------------------------------------------------
 

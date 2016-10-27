@@ -19,7 +19,7 @@ Si lo que te gusta es que aparezca una foto o imagen en tu escritorio de las que
 
 Seguro que después de hacer todo esto ya tienes tu imagen o foto favorita decorando tu escritorio.
 
-&lt;WRAP round info&gt;Si en este paseo que te hemos dado por el polo para enseñarte todos los elementos que hay en tu escritorio hay algo que no te ha quedado suficientemente claro, alguna parte que te hubiera gustado que te explicáramos de forma más extensa, no te preocupes, sólo ha sido un corto paseo para que te vayas acostumbrando al entorno polar, conforme vayas avanzando en esta guía verás que luego se van explicando las cosas con más profundidad. Te hablaremos largo y tendido de lo que puedes hacer con los paneles de tu escritorio, de como manejar los archivos y carpetas de tu carpeta personal, de como personalizar tu escritorio y las ventanas de tu sistema, etc… Sólo debes tener un poco de paciencia.&lt;/WRAP&gt;
+Si en este paseo que te hemos dado por el polo para enseñarte todos los elementos que hay en tu escritorio hay algo que no te ha quedado suficientemente claro, alguna parte que te hubiera gustado que te explicáramos de forma más extensa, no te preocupes, sólo ha sido un corto paseo para que te vayas acostumbrando al entorno polar, conforme vayas avanzando en esta guía verás que luego se van explicando las cosas con más profundidad. Te hablaremos largo y tendido de lo que puedes hacer con los paneles de tu escritorio, de como manejar los archivos y carpetas de tu carpeta personal, de como personalizar tu escritorio y las ventanas de tu sistema, etc… Sólo debes tener un poco de paciencia.
 
 ------------------------------------------------------------------------
 

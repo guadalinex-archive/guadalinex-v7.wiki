@@ -38,7 +38,7 @@ Ahí puedes modificar los permisos sobre ese archivo que van a tener el propieta
 
 <a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/8-_quienes_son_los_usuarios_de_mi_sistema/permisos_archivos.gif" class="media" title="manual:8-_quienes_son_los_usuarios_de_mi_sistema:permisos_archivos.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/8-_quienes_son_los_usuarios_de_mi_sistema/permisos_archivos.gif" title="Permisos de los archivos" alt="Permisos de los archivos" class="media" width="90" /></a>
 
-&lt;WRAP round alert&gt;Cuando otorgas permisos a un grupo de usuarios sobre un archivo, ten en cuenta que lo que estás haciendo es conceder a todos los usuarios de ese grupo acceso a ese archivo, es decir, todos los usuarios de ese grupo van a poder ver el contenido de ese archivo.&lt;/WRAP&gt;
+Cuando otorgas permisos a un grupo de usuarios sobre un archivo, ten en cuenta que lo que estás haciendo es conceder a todos los usuarios de ese grupo acceso a ese archivo, es decir, todos los usuarios de ese grupo van a poder ver el contenido de ese archivo.
 
 <a href="" id="cambiar_permisos_a_tus_carpetas">Cambiar permisos a tus carpetas</a>
 -----------------------------------------------------------------------------------
@@ -57,7 +57,7 @@ Los permisos que se le pueden conceder a una carpeta son:
 
 <a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/8-_quienes_son_los_usuarios_de_mi_sistema/permisos_carpetas.gif" class="media" title="manual:8-_quienes_son_los_usuarios_de_mi_sistema:permisos_carpetas.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/8-_quienes_son_los_usuarios_de_mi_sistema/permisos_carpetas.gif" title="Permisos carpetas" alt="Permisos carpetas" class="media" width="90" /></a>
 
-&lt;WRAP round alert&gt;En el caso de las carpetas, debes tener muy en cuenta que los permisos que apliques a una carpeta van a afectar a todos los archivos que tiene dentro, es decir, si tu tienes restringido el acceso de un grupo de usuarios a una carpeta, ese grupo de usuarios no podrá ver el contenido de dicha carpeta aunque los archivos que contiene no tengan restricciones de permisos.&lt;/WRAP&gt;
+En el caso de las carpetas, debes tener muy en cuenta que los permisos que apliques a una carpeta van a afectar a todos los archivos que tiene dentro, es decir, si tu tienes restringido el acceso de un grupo de usuarios a una carpeta, ese grupo de usuarios no podrá ver el contenido de dicha carpeta aunque los archivos que contiene no tengan restricciones de permisos.
 
 Para solucionar este tipo de problemas, cuando estés aplicando los permisos a la carpeta, en el apartado ***Acceso a archivo*** puedes modificar los permisos para todos los archivos contenidos en esa carpeta. Cuando hayas hecho los cambios tienes que terminar haciendo clic en la opción ***Aplicar permisos a los archivos contenidos*** situada en la parte inferior de la ventana.
 

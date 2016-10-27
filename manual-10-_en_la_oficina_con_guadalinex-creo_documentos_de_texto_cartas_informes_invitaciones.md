@@ -29,13 +29,12 @@ Una de las tareas más habituales que realizamos a diario en nuestro ordenador e
 
 **—————————————————————————————————————————————————————————————————————————————————————**
 
-&lt;WRAP round info&gt;\*Para más información sobre el procesador de textos OpenOffice Writer:
-
+\*Para más información sobre el procesador de textos OpenOffice Writer:
 <a href="http://es.wikipedia.org/wiki/OpenOffice.org_Writer" class="uri" class="urlextern" title="http://es.wikipedia.org/wiki/OpenOffice.org_Writer">http://es.wikipedia.org/wiki/OpenOffice.org_Writer</a>
 
 <a href="http://www.openoffice.org/product/writer.html" class="uri" class="urlextern" title="http://www.openoffice.org/product/writer.html">http://www.openoffice.org/product/writer.html</a>
 
-<a href="http://www.guadalinex.org/mas-programas/descargas/documentos-de-guadalinex/fasciculos/5-Writer_y_Calc.pdf/view" class="uri" class="urlextern" title="http://www.guadalinex.org/mas-programas/descargas/documentos-de-guadalinex/fasciculos/5-Writer_y_Calc.pdf/view">http://www.guadalinex.org/mas-programas/descargas/documentos-de-guadalinex/fasciculos/5-Writer_y_Calc.pdf/view</a>&lt;/WRAP&gt;
+<a href="http://www.guadalinex.org/mas-programas/descargas/documentos-de-guadalinex/fasciculos/5-Writer_y_Calc.pdf/view" class="uri" class="urlextern" title="http://www.guadalinex.org/mas-programas/descargas/documentos-de-guadalinex/fasciculos/5-Writer_y_Calc.pdf/view">http://www.guadalinex.org/mas-programas/descargas/documentos-de-guadalinex/fasciculos/5-Writer_y_Calc.pdf/view</a>
 
 ------------------------------------------------------------------------
 

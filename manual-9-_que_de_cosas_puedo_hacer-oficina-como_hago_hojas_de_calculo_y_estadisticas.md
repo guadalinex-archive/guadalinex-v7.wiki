@@ -21,13 +21,12 @@
 
 <a href="./manual-9-_que_de_cosas_puedo_hacer-oficina-9-_guardar_y_guardar_en_otros_formatos" class="wikilink1" title="manual:9-_que_de_cosas_puedo_hacer:oficina:9-_guardar_y_guardar_en_otros_formatos">9- Guardar y guardar en otros formatos.</a>
 
-&lt;WRAP round info&gt;Para más información sobre el programa de hojas de cálculo OpenOffice Calc:
-
+Para más información sobre el programa de hojas de cálculo OpenOffice Calc:
 <a href="http://www.guadalinex.org/mas-programas/descargas/documentos-de-guadalinex/fasciculos/5-Writer_y_Calc.pdf/view" class="uri" class="urlextern" title="http://www.guadalinex.org/mas-programas/descargas/documentos-de-guadalinex/fasciculos/5-Writer_y_Calc.pdf/view">http://www.guadalinex.org/mas-programas/descargas/documentos-de-guadalinex/fasciculos/5-Writer_y_Calc.pdf/view</a>
 
 <a href="http://es.wikipedia.org/wiki/Calc" class="uri" class="urlextern" title="http://es.wikipedia.org/wiki/Calc">http://es.wikipedia.org/wiki/Calc</a>
 
-<a href="http://www.openoffice.org/product/calc.html" class="uri" class="urlextern" title="http://www.openoffice.org/product/calc.html">http://www.openoffice.org/product/calc.html</a>&lt;/WRAP&gt;
+<a href="http://www.openoffice.org/product/calc.html" class="uri" class="urlextern" title="http://www.openoffice.org/product/calc.html">http://www.openoffice.org/product/calc.html</a>
 
 ------------------------------------------------------------------------
 

@@ -78,7 +78,7 @@ Quizá te hayas encontrado alguna vez con un CD de música que cuando lo introdu
 
 -   Partir la pista para cada silencio: esta opción sería la idónea para solucionar los inconvenientes que te comentábamos en el ejemplo que te poníamos al comienzo de este apartado. Con esta opción el sistema busca los espacios en blanco o en silencio entre una canción y la siguiente y crea los cortes.
 
-&lt;WRAP round info&gt;En el lenguaje informático a los archivos de sonido referidos a canciones de música se les suele llamar ***Pistas***.&lt;/WRAP&gt;
+En el lenguaje informático a los archivos de sonido referidos a canciones de música se les suele llamar ***Pistas***.
 
 ------------------------------------------------------------------------
 

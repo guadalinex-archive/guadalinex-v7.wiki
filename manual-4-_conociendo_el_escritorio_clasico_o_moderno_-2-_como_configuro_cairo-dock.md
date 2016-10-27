@@ -108,12 +108,11 @@ Accede a este apartado si quieres cambiar el tema o la apariencia general de tu 
 
 Puedes descargarte nuevos temas para Cairo-Dock y añadirlos haciendo clic con el botón derecho del ratón en un lugar vacío de la barra animada y accediendo al menú ***Cairo-Dock→Administración de temas***.
 
-&lt;WRAP round important&gt;Si has estado probando diferentes tipos de barra animada y ninguna te convence siempre puedes volver a la configuración original que tenías cuando instalaste Guadalinex. Tienes que escoger en el listado de temas la opción ***Guadalinex por defecto***, marcar la casilla de verificación de las opciones ***¿Utilizar el nuevo tema para los lanzadores?*** y ***¿Usar el nuevo comportamiento para el tema?***, y por último, hacer clic en el botón ***Aplicar.***&lt;/WRAP&gt;
+Si has estado probando diferentes tipos de barra animada y ninguna te convence siempre puedes volver a la configuración original que tenías cuando instalaste Guadalinex. Tienes que escoger en el listado de temas la opción ***Guadalinex por defecto***, marcar la casilla de verificación de las opciones ***¿Utilizar el nuevo tema para los lanzadores?*** y ***¿Usar el nuevo comportamiento para el tema?***, y por último, hacer clic en el botón ***Aplicar.***
 
 <a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/4-_conociendo_el_escritorio_clasico_o_moderno/temas_barra.gif" class="media" title="manual:4-_conociendo_el_escritorio_clasico_o_moderno:temas_barra.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/4-_conociendo_el_escritorio_clasico_o_moderno/temas_barra.gif" title="Temas de la barra" alt="Temas de la barra" class="media" width="90" /></a>
 
-&lt;WRAP round important&gt;VEO UN CUADRADO NEGRO ALREDEDOR DE LA BARRA ANIMADA.
-
+VEO UN CUADRADO NEGRO ALREDEDOR DE LA BARRA ANIMADA.
 Si este es tu caso, no te preocupes, podemos arreglarlo.
 
 A veces aparece un cuadrado negro alrededor de la barra y esto pasa porque la tarjeta gráfica de tu equipo tiene una cierta incompatibilidad con el programa Cairo-Dock.
@@ -125,8 +124,6 @@ En la ventana que se te abre entra en el ***Modo avanzado***. Haz clic en el pan
 Por último, debes marcar las casillas de verificación de las dos opciones del apartado ***Composición***, ***¿Emular composición con falsa transparencia?*** y ***¿Hacer transparente el panel de configuración?***.
 
 <a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/4-_conociendo_el_escritorio_clasico_o_moderno/quitar_cuadrado_negro.gif" class="media" title="manual:4-_conociendo_el_escritorio_clasico_o_moderno:quitar_cuadrado_negro.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/4-_conociendo_el_escritorio_clasico_o_moderno/quitar_cuadrado_negro.gif" title="Quitar cuadrado negro" alt="Quitar cuadrado negro" class="media" width="90" /></a>
-
-&lt;/WRAP&gt;
 
 ------------------------------------------------------------------------
 

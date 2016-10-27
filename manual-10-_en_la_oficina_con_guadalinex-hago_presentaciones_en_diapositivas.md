@@ -21,13 +21,12 @@ OpenOffice Impress es como llamamos en Guadalinex a un programa que se utiliza p
 
 **———————————————————————————————————————————————————————**
 
-&lt;WRAP round info&gt;Para más información sobre el programa de presentaciones OpenOffice Impress:
-
+Para más información sobre el programa de presentaciones OpenOffice Impress:
 <a href="http://www.guadalinex.org/mas-programas/descargas/documentos-de-guadalinex/fasciculos/6-Impress_y_Draw.pdf/view" class="uri" class="urlextern" title="http://www.guadalinex.org/mas-programas/descargas/documentos-de-guadalinex/fasciculos/6-Impress_y_Draw.pdf/view">http://www.guadalinex.org/mas-programas/descargas/documentos-de-guadalinex/fasciculos/6-Impress_y_Draw.pdf/view</a>
 
 <a href="http://www.openoffice.org/product/impress.html" class="uri" class="urlextern" title="http://www.openoffice.org/product/impress.html">http://www.openoffice.org/product/impress.html</a>
 
-<a href="http://es.wikipedia.org/wiki/OpenOffice.org_Impress" class="uri" class="urlextern" title="http://es.wikipedia.org/wiki/OpenOffice.org_Impress">http://es.wikipedia.org/wiki/OpenOffice.org_Impress</a>&lt;/WRAP&gt;
+<a href="http://es.wikipedia.org/wiki/OpenOffice.org_Impress" class="uri" class="urlextern" title="http://es.wikipedia.org/wiki/OpenOffice.org_Impress">http://es.wikipedia.org/wiki/OpenOffice.org_Impress</a>
 
 ------------------------------------------------------------------------
 

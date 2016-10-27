@@ -55,7 +55,7 @@ Dentro de esta pestaña de las ***Distribuciones*** hay un botón llamado ***Opc
 
 **Explicación Animada**
 
-&lt;WRAP round info&gt;El cursor es esa pequeña barra vertical que parpadea y que aparece en todos los programas en los que puedes escribir texto, indicando el lugar por donde vas a empezar a escribir.&lt;/WRAP&gt;
+El cursor es esa pequeña barra vertical que parpadea y que aparece en todos los programas en los que puedes escribir texto, indicando el lugar por donde vas a empezar a escribir.
 
 ------------------------------------------------------------------------
 

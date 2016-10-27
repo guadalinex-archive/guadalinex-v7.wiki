@@ -15,7 +15,7 @@ Después de que ya tengas la imagen que te gusta seleccionada, debes concretar e
 
 Las dos últimas opciones que aparecen en esta ventana permiten activar o desactivar la posibilidad de que aparezca el salvapantallas cuando el equipo esté inactivo, y el poder <a href="./manual-14-_glosario_de_terminos-de_la_a_a_la_z#b" class="wikilink1" title="manual:14-_glosario_de_terminos:de_la_a_a_la_z">bloquear la pantalla</a> cuando salte el salvapantallas, de esta forma, cuando intentes volver a utilizar tu ordenador el sistema te pedirá tu contraseña de usuario para poder entrar de nuevo.
 
-&lt;WRAP round info&gt;Definimos el concepto de ***Casillas de verificación*** por si no lo tienes muy claro. Son esos recuadros pequeñitos que cuando haces clic dentro de ellos aparece un símbolo parecido a una V, que indica que has activado esa opción y si vuelves a hacer clic dentro el símbolo desaparece indicando que esa opción está desactivada. Si alguna vez te dicen que debes ***Marcar*** o ***Chequear*** la casilla de verificación eso significa que debes activarla como acabamos de contarte.&lt;/WRAP&gt;
+Definimos el concepto de ***Casillas de verificación*** por si no lo tienes muy claro. Son esos recuadros pequeñitos que cuando haces clic dentro de ellos aparece un símbolo parecido a una V, que indica que has activado esa opción y si vuelves a hacer clic dentro el símbolo desaparece indicando que esa opción está desactivada. Si alguna vez te dicen que debes ***Marcar*** o ***Chequear*** la casilla de verificación eso significa que debes activarla como acabamos de contarte.
 
 ------------------------------------------------------------------------
 

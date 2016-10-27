@@ -35,13 +35,13 @@ Si quieres comprobar cómo funcionan, abre por ejemplo el navegador Firefox y ec
 
 -   **<a href="./manual-14-_glosario_de_terminos-de_la_a_a_la_z#p" class="wikilink1" title="manual:14-_glosario_de_terminos:de_la_a_a_la_z">Papelera</a>**: icono con forma de papelera que cuando tiene elementos en su interior aparece con papeles asomando por la parte de arriba.
 
-&lt;WRAP round info&gt;Si quieres saber más sobre el funcionamiento de la papelera consulta la sección anterior <a href="http://forja.guadalinex.org/webs/guadalinexv7/doku.php?id=manual:4-_conociendo_el_escritorio_clasico_o_moderno_:panel_inferior_con_diseno_clasico" class="urlextern" title="http://forja.guadalinex.org/webs/guadalinexv7/doku.php?id=manual:4-_conociendo_el_escritorio_clasico_o_moderno_:panel_inferior_con_diseno_clasico">Panel inferior con diseño clásico</a> de este manual.&lt;/WRAP&gt;
+Si quieres saber más sobre el funcionamiento de la papelera consulta la sección anterior <a href="http://forja.guadalinex.org/webs/guadalinexv7/doku.php?id=manual:4-_conociendo_el_escritorio_clasico_o_moderno_:panel_inferior_con_diseno_clasico" class="urlextern" title="http://forja.guadalinex.org/webs/guadalinexv7/doku.php?id=manual:4-_conociendo_el_escritorio_clasico_o_moderno_:panel_inferior_con_diseno_clasico">Panel inferior con diseño clásico</a> de este manual.
 
 -   **Apagar el equipo**: icono con forma de botón rojo de apagado que vas a usar a menudo para apagar el ordenador, pero que también ofrece otras opciones como reiniciar, suspender e hibernar.
 
 Recuerda que el botón rojo de apagado del panel superior del escritorio te ofrece más opciones que este botón de apagado de la barra animada.
 
-&lt;WRAP round info&gt;Para saber más sobre las opciones de apagado consulta la sección <a href="http://forja.guadalinex.org/webs/guadalinexv7/doku.php?id=manual:4-_conociendo_el_escritorio_clasico_o_mederno_:miro_lo_que_hay_en_el_panel_superior" class="urlextern" title="http://forja.guadalinex.org/webs/guadalinexv7/doku.php?id=manual:4-_conociendo_el_escritorio_clasico_o_mederno_:miro_lo_que_hay_en_el_panel_superior">Miro lo que hay en el panel superior.</a>&lt;/WRAP&gt;
+Para saber más sobre las opciones de apagado consulta la sección <a href="http://forja.guadalinex.org/webs/guadalinexv7/doku.php?id=manual:4-_conociendo_el_escritorio_clasico_o_mederno_:miro_lo_que_hay_en_el_panel_superior" class="urlextern" title="http://forja.guadalinex.org/webs/guadalinexv7/doku.php?id=manual:4-_conociendo_el_escritorio_clasico_o_mederno_:miro_lo_que_hay_en_el_panel_superior">Miro lo que hay en el panel superior.</a>
 
 <a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/4-_conociendo_el_escritorio_clasico_o_moderno/iconos_barra_animada.gif" class="media" title="manual:4-_conociendo_el_escritorio_clasico_o_moderno:iconos_barra_animada.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/4-_conociendo_el_escritorio_clasico_o_moderno/iconos_barra_animada.gif" title="Iconos de la barra" alt="Iconos de la barra" class="media" width="90" /></a>
 

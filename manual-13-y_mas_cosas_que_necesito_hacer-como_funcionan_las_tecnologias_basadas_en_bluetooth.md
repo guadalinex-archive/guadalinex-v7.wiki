@@ -17,7 +17,7 @@ Haz clic en el icono y verás la lista de todos los dispositivos de Bluetooth qu
 
 <a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/13-y_mas_cosas_que_necesito_hacer/buscar_dispositivos_bluetooth.gif" class="media" title="manual:13-y_mas_cosas_que_necesito_hacer:buscar_dispositivos_bluetooth.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/13-y_mas_cosas_que_necesito_hacer/buscar_dispositivos_bluetooth.gif" title="Buscar dispositivos" alt="Buscar dispositivos" class="media" width="90" /></a>
 
-&lt;WRAP round important&gt;No olvides que esa lista sólo te muestra los dispositivos que detecta tu ordenador, si quieres activarlos para interactuar con ellos tienes que hacer clic con el botón derecho del ratón encima y escoger la opción ***Añadir dispositivo***.&lt;/WRAP&gt;
+No olvides que esa lista sólo te muestra los dispositivos que detecta tu ordenador, si quieres activarlos para interactuar con ellos tienes que hacer clic con el botón derecho del ratón encima y escoger la opción ***Añadir dispositivo***.
 
 <a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/13-y_mas_cosas_que_necesito_hacer/activar_dispositivo_de_lista_bluetooth.gif" class="media" title="manual:13-y_mas_cosas_que_necesito_hacer:activar_dispositivo_de_lista_bluetooth.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/13-y_mas_cosas_que_necesito_hacer/activar_dispositivo_de_lista_bluetooth.gif" title="Activar dispositivo" alt="Activar dispositivo" class="media" width="90" /></a>
 
@@ -43,9 +43,8 @@ A continuación, haz clic con el botón derecho del ratón encima del dispositiv
 
 <a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/13-y_mas_cosas_que_necesito_hacer/enviar_archivo_bluetooth.gif" class="media" title="manual:13-y_mas_cosas_que_necesito_hacer:enviar_archivo_bluetooth.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/13-y_mas_cosas_que_necesito_hacer/enviar_archivo_bluetooth.gif" title="Enviar archivo" alt="Enviar archivo" class="media" width="90" /></a>
 
-&lt;WRAP round info&gt;Puedes realizar casi todas las tareas que necesites haciendo clic con el botón derecho del ratón en el icono de Bluetooth del panel superior del escritorio.
-
-<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/13-y_mas_cosas_que_necesito_hacer/menu_icono_escritorio_bluetooth.gif" class="media" title="manual:13-y_mas_cosas_que_necesito_hacer:menu_icono_escritorio_bluetooth.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/13-y_mas_cosas_que_necesito_hacer/menu_icono_escritorio_bluetooth.gif" title="Menú del icono de Bluetooth" alt="Menú del icono de Bluetooth" class="media" width="90" /></a>&lt;/WRAP&gt;
+Puedes realizar casi todas las tareas que necesites haciendo clic con el botón derecho del ratón en el icono de Bluetooth del panel superior del escritorio.
+<a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/13-y_mas_cosas_que_necesito_hacer/menu_icono_escritorio_bluetooth.gif" class="media" title="manual:13-y_mas_cosas_que_necesito_hacer:menu_icono_escritorio_bluetooth.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/13-y_mas_cosas_que_necesito_hacer/menu_icono_escritorio_bluetooth.gif" title="Menú del icono de Bluetooth" alt="Menú del icono de Bluetooth" class="media" width="90" /></a>
 
 ------------------------------------------------------------------------
 

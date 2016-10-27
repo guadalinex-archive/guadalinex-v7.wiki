@@ -23,7 +23,7 @@ Todas las herramientas disponibles a tu alcance para darle al texto un formato d
 
 <a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/tamano_letra.gif" class="media" title="manual:10-_en_la_oficina_con_guadalinex:tamano_letra.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/tamano_letra.gif" title="Tamaño" alt="Tamaño" class="media" width="90" /></a>
 
-&lt;WRAP round info&gt;Si lees en algún otro sitio las palabras ***fuente***, ***tipografía***, ***carácter***, referidas al entorno del procesador de textos, en realidad, dichos términos se refieren a las letras del texto que estás escribiendo.&lt;/WRAP&gt;
+Si lees en algún otro sitio las palabras ***fuente***, ***tipografía***, ***carácter***, referidas al entorno del procesador de textos, en realidad, dichos términos se refieren a las letras del texto que estás escribiendo.
 
 ------------------------------------------------------------------------
 

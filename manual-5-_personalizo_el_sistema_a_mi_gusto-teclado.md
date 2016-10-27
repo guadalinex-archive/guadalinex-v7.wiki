@@ -53,7 +53,7 @@ Dentro de esta pestaña de las ***Distribuciones*** hay un botón llamado ***Opc
 
 <a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/descanso_escritura.gif" class="media" title="manual:5-_personalizo_el_sistema_a_mi_gusto:descanso_escritura.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/descanso_escritura.gif" title="Descanso de escritura" alt="Descanso de escritura" class="media" width="90" /></a>
 
-&lt;WRAP round info&gt;El cursor es esa pequeña barra vertical que parpadea y que aparece en todos los programas en los que puedes escribir texto, indicando el lugar por donde vas a empezar a escribir.&lt;/WRAP&gt;
+El cursor es esa pequeña barra vertical que parpadea y que aparece en todos los programas en los que puedes escribir texto, indicando el lugar por donde vas a empezar a escribir.
 
 ------------------------------------------------------------------------
 

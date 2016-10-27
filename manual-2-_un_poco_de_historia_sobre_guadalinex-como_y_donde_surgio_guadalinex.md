@@ -35,11 +35,10 @@ Con el tiempo las soluciones técnicas adoptadas por los dos proyectos comenzaro
 
 **————————————————————————————-**
 
-&lt;WRAP round info&gt;Para más información sobre los orígenes de Guadalinex:
-
+Para más información sobre los orígenes de Guadalinex:
 <a href="http://www.guadalinex.org/que-es-guadalinex" class="uri" class="urlextern" title="http://www.guadalinex.org/que-es-guadalinex">http://www.guadalinex.org/que-es-guadalinex</a>
 
-<a href="http://es.wikipedia.org/wiki/Brecha_digital" class="uri" class="urlextern" title="http://es.wikipedia.org/wiki/Brecha_digital">http://es.wikipedia.org/wiki/Brecha_digital</a>&lt;/WRAP&gt;
+<a href="http://es.wikipedia.org/wiki/Brecha_digital" class="uri" class="urlextern" title="http://es.wikipedia.org/wiki/Brecha_digital">http://es.wikipedia.org/wiki/Brecha_digital</a>
 
 ------------------------------------------------------------------------
 

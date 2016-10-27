@@ -16,7 +16,7 @@ Debes especificar tres campos:
 
 -   **Directorio de salida**: haz clic en el botón ***Examinar*** y selecciona en el administrador de archivos Nautilus la carpeta de fotos que quieras incluir.
 
-&lt;WRAP round important&gt;OJO!!!!!!! Mistelix sólo incluye carpetas de fotos, no intentes agregar fotos una a una porque no incorpora archivos sueltos de imágenes.&lt;/WRAP&gt;
+OJO!!!!!!! Mistelix sólo incluye carpetas de fotos, no intentes agregar fotos una a una porque no incorpora archivos sueltos de imágenes.
 
 -   **Tipo de proyecto**: aquí debes marcar la <a href="./manual-14-_glosario_de_terminos-de_la_a_a_la_z#c" class="wikilink1" title="manual:14-_glosario_de_terminos:de_la_a_a_la_z">casilla de verificación</a> de la opción ***Proyecto de diapositivas*** y escoger la resolución de las fotografías que mejor te convenga.
 

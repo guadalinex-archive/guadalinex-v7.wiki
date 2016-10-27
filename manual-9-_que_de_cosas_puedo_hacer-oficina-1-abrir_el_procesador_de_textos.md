@@ -5,7 +5,7 @@ Lo primero que debes hacer es abrir el <a href="./manual-14-_glosario_de_termino
 
 **Explicación Animada**
 
-&lt;WRAP round info&gt;Si has mirado bien los iconos que te ofrece por defecto el escritorio habrás observado que Guadalinex incluye un acceso directo al procesador de textos, que puedes abrir haciendo doble clic sobre el icono.&lt;/WRAP&gt;
+Si has mirado bien los iconos que te ofrece por defecto el escritorio habrás observado que Guadalinex incluye un acceso directo al procesador de textos, que puedes abrir haciendo doble clic sobre el icono.
 
 ------------------------------------------------------------------------
 

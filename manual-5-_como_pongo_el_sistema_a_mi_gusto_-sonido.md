@@ -47,7 +47,7 @@ El icono con forma de altavoz que encuentras en la parte derecha del panel super
 
 **Explicación animada**
 
-&lt;WRAP round info&gt;Si escuchas o ves escrita la palabra ***Mute*** asociada al sonido de un ordenador, no es más que el término que muchos utilizan para decir que ese ordenador está en silencio, con el sonido totalmente bloqueado.&lt;/WRAP&gt;
+Si escuchas o ves escrita la palabra ***Mute*** asociada al sonido de un ordenador, no es más que el término que muchos utilizan para decir que ese ordenador está en silencio, con el sonido totalmente bloqueado.
 
 ------------------------------------------------------------------------
 

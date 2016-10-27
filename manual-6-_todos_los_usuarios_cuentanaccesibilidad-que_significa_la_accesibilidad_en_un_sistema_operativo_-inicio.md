@@ -19,13 +19,12 @@ Ya están activadas todas las funcionalidades de accesibilidad de Gnome.
 
 **Explicación animada**
 
-&lt;WRAP round info&gt;Para más información sobre accesibilidad:
-
+Para más información sobre accesibilidad:
 <a href="http://www.nosolousabilidad.com/articulos/accesibilidad.htm" class="uri" class="urlextern" title="http://www.nosolousabilidad.com/articulos/accesibilidad.htm">http://www.nosolousabilidad.com/articulos/accesibilidad.htm</a>
 
 <a href="http://es.wikipedia.org/wiki/Accesibilidad" class="uri" class="urlextern" title="http://es.wikipedia.org/wiki/Accesibilidad">http://es.wikipedia.org/wiki/Accesibilidad</a>
 
-<a href="http://es.wikipedia.org/wiki/Accesibilidad_web" class="uri" class="urlextern" title="http://es.wikipedia.org/wiki/Accesibilidad_web">http://es.wikipedia.org/wiki/Accesibilidad_web</a>&lt;/WRAP&gt;
+<a href="http://es.wikipedia.org/wiki/Accesibilidad_web" class="uri" class="urlextern" title="http://es.wikipedia.org/wiki/Accesibilidad_web">http://es.wikipedia.org/wiki/Accesibilidad_web</a>
 
 ------------------------------------------------------------------------
 

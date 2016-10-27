@@ -35,7 +35,7 @@ Como la mayoría de programas que tienes en tu ordenador, el cliente de correo E
 
 -No es Spam: marca los mensajes seleccionados como que no son Spam.
 
-&lt;WRAP round info&gt;El término SPAM se utiliza para hacer referencia al correo basura, esos correos que llegan de forma masiva y constante a tu bandeja de entrada, y que normalmente suelen ser mensajes con contenido publicitario. De ahí que surgieran los filtros anti-spam para las cuentas de correo, para poder controlar este tipo de invasiones.&lt;/WRAP&gt;
+El término SPAM se utiliza para hacer referencia al correo basura, esos correos que llegan de forma masiva y constante a tu bandeja de entrada, y que normalmente suelen ser mensajes con contenido publicitario. De ahí que surgieran los filtros anti-spam para las cuentas de correo, para poder controlar este tipo de invasiones.
 
 -Cancelar: interrumpe la tarea que estés realizando en ese momento en el programa.
 

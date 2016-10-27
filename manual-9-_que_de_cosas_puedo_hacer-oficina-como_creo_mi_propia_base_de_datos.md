@@ -21,13 +21,12 @@ OpenOffice Base es un programa que se utiliza para gestionar bases de datos. Y q
 
 **—————————————————————————————————————————————————**
 
-&lt;WRAP round info&gt;Para más información sobre el programa de base de datos OpenOffice Base:
-
+Para más información sobre el programa de base de datos OpenOffice Base:
 <a href="http://www.openoffice.org/product/base.html" class="uri" class="urlextern" title="http://www.openoffice.org/product/base.html">http://www.openoffice.org/product/base.html</a>
 
 <a href="http://www.guadalinex.org/mas-programas/descargas/documentos-de-guadalinex/fasciculos/7-Base.pdf/view" class="uri" class="urlextern" title="http://www.guadalinex.org/mas-programas/descargas/documentos-de-guadalinex/fasciculos/7-Base.pdf/view">http://www.guadalinex.org/mas-programas/descargas/documentos-de-guadalinex/fasciculos/7-Base.pdf/view</a>
 
-<a href="http://es.wikipedia.org/wiki/OpenOffice.org_Base" class="uri" class="urlextern" title="http://es.wikipedia.org/wiki/OpenOffice.org_Base">http://es.wikipedia.org/wiki/OpenOffice.org_Base</a>&lt;/WRAP&gt;
+<a href="http://es.wikipedia.org/wiki/OpenOffice.org_Base" class="uri" class="urlextern" title="http://es.wikipedia.org/wiki/OpenOffice.org_Base">http://es.wikipedia.org/wiki/OpenOffice.org_Base</a>
 
 ------------------------------------------------------------------------
 

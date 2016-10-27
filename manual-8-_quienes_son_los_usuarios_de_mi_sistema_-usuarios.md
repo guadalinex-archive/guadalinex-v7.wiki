@@ -70,7 +70,7 @@ Y para borrar algún usuario tienes que seleccionarlo en el listado y después h
 
 <a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/8-_quienes_son_los_usuarios_de_mi_sistema/eliminar_usuario.gif" class="media" title="manual:8-_quienes_son_los_usuarios_de_mi_sistema:eliminar_usuario.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/8-_quienes_son_los_usuarios_de_mi_sistema/eliminar_usuario.gif" title="Borrar usuario" alt="Borrar usuario" class="media" width="90" /></a>
 
-&lt;WRAP round info&gt;Tienes más información sobre los tipos de perfiles de usuarios en la sección <a href="http://forja.guadalinex.org/webs/guadalinexv7/doku.php?id=manual:5-_como_pongo_el_sistema_a_mi_gusto_:pantalla_de_acceso_al_sistema" class="urlextern" title="http://forja.guadalinex.org/webs/guadalinexv7/doku.php?id=manual:5-_como_pongo_el_sistema_a_mi_gusto_:pantalla_de_acceso_al_sistema">Pantalla de acceso al sistema</a> de este manual.&lt;/WRAP&gt;
+Tienes más información sobre los tipos de perfiles de usuarios en la sección <a href="http://forja.guadalinex.org/webs/guadalinexv7/doku.php?id=manual:5-_como_pongo_el_sistema_a_mi_gusto_:pantalla_de_acceso_al_sistema" class="urlextern" title="http://forja.guadalinex.org/webs/guadalinexv7/doku.php?id=manual:5-_como_pongo_el_sistema_a_mi_gusto_:pantalla_de_acceso_al_sistema">Pantalla de acceso al sistema</a> de este manual.
 
 ------------------------------------------------------------------------
 

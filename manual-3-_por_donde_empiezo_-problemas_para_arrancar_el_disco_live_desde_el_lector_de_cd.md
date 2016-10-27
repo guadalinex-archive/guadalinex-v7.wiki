@@ -11,7 +11,7 @@ Para acceder a la BIOS y seleccionar el arranque desde la unidad de CD-ROM tiene
 
 Una vez dentro de la BIOS, busca entre sus opciones alguna que sea ***Secuencia de arranque***, ***Boot Options***, ***Avanced BIOS features*** o similar y entra. En la opción ***Boot Sequence*** o la que te corresponda tienes que establecer cúal va a ser el orden de lectura de los dispositivos, es decir, colocar primero el CD-ROM, luego C, y por último A, de esta manera, tu ordenador arrancará primero desde el CD-ROM, si no encuentra ningún CD arrancará desde el disco duro, y como última opción, desde la disquetera.
 
-&lt;WRAP round important&gt;No olvides guardar los cambios antes de salir de la BIOS.&lt;/WRAP&gt;
+No olvides guardar los cambios antes de salir de la BIOS.
 
 ------------------------------------------------------------------------
 

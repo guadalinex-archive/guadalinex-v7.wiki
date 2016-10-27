@@ -17,12 +17,11 @@ Anteriormente, te hemos hablado de la Licencia de Documentación Libre de GNU, s
 
 -   Obliga a que todas las obras derivadas se distribuyan siempre bajo la misma licencia del trabajo original.
 
-&lt;WRAP round help&gt;Para más información sobre la licencia Creative Commons:
-
+Para más información sobre la licencia Creative Commons:
 <a href="http://es.wikipedia.org/wiki/Creative_Commons" class="uri" class="urlextern" title="http://es.wikipedia.org/wiki/Creative_Commons">http://es.wikipedia.org/wiki/Creative_Commons</a>
 
 <a href="http://creativecommons.org/" class="uri" class="urlextern" title="http://creativecommons.org/">http://creativecommons.org/</a>
 
-<a href="http://es.creativecommons.org/" class="uri" class="urlextern" title="http://es.creativecommons.org/">http://es.creativecommons.org/</a>&lt;/WRAP&gt;
+<a href="http://es.creativecommons.org/" class="uri" class="urlextern" title="http://es.creativecommons.org/">http://es.creativecommons.org/</a>
 
 

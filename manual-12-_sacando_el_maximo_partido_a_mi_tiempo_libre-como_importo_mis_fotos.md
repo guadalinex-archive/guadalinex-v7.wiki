@@ -11,7 +11,7 @@ Una vez seleccionadas las fotos o imágenes, aparecen cargadas automáticamente 
 
 <a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/importar_fotos_de_carpeta.gif" class="media" title="manual:12-_sacando_el_maximo_partido_a_mi_tiempo_libre:importar_fotos_de_carpeta.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/importar_fotos_de_carpeta.gif" title="Importar fotos desde una carpeta" alt="Importar fotos desde una carpeta" class="media" width="90" /></a>
 
-&lt;WRAP round important&gt;Un aspecto que debes tener muy en cuenta al importar al programa fotos que tengas guardadas en tu ordenador es que sólo puedes añadir carpetas enteras, como si sólo te permitiera importar un álbum de fotos. No te permite importar fotos individualmente de una en una.&lt;/WRAP&gt;
+Un aspecto que debes tener muy en cuenta al importar al programa fotos que tengas guardadas en tu ordenador es que sólo puedes añadir carpetas enteras, como si sólo te permitiera importar un álbum de fotos. No te permite importar fotos individualmente de una en una.
 
 -   **Cámara de fotos**: selecciona esta opción si quieres descargar en F-spot las fotos que tienes almacenadas en tu cámara.
 

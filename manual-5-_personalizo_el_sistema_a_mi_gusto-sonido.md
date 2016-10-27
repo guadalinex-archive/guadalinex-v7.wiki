@@ -45,7 +45,7 @@ El icono con forma de altavoz que encuentras en la parte derecha del panel super
 
 <a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/icono_volumen_panel_superior.gif" class="media" title="manual:5-_personalizo_el_sistema_a_mi_gusto:icono_volumen_panel_superior.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/5-_personalizo_el_sistema_a_mi_gusto/icono_volumen_panel_superior.gif" title="Icono volumen" alt="Icono volumen" class="media" width="90" /></a>
 
-&lt;WRAP round info&gt;Si escuchas o ves escrita la palabra ***Mute*** asociada al sonido de un ordenador, no es más que el término que muchos utilizan para decir que ese ordenador está en silencio, con el sonido totalmente bloqueado.&lt;/WRAP&gt;
+Si escuchas o ves escrita la palabra ***Mute*** asociada al sonido de un ordenador, no es más que el término que muchos utilizan para decir que ese ordenador está en silencio, con el sonido totalmente bloqueado.
 
 ------------------------------------------------------------------------
 

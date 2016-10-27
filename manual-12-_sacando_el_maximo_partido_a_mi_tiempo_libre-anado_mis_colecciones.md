@@ -47,7 +47,7 @@ A continuación, guarda la película que acabas de añadir haciendo clic en el b
 
 <a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/guardar_peliculas.gif" class="media" title="manual:12-_sacando_el_maximo_partido_a_mi_tiempo_libre:guardar_peliculas.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/guardar_peliculas.gif" title="Guardar películas" alt="Guardar películas" class="media" width="90" /></a>
 
-&lt;WRAP round info&gt;Si quieres ver en el panel lateral de la ventana el listado completo de las películas, videos, libros, etc… que tienes almacenados haz clic en el botón con forma de dos flechas giradas de la barra de botones.&lt;/WRAP&gt;
+Si quieres ver en el panel lateral de la ventana el listado completo de las películas, videos, libros, etc… que tienes almacenados haz clic en el botón con forma de dos flechas giradas de la barra de botones.
 
 ------------------------------------------------------------------------
 

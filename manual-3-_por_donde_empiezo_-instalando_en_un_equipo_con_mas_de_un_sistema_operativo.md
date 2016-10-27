@@ -13,7 +13,7 @@ Una vez que has seleccionado en el instalador la opción ***Instalar Guadalinex*
 
 A continuación, se abre una ventana con un aviso de seguridad para que guardes todos los cambios que has hecho antes de proceder a las particiones del disco duro.
 
-&lt;WRAP round important&gt;Si tu intención es machacar o borrar el sistema operativo que ya está instalado para tener en tu ordenador sólo la V7 instalada deberás escoger la opción siguiente,***Borrar y usar el disco entero***.&lt;/WRAP&gt;
+Si tu intención es machacar o borrar el sistema operativo que ya está instalado para tener en tu ordenador sólo la V7 instalada deberás escoger la opción siguiente,***Borrar y usar el disco entero***.
 
 -   **¿Quién es usted?**: Debes rellenar los datos sobre tu nombre, el nombre que vas a utilizar para comenzar la sesión, la contraseña, y el nombre del equipo.
 
@@ -27,7 +27,7 @@ Ya comienza la instalación de tu V7 y podrás ver el avance del proceso en una 
 
 <a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/3-_por_donde_empiezo/no_hay_so_previo4.png" class="media" title="manual:3-_por_donde_empiezo:no_hay_so_previo4.png"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/3-_por_donde_empiezo/no_hay_so_previo4.png" title="Instalando" alt="Instalando" class="media" /></a>
 
-&lt;WRAP round important&gt;El instalador ya hace las particiones por ti de forma automática, si no eres un usuario avanzado te recomendamos que ***NO*** utilices la opción de hacer particiones de forma manual.&lt;/WRAP&gt;
+El instalador ya hace las particiones por ti de forma automática, si no eres un usuario avanzado te recomendamos que ***NO*** utilices la opción de hacer particiones de forma manual.
 
 ------------------------------------------------------------------------
 

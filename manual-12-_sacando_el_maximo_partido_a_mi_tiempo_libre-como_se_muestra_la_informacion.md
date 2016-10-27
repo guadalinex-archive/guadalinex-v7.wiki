@@ -25,7 +25,7 @@ Si haces clic en el menú **Configuración→Preferencias** de la barra de menú
 
 <a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/preferencias_gcstar.gif" class="media" title="manual:12-_sacando_el_maximo_partido_a_mi_tiempo_libre:preferencias_gcstar.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/12-_sacando_el_maximo_partido_a_mi_tiempo_libre/preferencias_gcstar.gif" title="Preferencias" alt="Preferencias" class="media" width="90" /></a>
 
-&lt;WRAP round info&gt;Si quieres llevar a cabo una configuración más exhaustiva marca la casilla de verificación de la opción ***Modo experto*** colocada en la parte inferior izquierda de la ventana&lt;/WRAP&gt;
+Si quieres llevar a cabo una configuración más exhaustiva marca la casilla de verificación de la opción ***Modo experto*** colocada en la parte inferior izquierda de la ventana
 
 Si haces clic en el menú **Configuración→Información a mostrar** te aparecerá una ventana que recoge todos los campos contenidos en los diferentes registros, de manera que sólo tienes que marcar o desmarcar la casilla de verificación de esos campos si quieres que aparezcan o no en la ficha.
 

@@ -11,7 +11,7 @@ También puedes hacer excepciones y especificar aquella dirección web en la que
 
 <a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/ventanas_emergentes.gif" class="media" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:ventanas_emergentes.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/ventanas_emergentes.gif" title="Ventanas emergentes" alt="Ventanas emergentes" class="media" width="90" /></a>
 
-&lt;WRAP round info&gt;También puedes encontrarte las ventanas emergentes bajo el nombre en inglés de ***Pop-ups***.&lt;/WRAP&gt;
+También puedes encontrarte las ventanas emergentes bajo el nombre en inglés de ***Pop-ups***.
 
 —
 

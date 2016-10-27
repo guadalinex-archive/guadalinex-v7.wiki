@@ -61,7 +61,7 @@ Te enseñamos varias formas de hacerlo, para que elijas la que te resulte más f
 
 -   Selecciona las filas, columnas o celdas que vas a borrar y pulsa la tecla ***suprimir***.
 
-&lt;WRAP round info&gt; Junto a la opción de ***Eliminar*** verás que también aparece la opción ***Eliminar contenidos***, que te permite otras posibilidades, como suprimir sólo el contenido de las celdas, es decir, los datos en sí sin eliminar la fila, la columna o la celda completa.&lt;/WRAP&gt;
+Junto a la opción de ***Eliminar*** verás que también aparece la opción ***Eliminar contenidos***, que te permite otras posibilidades, como suprimir sólo el contenido de las celdas, es decir, los datos en sí sin eliminar la fila, la columna o la celda completa.
 
 ------------------------------------------------------------------------
 

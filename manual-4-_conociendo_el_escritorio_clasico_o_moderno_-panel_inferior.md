@@ -37,7 +37,7 @@ Cuando te hayas acostumbrado a usar un par de ellas puedes añadir más áreas d
 
 **Explicación animada**
 
-&lt;WRAP round info&gt;A esos cuadrados grises que representan cada una de las áreas de trabajo en Guadalinex se les llama ***Paginador***.&lt;/WRAP&gt;
+A esos cuadrados grises que representan cada una de las áreas de trabajo en Guadalinex se les llama ***Paginador***.
 
 <a href="" id="ventanas_abiertas">Ventanas abiertas</a>
 -------------------------------------------------------

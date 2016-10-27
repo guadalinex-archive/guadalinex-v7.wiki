@@ -7,11 +7,11 @@ Hemos querido situarte aquí para explicarte que los paneles son espacios, a mod
 
 Por defecto, tu escritorio incluye dos paneles, el panel superior, que está situado en la parte de arriba de tu escritorio, y el panel inferior, colocado en la parte de abajo.
 
-&lt;WRAP round info&gt;El panel superior suele incluir el menú principal, lanzadores y miniaplicaciones a modo de pequeños iconos, ayudándote a hacer un montón de cosas, y que te explicamos con más detalle en el apartado en el que nos damos <a href="http://forja.guadalinex.org/webs/guadalinexv7/doku.php?id=manual:4-_como_doy_un_paseo_por_el_escritorio_:panel_superior" class="urlextern" title="http://forja.guadalinex.org/webs/guadalinexv7/doku.php?id=manual:4-_como_doy_un_paseo_por_el_escritorio_:panel_superior">un paseo por el escritorio</a>.&lt;/WRAP&gt;
+El panel superior suele incluir el menú principal, lanzadores y miniaplicaciones a modo de pequeños iconos, ayudándote a hacer un montón de cosas, y que te explicamos con más detalle en el apartado en el que nos damos <a href="http://forja.guadalinex.org/webs/guadalinexv7/doku.php?id=manual:4-_como_doy_un_paseo_por_el_escritorio_:panel_superior" class="urlextern" title="http://forja.guadalinex.org/webs/guadalinexv7/doku.php?id=manual:4-_como_doy_un_paseo_por_el_escritorio_:panel_superior">un paseo por el escritorio</a>.
 
 Y el panel inferior, además de contener también otros iconos, se utiliza para albergar las ventanas minimizadas de los programas que tienes abiertos en ese momento.
 
-&lt;WRAP round info&gt;Puedes encontrarte también el término ***Applets*** en el contexto del escritorio y se refiere a las miniaplicaciones, como pequeños programas que cuando haces clic sobre su icono del escritorio se ejecutan automáticamente.&lt;/WRAP&gt;
+Puedes encontrarte también el término ***Applets*** en el contexto del escritorio y se refiere a las miniaplicaciones, como pequeños programas que cuando haces clic sobre su icono del escritorio se ejecutan automáticamente.
 
 Pero si crees que tus paneles podrían contener más funciones y que necesitas modificarlos y prepararlos según tus necesidades, puedes hacerlo sin problemas y te vamos a enseñar cómo.
 
@@ -21,7 +21,7 @@ Como puedes comprobar en la ventana que se abre aparece una lista de las tareas 
 
 **Explicación Animada**
 
-&lt;WRAP round info&gt;Te recomendamos visitar la sección de <a href="http://forja.guadalinex.org/webs/guadalinexv7/doku.php?id=manual:5-_como_pongo_el_sistema_a_mi_gusto_:lanzadores" class="urlextern" title="http://forja.guadalinex.org/webs/guadalinexv7/doku.php?id=manual:5-_como_pongo_el_sistema_a_mi_gusto_:lanzadores">lanzadores</a> para tener más información sobre cómo añadir elementos a los paneles.&lt;/WRAP&gt;
+Te recomendamos visitar la sección de <a href="http://forja.guadalinex.org/webs/guadalinexv7/doku.php?id=manual:5-_como_pongo_el_sistema_a_mi_gusto_:lanzadores" class="urlextern" title="http://forja.guadalinex.org/webs/guadalinexv7/doku.php?id=manual:5-_como_pongo_el_sistema_a_mi_gusto_:lanzadores">lanzadores</a> para tener más información sobre cómo añadir elementos a los paneles.
 
 También puedes cambiar el aspecto visual o la apariencia del panel, si haces clic con el botón derecho del ratón en el panel y eliges la opción ***Propiedades*** verás que la ventana que se despliega cuenta con dos pestañas:
 

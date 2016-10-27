@@ -15,7 +15,7 @@ Pero también puede ocurrir que no aparezca en el panel superior el icono que pa
 
 **Explicación animada**
 
-&lt;WRAP round info&gt;En el caso de los CDs o DVDs, el proceso es exactamente igual, solo que en la carpeta equipo en vez de tener un icono con el nombre de memoria USB, tendrás el nombre de CD, DVD o el nombre específico que le pusiste a esos discos cuando los grabaste.&lt;/WRAP&gt;
+En el caso de los CDs o DVDs, el proceso es exactamente igual, solo que en la carpeta equipo en vez de tener un icono con el nombre de memoria USB, tendrás el nombre de CD, DVD o el nombre específico que le pusiste a esos discos cuando los grabaste.
 
 ------------------------------------------------------------------------
 

@@ -17,7 +17,7 @@ Una vez que hayas seleccionado algún modelo, puedes hacer clic en la pestaña *
 
 -   Colores: te permite modificar el color del fondo y del texto de las ventanas en general, de las cajas de entrada, de los elementos seleccionados, y de los mensajes de consejos. Si haces clic encima de los recuadros de ***Texto*** o ***Fondo*** se te abrirá otra ventana donde puedes escoger entre una gama de colores.
 
-&lt;WRAP round info&gt;Una ***caja de entrada*** o ***caja de texto*** es ese rectángulo blanco con el cursor parpadeando en su interior y que te aparece en algunas ventanas para que escribas texto.&lt;/WRAP&gt;
+Una ***caja de entrada*** o ***caja de texto*** es ese rectángulo blanco con el cursor parpadeando en su interior y que te aparece en algunas ventanas para que escribas texto.
 
 -   Borde de la ventana: por si quieres añadir a tu ventana una línea por el borde exterior que la enmarque.
 

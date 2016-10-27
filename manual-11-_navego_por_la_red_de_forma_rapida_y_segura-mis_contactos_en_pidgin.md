@@ -46,7 +46,7 @@ Podrás ordenarlos manualmente; por orden alfabético; por estado, de manera que
 
 <a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/ordenar_amigos_pidgin.gif" class="media" title="manual:11-_navego_por_la_red_de_forma_rapida_y_segura:ordenar_amigos_pidgin.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/11-_navego_por_la_red_de_forma_rapida_y_segura/ordenar_amigos_pidgin.gif" title="Ordenar los contactos" alt="Ordenar los contactos" class="media" width="90" /></a>
 
-&lt;WRAP round info&gt;En el programa de mensajería Pidgin se suele denominar ***Registros*** a las conversaciones que has mantenido con tus contactos.&lt;/WRAP&gt;
+En el programa de mensajería Pidgin se suele denominar ***Registros*** a las conversaciones que has mantenido con tus contactos.
 
 Puedes repasar todas las conversaciones que hayas tenido con un usuario en concreto si haces clic en el menú **Amigos→Ver registro del usuario**. A continuación, debes introducir el nombre o apodo de esa persona en concreto,y después de hacer clic en el botón ***Aceptar*** te muestra automáticamente un historial de conversaciones mantenidas con esa persona y la fecha en la que se realizaron.
 

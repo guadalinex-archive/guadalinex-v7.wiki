@@ -3,7 +3,7 @@
 
 El programa Orca permite a personas con deficiencias visuales o ceguera manejarse en el entorno de su ordenador, así como personas con deficiencias motoras. Utiliza una combinación de voz, braille y magnificación.
 
-&lt;WRAP round info&gt;En el entorno de Orca se le llama ***Magnificador*** al modo lupa que te permite visualizar lo que aparece en pantalla en ese momento con una gran ampliación.&lt;/WRAP&gt;
+En el entorno de Orca se le llama ***Magnificador*** al modo lupa que te permite visualizar lo que aparece en pantalla en ese momento con una gran ampliación.
 
 Para entrar a este programa debes hacer clic en el panel superior del escritorio en el menú **Aplicaciones→Accesibilidad→Lector de pantalla y magnificador (Orca).**
 

@@ -70,7 +70,7 @@ Y para borrar algún usuario tienes que seleccionarlo en el listado y después h
 
 **Explicación Animada**
 
-&lt;WRAP round info&gt;Tienes más información sobre los tipos de perfiles de usuarios en la sección <a href="http://forja.guadalinex.org/webs/guadalinexv7/doku.php?id=manual:5-_como_pongo_el_sistema_a_mi_gusto_:pantalla_de_acceso_al_sistema" class="urlextern" title="http://forja.guadalinex.org/webs/guadalinexv7/doku.php?id=manual:5-_como_pongo_el_sistema_a_mi_gusto_:pantalla_de_acceso_al_sistema">Pantalla de acceso al sistema</a> de este manual.&lt;/WRAP&gt;
+Tienes más información sobre los tipos de perfiles de usuarios en la sección <a href="http://forja.guadalinex.org/webs/guadalinexv7/doku.php?id=manual:5-_como_pongo_el_sistema_a_mi_gusto_:pantalla_de_acceso_al_sistema" class="urlextern" title="http://forja.guadalinex.org/webs/guadalinexv7/doku.php?id=manual:5-_como_pongo_el_sistema_a_mi_gusto_:pantalla_de_acceso_al_sistema">Pantalla de acceso al sistema</a> de este manual.
 
 ------------------------------------------------------------------------
 

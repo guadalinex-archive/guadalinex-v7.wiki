@@ -19,7 +19,7 @@ Pero, ¿qué pasa si tu documento lo va a ver otra persona que no tiene instalad
 
 ¿Como se hace esto?. Sólo tienes que acordarte, cuando se abra esa ventana en la que pones nombre a tu documento e indicas dónde lo quieres guardar, que hay una opción para elegir el formato del documento en el que quieres guardarlo, y puedes escoger la opción de documento de Windows, es decir, aquellos archivos que acaban con la extensión ***.doc***, correspondiente al programa de procesador de textos Microsoft Word.
 
-&lt;WRAP round important&gt;Es posible que cuando abras un archivo en Windows que ha sido escrito con Guadalinex te encuentres variaciones en la forma del texto, puede que el tipo de letra no sea el mismo o que encuentres cosas cambiadas de sitio. No te olvides de tener esto en cuenta.&lt;/WRAP&gt;
+Es posible que cuando abras un archivo en Windows que ha sido escrito con Guadalinex te encuentres variaciones en la forma del texto, puede que el tipo de letra no sea el mismo o que encuentres cosas cambiadas de sitio. No te olvides de tener esto en cuenta.
 
 <a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/guardar_formato_doc.gif" class="media" title="manual:10-_en_la_oficina_con_guadalinex:guardar_formato_doc.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/guardar_formato_doc.gif" title="Guardar en formato.doc" alt="Guardar en formato.doc" class="media" width="90" /></a>
 
@@ -27,9 +27,8 @@ No olvides, que también puedes utilizar la opción de guardar el documento en <
 
 <a href="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/guardar_pdf.gif" class="media" title="manual:10-_en_la_oficina_con_guadalinex:guardar_pdf.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v7/wiki/media/manual/10-_en_la_oficina_con_guadalinex/guardar_pdf.gif" title="Guardar en PDF" alt="Guardar en PDF" class="media" width="90" /></a>
 
-&lt;WRAP round important&gt;Recuerda que Windows no lee el formato de texto de Guadalinex con extensión .odt y por eso tendrás que guardar el documento en formato con extensión .doc.
-
-También puedes utilizar la opción de guardarlo en PDF, pero no olvides que este tipo de archivos no se pueden modificar, sólo leer.&lt;/WRAP&gt;
+Recuerda que Windows no lee el formato de texto de Guadalinex con extensión .odt y por eso tendrás que guardar el documento en formato con extensión .doc.
+También puedes utilizar la opción de guardarlo en PDF, pero no olvides que este tipo de archivos no se pueden modificar, sólo leer.
 
 ------------------------------------------------------------------------
 
